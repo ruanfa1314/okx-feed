@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: okx-relay
+    env: python
+    region: oregon          # 美西，离欧易的 AWS/CF 节点近；也可选 singapore/frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app -w 2 -b 0.0.0.0:$PORT
+    plan: free
+    healthCheckPath: /
+    autoDeployFlag: true
