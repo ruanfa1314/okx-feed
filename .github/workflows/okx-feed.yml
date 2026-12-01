@@ -57,6 +57,29 @@ jobs:
           print("wrote data/eth_1d_long.csv, 根数:", len(long_rows),
                 "起:", long_rows[0][0] if long_rows else "-",
                 "止:", long_rows[-1][0] if long_rows else "-")
+          # 2b) BTC 长历史（用来跨品种验证止损倍数，不只看 ETH）
+          b0 = get(BASE + "/market/candles?instId=BTC-USDT&bar=1Dutc&limit=100")
+          btc_rows = list(b0)
+          btc_cur = int(b0[-1][0])
+          guard = 0
+          while len(btc_rows) < 2000 and guard < 25:
+              guard += 1
+              d2 = get(BASE + "/market/history-candles?instId=BTC-USDT&bar=1Dutc&limit=100&after=%d" % btc_cur)
+              d2 = [b for b in d2 if int(b[0]) < btc_cur]
+              if not d2:
+                  break
+              btc_rows.extend(d2)
+              btc_cur = int(d2[-1][0])
+          btc_rows.sort(key=lambda b: int(b[0]))
+          with open("data/btc_1d_long.csv", "w", newline="") as fh:
+              w = csv.writer(fh)
+              w.writerow(["ts", "open", "high", "low", "close", "volume"])
+              for b in btc_rows:
+                  w.writerow([int(b[0]), float(b[1]), float(b[2]), float(b[3]),
+                              float(b[4]), float(b[5])])
+          print("wrote data/btc_1d_long.csv, 根数:", len(btc_rows),
+                "起:", btc_rows[0][0] if btc_rows else "-",
+                "止:", btc_rows[-1][0] if btc_rows else "-")
           # 3) 广度：19 个品种里当天收盘在自己30日均线之上的比例
           SYMS = ["BTC","ETH","SOL","XRP","ADA","DOGE","BNB","LTC","LINK","AVAX",
                   "DOT","NEAR","APT","SUI","OP","ARB","INJ","ATOM","FIL"]
@@ -103,6 +126,6 @@ jobs:
         run: |
           git config user.name okx-feed-bot
           git config user.email okx-feed-bot@example.com
-          git add data/eth_1d.json data/eth_1d_long.csv data/breadth_1d.csv data/funding_eth_8h.csv
+          git add data/eth_1d.json data/eth_1d_long.csv data/btc_1d_long.csv data/breadth_1d.csv data/funding_eth_8h.csv
           git commit -m "feed $(date -u +%FT%TZ)" || echo "no change"
           git push
