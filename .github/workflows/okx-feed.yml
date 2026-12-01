@@ -123,6 +123,7 @@ jobs:
           rows = rows[-120:]
           with open("data/breadth_1d.csv", "w", newline="") as fh:
               w = csv.writer(fh)
+              w.writerow(["ts", "breadth_pct", "count"])
               for r in rows: w.writerow(r)
           print("wrote data/breadth_1d.csv, 天数:", len(rows), "用了品种:", used,
                 "最新:", rows[-1] if rows else "-")
@@ -132,6 +133,7 @@ jobs:
               fr = sorted(fr, key=lambda x: int(x["fundingTime"]))
               with open("data/funding_eth_8h.csv", "w", newline="") as fh:
                   w = csv.writer(fh)
+                  w.writerow(["ts", "rate_pct"])
                   for x in fr:
                       w.writerow([int(x["fundingTime"]), round(float(x["fundingRate"])*100, 6)])
               print("wrote data/funding_eth_8h.csv, 点数:", len(fr))
@@ -144,6 +146,7 @@ jobs:
                   fr2 = sorted(fr2, key=lambda x: int(x["fundingTime"]))
                   with open("data/%s" % FN, "w", newline="") as fh:
                       w = csv.writer(fh)
+                      w.writerow(["ts", "rate_pct"])
                       for x in fr2:
                           w.writerow([int(x["fundingTime"]), round(float(x["fundingRate"]) * 100, 6)])
                   print("wrote data/%s, 点数:" % FN, len(fr2))
