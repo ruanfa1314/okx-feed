@@ -1,0 +1,90 @@
+name: okx-proxy
+description: 用海外 GitHub runner 代打欧易 API，把结果写回仓库供这台机读取
+on:
+  workflow_dispatch:
+    inputs:
+      method:
+        description: HTTP method (GET/POST)
+        required: false
+        default: GET
+      path:
+        description: 欧易路径(/api/v5 之后部分)，例如 /public/time
+        required: true
+        default: /public/time
+      params:
+        description: query string(不带前导?)
+        required: false
+        default: ""
+      body:
+        description: JSON body(POST 用)
+        required: false
+        default: ""
+jobs:
+  call:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Call OKX
+        env:
+          METHOD: ${{ inputs.method }}
+          OPATH: ${{ inputs.path }}
+          OPARAMS: ${{ inputs.params }}
+          OBODY: ${{ inputs.body }}
+          OKX_KEY: ${{ secrets.OKX_API_KEY }}
+          OKX_SECRET: ${{ secrets.OKX_SECRET }}
+          OKX_PASS: ${{ secrets.OKX_PASSPHRASE }}
+        run: |
+          python3 - <<'PY'
+          import os, json, time, hmac, hashlib, base64, datetime, urllib.request, urllib.error
+          method = (os.environ.get("METHOD") or "GET").upper()
+          path = os.environ.get("OPATH") or "/public/time"
+          params = (os.environ.get("OPARAMS") or "").lstrip("?")
+          body = os.environ.get("OBODY") or ""
+          req_path = "/api/v5" + path + (("?" + params) if params else "")
+          url = "https://www.okx.com" + req_path
+          headers = {"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"}
+          key = os.environ.get("OKX_KEY") or ""
+          sec = os.environ.get("OKX_SECRET") or ""
+          ph = os.environ.get("OKX_PASS") or ""
+          if key and sec:
+              ts = datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%S.") + \
+                   "%03dZ" % (int(time.time() * 1000) % 1000)
+              pre = ts + method + req_path + (body if method != "GET" else "")
+              sign = base64.b64encode(hmac.new(sec.encode(), pre.encode(), hashlib.sha256).digest()).decode()
+              headers["OK-ACCESS-KEY"] = key
+              headers["OK-ACCESS-SIGN"] = sign
+              headers["OK-ACCESS-TIMESTAMP"] = ts
+              headers["OK-ACCESS-PASSPHRASE"] = ph
+              headers["x-simulated-trading"] = "1"
+          data = (body.encode() if (method != "GET" and body) else None)
+          status, text = 0, ""
+          for attempt in range(3):
+              try:
+                  req = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  with urllib.request.urlopen(req, timeout=25) as r:
+                      status, text = r.status, r.read().decode()
+                  break
+              except urllib.error.HTTPError as e:
+                  status, text = e.code, e.read().decode()
+                  break
+              except Exception as e:
+                  status, text = 0, json.dumps({"error": type(e).__name__, "msg": str(e)[:200]})
+                  time.sleep(3)
+          out = {"ok": 200 <= status < 300, "status": status, "method": method,
+                 "path": req_path, "signed": bool(key and sec),
+                 "fetched_at": datetime.datetime.now(datetime.UTC).isoformat(),
+                 "body": text[:20000]}
+          with open("data/proxy_last.json", "w") as fh:
+              json.dump(out, fh)
+          print("status=", status, "signed=", bool(key and sec), "len=", len(text))
+          print(text[:400])
+          PY
+      - name: Commit result
+        run: |
+          git config user.name "okx-bot"
+          git config user.email "okx-bot@users.noreply.github.com"
+          git add data/proxy_last.json
+          git commit -m "proxy: ${{ inputs.path }}" || echo "nothing to commit"
+          git push || echo "push failed"
