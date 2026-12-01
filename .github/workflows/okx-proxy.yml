@@ -19,6 +19,10 @@ on:
         description: JSON body(POST 用)
         required: false
         default: ""
+      demo:
+        description: x-simulated-trading(1=模拟盘/0=真实盘)
+        required: false
+        default: "1"
 jobs:
   call:
     runs-on: ubuntu-latest
@@ -32,6 +36,7 @@ jobs:
           OPATH: ${{ inputs.path }}
           OPARAMS: ${{ inputs.params }}
           OBODY: ${{ inputs.body }}
+          DEMO: ${{ inputs.demo }}
           OKX_KEY: ${{ secrets.OKX_API_KEY }}
           OKX_SECRET: ${{ secrets.OKX_SECRET }}
           OKX_PASS: ${{ secrets.OKX_PASSPHRASE }}
@@ -57,7 +62,7 @@ jobs:
               headers["OK-ACCESS-SIGN"] = sign
               headers["OK-ACCESS-TIMESTAMP"] = ts
               headers["OK-ACCESS-PASSPHRASE"] = ph
-              headers["x-simulated-trading"] = "1"
+              headers["x-simulated-trading"] = (os.environ.get("DEMO") or "1")
           data = (body.encode() if (method != "GET" and body) else None)
           status, text = 0, ""
           for attempt in range(3):
