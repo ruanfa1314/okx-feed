@@ -1,0 +1,35 @@
+name: okx-probe
+on:
+  workflow_dispatch: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe okx bar variants
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error
+          def get(u):
+              try:
+                  req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+                  j = json.loads(urllib.request.urlopen(req, timeout=20).read())
+                  d = j.get("data") or []
+                  return "code=%s msg=%s n=%d first=%s" % (
+                      j.get("code"), j.get("msg"), len(d), str(d[0][:6]) if d else "-")
+              except Exception as e:
+                  return "EXC %s %s" % (type(e).__name__, str(e)[:80])
+          base = "https://www.okx.com/api/v5"
+          tests = [
+              ("baseline time", base + "/public/time"),
+              ("candles 1d", base + "/market/candles?instId=ETH-USDT&bar=1d&limit=100"),
+              ("candles 1Dutc", base + "/market/candles?instId=ETH-USDT&bar=1Dutc&limit=100"),
+              ("candles 1d no limit", base + "/market/candles?instId=ETH-USDT&bar=1d"),
+              ("candles 1d limit300", base + "/market/candles?instId=ETH-USDT&bar=1d&limit=300"),
+              ("candles 1h", base + "/market/candles?instId=ETH-USDT&bar=1h&limit=100"),
+              ("candles swap 1d", base + "/market/candles?instId=ETH-USDT-SWAP&bar=1d&limit=100"),
+              ("history 1d", base + "/market/history-candles?instId=ETH-USDT&bar=1d&limit=100"),
+              ("history 1Dutc", base + "/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=100"),
+          ]
+          for name, u in tests:
+              print("PROBE %-22s %s" % (name, get(u)))
+          PY
