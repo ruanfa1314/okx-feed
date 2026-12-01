@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: fetch okx eth candles + breadth + funding
+      - name: fetch okx eth candles + long history + breadth + funding
         run: |
           python3 - <<'PY'
           import json, urllib.request, datetime, os, csv
@@ -21,7 +21,7 @@ jobs:
               j = json.loads(urllib.request.urlopen(req, timeout=25).read())
               assert j.get("code") == "0", (u, j)
               return j["data"]
-          # 1) 主品种 ETH-USDT 日线（欧易要用 1Dutc，1d 会报 Parameter bar error）
+          # 1) 近端 200 根（欧易要用 1Dutc，1d 会报 Parameter bar error）
           recent = get(BASE + "/market/candles?instId=ETH-USDT&bar=1Dutc&limit=100")
           oldest = int(recent[-1][0])
           older = get(BASE + "/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=100&after=%d" % oldest)
@@ -36,7 +36,28 @@ jobs:
                  "count": len(allb), "candles": allb}
           open("data/eth_1d.json", "w").write(json.dumps(out))
           print("wrote data/eth_1d.json, candles:", len(allb))
-          # 2) 广度：19 个品种里当天收盘在自己30日均线之上的比例
+          # 2) 长历史：用 history-candles 往前翻 20 页 = ~2000 根，写成长 CSV 供回测
+          cur = int(recent[-1][0])          # 从最新已收盘那根往前
+          long_rows, guard = [], 0
+          while len(long_rows) < 2000 and guard < 25:
+              guard += 1
+              d = get(BASE + "/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=100&after=%d" % cur)
+              d = [b for b in d if int(b[0]) < cur]
+              if not d:
+                  break
+              long_rows.extend(d)
+              cur = int(d[-1][0])
+          long_rows.sort(key=lambda b: int(b[0]))          # 旧 -> 新
+          with open("data/eth_1d_long.csv", "w", newline="") as fh:
+              w = csv.writer(fh)
+              w.writerow(["ts", "open", "high", "low", "close", "volume"])
+              for b in long_rows:
+                  w.writerow([int(b[0]), float(b[1]), float(b[2]), float(b[3]),
+                              float(b[4]), float(b[5])])
+          print("wrote data/eth_1d_long.csv, 根数:", len(long_rows),
+                "起:", long_rows[0][0] if long_rows else "-",
+                "止:", long_rows[-1][0] if long_rows else "-")
+          # 3) 广度：19 个品种里当天收盘在自己30日均线之上的比例
           SYMS = ["BTC","ETH","SOL","XRP","ADA","DOGE","BNB","LTC","LINK","AVAX",
                   "DOT","NEAR","APT","SUI","OP","ARB","INJ","ATOM","FIL"]
           votes, denom = {}, {}
@@ -48,13 +69,13 @@ jobs:
                   print("skip", s, type(e).__name__); continue
               if len(d) < 40: continue
               used += 1
-              d = list(reversed(d))                      # 旧 -> 新
+              d = list(reversed(d))
               closes = [float(b[4]) for b in d]
               for i in range(30, len(d)):
                   ts = int(d[i][0])
-                  w = closes[i-30:i]
+                  w2 = closes[i-30:i]
                   denom[ts] = denom.get(ts, 0) + 1
-                  if closes[i] > sum(w)/len(w):
+                  if closes[i] > sum(w2)/len(w2):
                       votes[ts] = votes.get(ts, 0) + 1
           rows = []
           for ts in sorted(denom):
@@ -66,7 +87,7 @@ jobs:
               for r in rows: w.writerow(r)
           print("wrote data/breadth_1d.csv, 天数:", len(rows), "用了品种:", used,
                 "最新:", rows[-1] if rows else "-")
-          # 3) 资金费：ETH-USDT-SWAP 的 8h 结算费率(%)
+          # 4) 资金费：ETH-USDT-SWAP 的 8h 结算费率(%)
           try:
               fr = get(BASE + "/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100")
               fr = sorted(fr, key=lambda x: int(x["fundingTime"]))
@@ -82,6 +103,6 @@ jobs:
         run: |
           git config user.name okx-feed-bot
           git config user.email okx-feed-bot@example.com
-          git add data/eth_1d.json data/breadth_1d.csv data/funding_eth_8h.csv
+          git add data/eth_1d.json data/eth_1d_long.csv data/breadth_1d.csv data/funding_eth_8h.csv
           git commit -m "feed $(date -u +%FT%TZ)" || echo "no change"
           git push
