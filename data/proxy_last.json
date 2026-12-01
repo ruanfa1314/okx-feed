@@ -1,1 +1,1 @@
-{"ok": false, "status": 401, "method": "GET", "path": "/api/v5/asset/currencies", "signed": false, "fetched_at": "2026-12-01T20:19:43.099050+00:00", "truncated": false, "body": "{\"msg\":\"Request header OK-ACCESS-KEY can not be empty.\",\"code\":\"50103\"}"}
+{"ok": true, "status": 200, "method": "GET", "path": "/api/v5/public/time", "signed": false, "fetched_at": "2026-12-01T20:21:45.658810+00:00", "truncated": false, "body": "{\"code\":\"0\",\"data\":[{\"ts\":\"1796156505568\"}],\"msg\":\"\"}"}
