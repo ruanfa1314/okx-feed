@@ -11,17 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: fetch okx eth 1Dutc candles
+      - name: fetch okx eth candles + breadth + funding
         run: |
           python3 - <<'PY'
-          import json, urllib.request, datetime, os
+          import json, urllib.request, datetime, os, csv
           BASE = "https://www.okx.com/api/v5"
           def get(u):
               req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-              j = json.loads(urllib.request.urlopen(req, timeout=20).read())
-              assert j.get("code") == "0", j
+              j = json.loads(urllib.request.urlopen(req, timeout=25).read())
+              assert j.get("code") == "0", (u, j)
               return j["data"]
-          # 欧易日线要用 1Dutc（1d 会报 Parameter bar error）
+          # 1) 主品种 ETH-USDT 日线（欧易要用 1Dutc，1d 会报 Parameter bar error）
           recent = get(BASE + "/market/candles?instId=ETH-USDT&bar=1Dutc&limit=100")
           oldest = int(recent[-1][0])
           older = get(BASE + "/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=100&after=%d" % oldest)
@@ -29,19 +29,59 @@ jobs:
           for b in recent + older:
               if b[0] not in seen:
                   seen.add(b[0]); allb.append(b)
-          allb.sort(key=lambda b: int(b[0]), reverse=True)   # 新 -> 旧，和欧易一致
+          allb.sort(key=lambda b: int(b[0]), reverse=True)
+          os.makedirs("data", exist_ok=True)
           out = {"fetched_at": datetime.datetime.utcnow().isoformat() + "Z",
                  "source": "okx", "instId": "ETH-USDT", "bar": "1Dutc",
                  "count": len(allb), "candles": allb}
-          os.makedirs("data", exist_ok=True)
           open("data/eth_1d.json", "w").write(json.dumps(out))
-          print("wrote data/eth_1d.json, candles:", len(allb),
-                "newest:", allb[0][0], "oldest:", allb[-1][0])
+          print("wrote data/eth_1d.json, candles:", len(allb))
+          # 2) 广度：19 个品种里当天收盘在自己30日均线之上的比例
+          SYMS = ["BTC","ETH","SOL","XRP","ADA","DOGE","BNB","LTC","LINK","AVAX",
+                  "DOT","NEAR","APT","SUI","OP","ARB","INJ","ATOM","FIL"]
+          votes, denom = {}, {}
+          used = 0
+          for s in SYMS:
+              try:
+                  d = get(BASE + "/market/candles?instId=%s-USDT&bar=1Dutc&limit=100" % s)
+              except Exception as e:
+                  print("skip", s, type(e).__name__); continue
+              if len(d) < 40: continue
+              used += 1
+              d = list(reversed(d))                      # 旧 -> 新
+              closes = [float(b[4]) for b in d]
+              for i in range(30, len(d)):
+                  ts = int(d[i][0])
+                  w = closes[i-30:i]
+                  denom[ts] = denom.get(ts, 0) + 1
+                  if closes[i] > sum(w)/len(w):
+                      votes[ts] = votes.get(ts, 0) + 1
+          rows = []
+          for ts in sorted(denom):
+              if denom[ts] >= 8:
+                  rows.append([ts, round(100.0*votes.get(ts,0)/denom[ts], 1), denom[ts]])
+          rows = rows[-120:]
+          with open("data/breadth_1d.csv", "w", newline="") as fh:
+              w = csv.writer(fh)
+              for r in rows: w.writerow(r)
+          print("wrote data/breadth_1d.csv, 天数:", len(rows), "用了品种:", used,
+                "最新:", rows[-1] if rows else "-")
+          # 3) 资金费：ETH-USDT-SWAP 的 8h 结算费率(%)
+          try:
+              fr = get(BASE + "/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100")
+              fr = sorted(fr, key=lambda x: int(x["fundingTime"]))
+              with open("data/funding_eth_8h.csv", "w", newline="") as fh:
+                  w = csv.writer(fh)
+                  for x in fr:
+                      w.writerow([int(x["fundingTime"]), round(float(x["fundingRate"])*100, 6)])
+              print("wrote data/funding_eth_8h.csv, 点数:", len(fr))
+          except Exception as e:
+              print("funding skip:", type(e).__name__, str(e)[:80])
           PY
       - name: commit
         run: |
           git config user.name okx-feed-bot
           git config user.email okx-feed-bot@example.com
-          git add data/eth_1d.json
+          git add data/eth_1d.json data/breadth_1d.csv data/funding_eth_8h.csv
           git commit -m "feed $(date -u +%FT%TZ)" || echo "no change"
           git push
