@@ -5,25 +5,38 @@ on:
     - cron: "35 0 * * *"     # 兜底一次，防 Actions 调度延迟
   workflow_dispatch: {}
 permissions:
-  contents: write           # 让 GITHUB_TOKEN 能 push
+  contents: write
 jobs:
   feed:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: fetch okx eth 1d candles
+      - name: fetch okx eth 1Dutc candles
         run: |
           python3 - <<'PY'
           import json, urllib.request, datetime, os
-          url = "https://www.okx.com/api/v5/market/candles?instId=ETH-USDT&bar=1d&limit=120"
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "x-simulated-trading": "1"})
-          j = json.loads(urllib.request.urlopen(req, timeout=20).read())
-          assert j.get("code") == "0", j
+          BASE = "https://www.okx.com/api/v5"
+          def get(u):
+              req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+              j = json.loads(urllib.request.urlopen(req, timeout=20).read())
+              assert j.get("code") == "0", j
+              return j["data"]
+          # 欧易日线要用 1Dutc（1d 会报 Parameter bar error）
+          recent = get(BASE + "/market/candles?instId=ETH-USDT&bar=1Dutc&limit=100")
+          oldest = int(recent[-1][0])
+          older = get(BASE + "/market/history-candles?instId=ETH-USDT&bar=1Dutc&limit=100&after=%d" % oldest)
+          seen, allb = set(), []
+          for b in recent + older:
+              if b[0] not in seen:
+                  seen.add(b[0]); allb.append(b)
+          allb.sort(key=lambda b: int(b[0]), reverse=True)   # 新 -> 旧，和欧易一致
           out = {"fetched_at": datetime.datetime.utcnow().isoformat() + "Z",
-                 "source": "okx", "instId": "ETH-USDT", "bar": "1d", "candles": j["data"]}
+                 "source": "okx", "instId": "ETH-USDT", "bar": "1Dutc",
+                 "count": len(allb), "candles": allb}
           os.makedirs("data", exist_ok=True)
           open("data/eth_1d.json", "w").write(json.dumps(out))
-          print("wrote data/eth_1d.json, candles:", len(j["data"]))
+          print("wrote data/eth_1d.json, candles:", len(allb),
+                "newest:", allb[0][0], "oldest:", allb[-1][0])
           PY
       - name: commit
         run: |
