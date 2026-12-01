@@ -21,6 +21,29 @@ jobs:
               j = json.loads(urllib.request.urlopen(req, timeout=25).read())
               assert j.get("code") == "0", (u, j)
               return j["data"]
+          def fund_hist(inst, pages=12):
+              # 欧易 funding-rate-history 每次最多 100 条(=33 天)。以前只取一页 → 序列太短：
+              # 回测里 447 次计费全部"回落固定"、真实费率一次都没用上（策略最后一次开仓 10-18，
+              # 而序列只从 10-29 开始）。往前翻 12 页 ≈ 333 天，回测和实盘都能用真实值。
+              out, after = [], None
+              for _ in range(pages):
+                  u = BASE + "/public/funding-rate-history?instId=%s&limit=100" % inst
+                  if after:
+                      u += "&after=%d" % after
+                  try:
+                      d = get(u)
+                  except Exception:
+                      break
+                  if not d:
+                      break
+                  out.extend(d)
+                  nxt = min(int(x["fundingTime"]) for x in d)
+                  if after is not None and nxt >= after:
+                      break
+                  after = nxt
+                  if len(d) < 100:
+                      break
+              return out
           # 1) 近端 200 根（欧易要用 1Dutc，1d 会报 Parameter bar error）
           recent = get(BASE + "/market/candles?instId=ETH-USDT&bar=1Dutc&limit=100")
           oldest = int(recent[-1][0])
@@ -129,7 +152,7 @@ jobs:
                 "最新:", rows[-1] if rows else "-")
           # 4) 资金费：ETH-USDT-SWAP 的 8h 结算费率(%)
           try:
-              fr = get(BASE + "/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100")
+              fr = fund_hist("ETH-USDT-SWAP")
               fr = sorted(fr, key=lambda x: int(x["fundingTime"]))
               with open("data/funding_eth_8h.csv", "w", newline="") as fh:
                   w = csv.writer(fh)
@@ -142,7 +165,7 @@ jobs:
           # 5) BTC / BNB 的资金费序列（各自 runner 计费用，之前是 11 月中旬的旧文件）
           for SYM, FN in [("BTC", "funding_btc_8h.csv"), ("BNB", "funding_bnb_8h.csv")]:
               try:
-                  fr2 = get(BASE + "/public/funding-rate-history?instId=%s-USDT-SWAP&limit=100" % SYM)
+                  fr2 = fund_hist("%s-USDT-SWAP" % SYM)
                   fr2 = sorted(fr2, key=lambda x: int(x["fundingTime"]))
                   with open("data/%s" % FN, "w", newline="") as fh:
                       w = csv.writer(fh)
