@@ -36,6 +36,21 @@ jobs:
                  "count": len(allb), "candles": allb}
           open("data/eth_1d.json", "w").write(json.dumps(out))
           print("wrote data/eth_1d.json, candles:", len(allb))
+          # 1b) BTC / BNB 各取 200 根，供各自 runner 用（让纸面撮合和下单在同一交易所）
+          for SYM in ["BTC", "BNB"]:
+              r1 = get(BASE + "/market/candles?instId=%s-USDT&bar=1Dutc&limit=100" % SYM)
+              o1 = get(BASE + "/market/history-candles?instId=%s-USDT&bar=1Dutc&limit=100&after=%d"
+                       % (SYM, int(r1[-1][0])))
+              sv, ab = set(), []
+              for b in r1 + o1:
+                  if b[0] not in sv:
+                      sv.add(b[0]); ab.append(b)
+              ab.sort(key=lambda b: int(b[0]), reverse=True)
+              open("data/%s_1d.json" % SYM.lower(), "w").write(json.dumps({
+                  "fetched_at": datetime.datetime.utcnow().isoformat() + "Z",
+                  "source": "okx", "instId": "%s-USDT" % SYM, "bar": "1Dutc",
+                  "count": len(ab), "candles": ab}))
+              print("wrote data/%s_1d.json, candles:" % SYM.lower(), len(ab))
           # 2) 长历史：用 history-candles 往前翻 20 页 = ~2000 根，写成长 CSV 供回测
           cur = int(recent[-1][0])          # 从最新已收盘那根往前
           long_rows, guard = [], 0
@@ -121,11 +136,23 @@ jobs:
               print("wrote data/funding_eth_8h.csv, 点数:", len(fr))
           except Exception as e:
               print("funding skip:", type(e).__name__, str(e)[:80])
+          # 5) BTC / BNB 的资金费序列（各自 runner 计费用，之前是 11 月中旬的旧文件）
+          for SYM, FN in [("BTC", "funding_btc_8h.csv"), ("BNB", "funding_bnb_8h.csv")]:
+              try:
+                  fr2 = get(BASE + "/public/funding-rate-history?instId=%s-USDT-SWAP&limit=100" % SYM)
+                  fr2 = sorted(fr2, key=lambda x: int(x["fundingTime"]))
+                  with open("data/%s" % FN, "w", newline="") as fh:
+                      w = csv.writer(fh)
+                      for x in fr2:
+                          w.writerow([int(x["fundingTime"]), round(float(x["fundingRate"]) * 100, 6)])
+                  print("wrote data/%s, 点数:" % FN, len(fr2))
+              except Exception as e:
+                  print("funding skip", SYM, type(e).__name__, str(e)[:60])
           PY
       - name: commit
         run: |
           git config user.name okx-feed-bot
           git config user.email okx-feed-bot@example.com
-          git add data/eth_1d.json data/eth_1d_long.csv data/btc_1d_long.csv data/breadth_1d.csv data/funding_eth_8h.csv
+          git add data/eth_1d.json data/btc_1d.json data/bnb_1d.json data/eth_1d_long.csv data/btc_1d_long.csv data/breadth_1d.csv data/funding_eth_8h.csv data/funding_btc_8h.csv data/funding_bnb_8h.csv
           git commit -m "feed $(date -u +%FT%TZ)" || echo "no change"
           git push
