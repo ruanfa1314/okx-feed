@@ -126,6 +126,14 @@ jobs:
               probe("oi_fine_%s" % per,
                     OKX + "/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=%s&limit=400" % per,
                     note="细粒度未平仓 %s" % per)
+          # taker 5m 默认只回最近 72 根（6h），13:00 不在里面；用 begin/end 把历史捞出来
+          _t13 = int(datetime.datetime(2026, 12, 13, 5, 0, tzinfo=datetime.timezone.utc).timestamp() * 1000)
+          probe("taker_hist_13h",
+                OKX + "/rubik/stat/taker-volume?instType=CONTRACTS&ccy=ETH&period=5m&begin=%d&end=%d&limit=400" % (_t13 - 7200000, _t13 + 7200000),
+                note="13:00 北京前后 2h 的 5m 主动买卖")
+          probe("oi_hist_13h",
+                OKX + "/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=5m&begin=%d&end=%d&limit=400" % (_t13 - 7200000, _t13 + 7200000),
+                note="13:00 北京前后 2h 的 5m 未平仓")
           probe("margin_loan", OKX + "/rubik/stat/margin/loan-ratio?ccy=ETH",
                 note="杠杆多空余额比")
           # 注：liquidation-orders / long-short-position-ratio 在欧易 v5 里是 404，
