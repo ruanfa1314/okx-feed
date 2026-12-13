@@ -1,1 +1,1 @@
-{"ok": false, "status": 404, "method": "GET", "path": "/api/v5/market/funding-rate?instId=ETH-USDT-SWAP", "signed": false, "fetched_at": "2026-12-13T16:07:40.218748+00:00", "truncated": false, "body": "{\"code\":\"404\",\"data\":[],\"msg\":\"Not Found\"}"}
+{"ok": false, "status": 404, "method": "GET", "path": "/api/v5/market/funding-rate/history?instId=ETH-USDT-SWAP&limit=5", "signed": false, "fetched_at": "2026-12-13T16:08:03.868331+00:00", "truncated": false, "body": "{\"code\":\"404\",\"data\":[],\"msg\":\"Not Found\"}"}
