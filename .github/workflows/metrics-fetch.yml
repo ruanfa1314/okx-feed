@@ -1,0 +1,139 @@
+name: metrics-fetch
+description: 用海外 runner 采集 ETH 结构性指标（资金费率 / 未平仓 / 多空比 / 主动买卖量 / 质押退出队列），写回仓库供本机读取
+on:
+  schedule:
+    - cron: "23 * * * *"     # 每小时第 23 分钟
+    - cron: "53 * * * *"     # 兜底
+  workflow_dispatch:
+    inputs:
+      oi_period:
+        description: 未平仓历史周期 (5m/1H/4H/1D)
+        required: false
+        default: "1H"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch metrics
+        env:
+          PERIOD: ${{ inputs.oi_period }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime, urllib.request, urllib.error, socket, time
+
+          socket.setdefaulttimeout(25)
+          OKX = "https://www.okx.com/api/v5"
+          PERIOD = (os.environ.get("PERIOD") or "1H").strip() or "1H"
+          out = {"fetched_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                 "ok": [], "failed": []}
+
+          def get(url, tries=3):
+              last = None
+              for a in range(tries):
+                  try:
+                      req = urllib.request.Request(url, headers={
+                          "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) metrics-fetch/1.0",
+                          "Accept": "application/json, */*"})
+                      with urllib.request.urlopen(req, timeout=25) as r:
+                          return r.read().decode("utf-8", "replace")
+                  except Exception as e:
+                      last = e
+                      time.sleep(2 * (a + 1))
+              raise last
+
+          def probe(name, url, keep=None, note=""):
+              """抓一个接口，成功就裁到 keep 字段（若有），失败记原因。"""
+              try:
+                  raw = get(url)
+                  try:
+                      j = json.loads(raw)
+                  except Exception:
+                      out["ok"].append({"name": name, "note": note,
+                                        "non_json": raw[:400]})
+                      return
+                  if isinstance(j, dict) and j.get("code") not in (None, "0"):
+                      out["failed"].append({"name": name, "url": url,
+                                            "error": "okx code=%s msg=%s" % (j.get("code"), j.get("msg"))})
+                      return
+                  data = j.get("data", j) if isinstance(j, dict) else j
+                  if keep and isinstance(data, list) and data and isinstance(data[0], dict):
+                      data = [{k: x.get(k) for k in keep if k in x} for x in data]
+                  elif isinstance(data, list) and len(data) > 200:
+                      data = data[:200]
+                  out["ok"].append({"name": name, "url": url, "note": note, "data": data})
+                  print("%-26s OK" % name)
+              except Exception as e:
+                  out["failed"].append({"name": name, "url": url,
+                                        "error": "%s: %s" % (type(e).__name__, str(e)[:140])})
+                  print("%-26s FAIL %s" % (name, str(e)[:80]))
+
+          # ---------- 1) 资金费率 ----------
+          probe("funding_current", OKX + "/public/funding-rate?instId=ETH-USDT-SWAP",
+                keep=["fundingRate", "settFundingRate", "nextFundingRate", "premium",
+                      "fundingTime", "nextFundingTime", "ts"],
+                note="当期/下期/已结算费率 + 溢价")
+          probe("funding_history", OKX + "/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100",
+                keep=["fundingRate", "fundingTime"],
+                note="近 100 期 8h 结算费率")
+          probe("funding_history_btc", OKX + "/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=48",
+                keep=["fundingRate", "fundingTime"], note="BTC 对照")
+
+          # ---------- 2) 未平仓合约 ----------
+          probe("oi_snapshot", OKX + "/public/open-interest?instType=SWAP",
+                note="全市场 SWAP 当前未平仓（取 ETH/BTC 两条即可）")
+          probe("oi_history", OKX + "/rubik/stat/contracts/open-interest-volume?instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
+                note="未平仓历史 %s" % PERIOD)
+          probe("oi_history_ccy", OKX + "/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=%s&limit=168" % PERIOD,
+                note="未平仓历史（按币种参数，备用写法）")
+
+          # ---------- 3) 多空比 / 主动买卖 ----------
+          probe("ls_account_ratio", OKX + "/rubik/stat/contracts/long-short-account-ratio?instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
+                note="多空账户比")
+          probe("ls_position_ratio", OKX + "/rubik/stat/contracts/long-short-position-ratio?instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
+                note="多空持仓人数比")
+          probe("taker_volume", OKX + "/rubik/stat/taker-volume?instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
+                note="主动买卖量（吃单方向）")
+          probe("taker_volume_ccy", OKX + "/rubik/stat/taker-volume?ccy=ETH&period=%s&limit=168" % PERIOD,
+                note="主动买卖量（币种参数，备用写法）")
+
+          # ---------- 4) 清算 ----------
+          probe("liquidation_orders", OKX + "/rubik/stat/contracts/liquidation-orders?instType=SWAP&period=%s&limit=168" % PERIOD,
+                note="清算单统计")
+
+          # ---------- 5) 质押退出队列（信标链，非欧易）----------
+          # 这几个端点不一定都在，探到哪个算哪个
+          probe("beacon_epoch_latest", "https://beaconcha.in/api/v1/epoch/latest",
+                note="最新 epoch 参与率/出块，看有没有队列字段")
+          probe("beacon_staking_charts", "https://beaconcha.in/api/v1/stakingchart",
+                note="staking 图表（可能含进入/退出队列）")
+          probe("beacon_pending", "https://beaconcha.in/api/v1/epoch/pending",
+                note="pending 队列")
+          probe("eth2_staking_api", "https://ethereum.org/staking/api/v1/queue",
+                note="ethereum.org staking 队列接口")
+          probe("ultrasound", "https://ultrasound.money/api/eth-supply",
+                note="ETH 供给（对照用）")
+
+          # ---------- 6) 行情快照（和指标对齐时间轴）----------
+          probe("ticker", OKX + "/market/ticker?instId=ETH-USDT",
+                keep=["last", "open24h", "high24h", "low24h", "vol24h", "ts", "sodUtc0"],
+                note="现货快照")
+          probe("swap_premium", OKX + "/public/mark-price?instType=SWAP&instId=ETH-USDT-SWAP",
+                note="标记价/指数价，看基差")
+
+          os.makedirs("data", exist_ok=True)
+          with open("data/metrics_latest.json", "w", encoding="utf-8") as fh:
+              json.dump(out, fh, ensure_ascii=False, indent=1)
+          print("wrote data/metrics_latest.json  ok=%d failed=%d" % (len(out["ok"]), len(out["failed"])))
+          for f in out["failed"]:
+              print("  FAIL %-24s %s" % (f["name"], f["error"][:110]))
+          PY
+      - name: commit
+        run: |
+          git config user.name metrics-fetch-bot
+          git config user.email metrics-fetch-bot@example.com
+          git add data/metrics_latest.json
+          git commit -m "metrics $(date -u +%FT%TZ)" || echo "no change"
+          git push
