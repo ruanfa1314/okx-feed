@@ -148,4 +148,11 @@ jobs:
           git config user.email news-fetch-bot@example.com
           git add data/news_latest.json
           git commit -m "news $(date -u +%FT%TZ)" || echo "no change"
-          git push
+          # 多个 workflow 会并发往 main 推，直接 push 会被拒；先 rebase 再推，失败重试
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push; then
+              echo "pushed on attempt $i"; exit 0
+            fi
+            echo "push attempt $i failed, retrying"; sleep $((i * 3))
+          done
+          echo "push failed after 5 attempts"; exit 1
