@@ -45,7 +45,9 @@ jobs:
               raise last
 
           def probe(name, url, keep=None, note=""):
-              """抓一个接口，成功就裁到 keep 字段（若有），失败记原因。"""
+              """抓一个接口，成功就裁到 keep 字段（若有），失败记原因。
+              关键：HTTP 4xx/5xx 的响应体里带着欧易的报错 msg，必须读出来，
+              否则只知道 400 不知道是哪个参数错了。"""
               try:
                   raw = get(url)
                   try:
@@ -64,11 +66,20 @@ jobs:
                   elif isinstance(data, list) and len(data) > 200:
                       data = data[:200]
                   out["ok"].append({"name": name, "url": url, "note": note, "data": data})
-                  print("%-26s OK" % name)
+                  print("%-34s OK" % name)
+              except urllib.error.HTTPError as e:
+                  body = ""
+                  try:
+                      body = e.read().decode("utf-8", "replace")[:300]
+                  except Exception:
+                      pass
+                  out["failed"].append({"name": name, "url": url,
+                                        "error": "HTTP %s %s" % (e.code, body)})
+                  print("%-34s HTTP %s %s" % (name, e.code, body[:120]))
               except Exception as e:
                   out["failed"].append({"name": name, "url": url,
                                         "error": "%s: %s" % (type(e).__name__, str(e)[:140])})
-                  print("%-26s FAIL %s" % (name, str(e)[:80]))
+                  print("%-34s FAIL %s" % (name, str(e)[:80]))
 
           # ---------- 1) 资金费率 ----------
           probe("funding_current", OKX + "/public/funding-rate?instId=ETH-USDT-SWAP",
@@ -100,22 +111,42 @@ jobs:
               probe("ls_position_ratio[" + q.split("=")[0] + "]",
                     OKX + "/rubik/stat/contracts/long-short-position-ratio?" + q + "&period=%s&limit=168" % PERIOD,
                     note="多空持仓人数比")
-          for q in ["ccy=ETH", "cfCode=ETHUSD", "instFamily=ETH-USD", "instId=ETH-USDT-SWAP"]:
-              probe("taker_volume[" + q.split("=")[0] + "]",
-                    OKX + "/rubik/stat/taker-volume?" + q + "&period=%s&limit=168" % PERIOD,
+          # taker-volume 四种写法全 400，把可能的参数组合都探一遍，
+          # 靠 400 响应体里的 msg 反推正确参数名
+          for q in ["cfCode=ETHUSD&period=%s&limit=168" % PERIOD,
+                    "cfCode=ETHUSD&period=%s" % PERIOD,
+                    "instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
+                    "instId=ETH-USDT-SWAP&instType=SWAP&period=%s" % PERIOD,
+                    "instFamily=ETH-USD&instType=SWAP&period=%s" % PERIOD,
+                    "ccy=ETH&instType=SWAP&period=%s" % PERIOD,
+                    "cfCode=ETH-USD&period=%s" % PERIOD,
+                    "ccy=ETH&period=%s&begin=1796900000000&end=1797200000000" % PERIOD]:
+              probe("taker_volume[" + q[:26] + "]",
+                    OKX + "/rubik/stat/taker-volume?" + q,
                     note="主动买卖量（吃单方向）")
-          for q in ["ccy=ETH", "cfCode=ETHUSD", "instId=ETH-USDT-SWAP"]:
-              probe("long_short_ratio[" + q.split("=")[0] + "]",
-                    OKX + "/rubik/stat/contracts/long-short-account-ratio?" + q + "&period=%s" % PERIOD,
-                    note="多空账户比（不带 limit）")
+          # 路径变体：也许不在 /rubik/stat/ 根下
+          for p in ["/rubik/stat/contracts/taker-volume", "/rubik/stat/taker-volume-history",
+                    "/rubik/stat/contracts/active-buy-sell"]:
+              probe("taker_path" + p.split("/")[-1][:14],
+                    OKX + p + "?ccy=ETH&period=%s&limit=168" % PERIOD,
+                    note="taker 路径变体")
 
           # ---------- 4) 清算 / 爆仓 ----------
-          for q in ["instType=SWAP", "ccy=ETH", "instId=ETH-USDT-SWAP"]:
-              probe("liquidation[" + q.split("=")[0] + "]",
-                    OKX + "/rubik/stat/contracts/liquidation-orders?" + q + "&period=%s&limit=168" % PERIOD,
+          for q in ["instType=SWAP&period=%s&limit=168" % PERIOD,
+                    "ccy=ETH&period=%s&limit=168" % PERIOD,
+                    "instId=ETH-USDT-SWAP&period=%s" % PERIOD,
+                    "cfCode=ETHUSD&period=%s" % PERIOD]:
+              probe("liquidation[" + q[:20] + "]",
+                    OKX + "/rubik/stat/contracts/liquidation-orders?" + q,
                     note="清算单统计")
           probe("margin_loan", OKX + "/rubik/stat/margin/loan-ratio?ccy=ETH",
                 note="杠杆多空余额比")
+          # 多空持仓人数比的正确路径再试一次
+          for p in ["/rubik/stat/contracts/long-short-position-ratio",
+                    "/rubik/stat/contracts/position-ratio"]:
+              probe("posratio" + p.split("/")[-1][:12],
+                    OKX + p + "?ccy=ETH&period=%s&limit=168" % PERIOD,
+                    note="多空持仓比路径变体")
 
           # ---------- 5) 质押退出队列（信标链，非欧易）----------
           # beaconcha.in 的 /api/v1/* 现在要 API key（返 401），所以这里探公共信标 RPC
