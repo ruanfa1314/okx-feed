@@ -1,0 +1,143 @@
+name: news-fetch
+description: 用海外 GitHub runner 抓英文加密媒体 RSS，把结果写回仓库供本机读取（本机被墙，拿不到这些源）
+on:
+  schedule:
+    - cron: "17 * * * *"     # 每小时第 17 分钟
+    - cron: "47 * * * *"     # 兜底一次，防 Actions 调度延迟
+  workflow_dispatch:
+    inputs:
+      keywords:
+        description: 只保留标题/摘要命中这些词的条目（逗号分隔，留空=全收）
+        required: false
+        default: ""
+      limit:
+        description: 每个源最多取多少条
+        required: false
+        default: "40"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch crypto news rss
+        env:
+          KEYWORDS: ${{ inputs.keywords }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, html, datetime, urllib.request, urllib.error, socket, email.utils
+
+          socket.setdefaulttimeout(25)
+
+          SOURCES = [
+              ("coindesk",     "https://www.coindesk.com/arc/outboundfeeds/rss/"),
+              ("cointelegraph","https://cointelegraph.com/rss"),
+              ("theblock",     "https://www.theblock.co/rss.xml"),
+              ("decrypt",      "https://decrypt.co/feed"),
+              ("newsbtc",      "https://www.newsbtc.com/feed"),
+              ("bitcoinmag",   "https://bitcoinmagazine.com/.rss/full/"),
+              ("cryptopotato", "https://cryptopotato.com/feed"),
+              ("u.today",      "https://u.today/rss/xml"),
+          ]
+
+          LIMIT = int(os.environ.get("LIMIT") or 40)
+          RAW_KW = (os.environ.get("KEYWORDS") or "").strip()
+          KW = [k.strip().lower() for k in RAW_KW.split(",") if k.strip()]
+
+          def fetch(url):
+              req = urllib.request.Request(url, headers={
+                  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) news-fetch/1.0",
+                  "Accept": "application/rss+xml, application/xml, text/xml, */*",
+              })
+              with urllib.request.urlopen(req, timeout=25) as r:
+                  return r.read().decode("utf-8", "replace")
+
+          def strip_tags(s):
+              s = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", s, flags=re.S)
+              s = re.sub(r"<[^>]+>", " ", s)
+              s = html.unescape(s)
+              return re.sub(r"\s+", " ", s).strip()
+
+          def parse(xml, source):
+              items = re.findall(r"<item>(.*?)</item>", xml, re.S)
+              if not items:
+                  items = re.findall(r"<entry>(.*?)</entry>", xml, re.S)
+              out = []
+              for it in items[:LIMIT]:
+                  def tag(name):
+                      m = re.search(r"<%s[^>]*>(.*?)</%s>" % (name, name), it, re.S)
+                      if not m:
+                          m = re.search(r"<%s[^>]*/>" % name, it, re.S)
+                          return ""
+                      return strip_tags(m.group(1))
+                  title = tag("title")
+                  link = tag("link")
+                  if not link:
+                      m = re.search(r'<link[^>]*href="([^"]+)"', it)
+                      link = m.group(1) if m else ""
+                  desc = tag("description") or tag("summary") or tag("content")
+                  pub = tag("pubDate") or tag("published") or tag("updated")
+                  iso = ""
+                  if pub:
+                      try:
+                          iso = email.utils.parsedate_to_datetime(pub).astimezone(
+                              datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                      except Exception:
+                          iso = pub
+                  if not title:
+                      continue
+                  out.append({
+                      "source": source, "title": title[:300], "link": link,
+                      "published_utc": iso, "published_raw": pub,
+                      "summary": desc[:600],
+                  })
+              return out
+
+          all_items, errors = [], []
+          for name, url in SOURCES:
+              try:
+                  got = parse(fetch(url), name)
+                  print("%-13s OK  %d items" % (name, len(got)))
+                  all_items.extend(got)
+              except Exception as e:
+                  errors.append({"source": name, "error": "%s: %s" % (type(e).__name__, str(e)[:160])})
+                  print("%-13s FAIL %s: %s" % (name, type(e).__name__, str(e)[:100]))
+
+          if KW:
+              before = len(all_items)
+              all_items = [x for x in all_items
+                           if any(k in (x["title"] + " " + x["summary"]).lower() for k in KW)]
+              print("keyword filter %s: %d -> %d" % (KW, before, len(all_items)))
+
+          # 去重（同标题只留一条）+ 按时间倒序
+          seen, dedup = set(), []
+          for x in sorted(all_items, key=lambda y: y["published_utc"] or "", reverse=True):
+              key = re.sub(r"\W+", "", x["title"].lower())[:80]
+              if key in seen:
+                  continue
+              seen.add(key)
+              dedup.append(x)
+
+          os.makedirs("data", exist_ok=True)
+          payload = {
+              "fetched_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "keywords": KW,
+              "count": len(dedup),
+              "sources_ok": [n for n, _ in SOURCES if not any(e["source"] == n for e in errors)],
+              "sources_failed": errors,
+              "items": dedup,
+          }
+          with open("data/news_latest.json", "w", encoding="utf-8") as fh:
+              json.dump(payload, fh, ensure_ascii=False, indent=1)
+          print("wrote data/news_latest.json, items:", len(dedup),
+                "ok:", len(payload["sources_ok"]), "failed:", len(errors))
+          PY
+      - name: commit
+        run: |
+          git config user.name news-fetch-bot
+          git config user.email news-fetch-bot@example.com
+          git add data/news_latest.json
+          git commit -m "news $(date -u +%FT%TZ)" || echo "no change"
+          git push
