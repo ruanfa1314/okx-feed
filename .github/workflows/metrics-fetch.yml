@@ -104,17 +104,20 @@ jobs:
                 note="清算单统计")
 
           # ---------- 5) 质押退出队列（信标链，非欧易）----------
-          # 这几个端点不一定都在，探到哪个算哪个
-          probe("beacon_epoch_latest", "https://beaconcha.in/api/v1/epoch/latest",
-                note="最新 epoch 参与率/出块，看有没有队列字段")
-          probe("beacon_staking_charts", "https://beaconcha.in/api/v1/stakingchart",
-                note="staking 图表（可能含进入/退出队列）")
-          probe("beacon_pending", "https://beaconcha.in/api/v1/epoch/pending",
-                note="pending 队列")
-          probe("eth2_staking_api", "https://ethereum.org/staking/api/v1/queue",
-                note="ethereum.org staking 队列接口")
-          probe("ultrasound", "https://ultrasound.money/api/eth-supply",
-                note="ETH 供给（对照用）")
+          # beaconcha.in 的 /api/v1/* 现在要 API key（返 401），所以这里探公共信标 RPC
+          # 和几个聚合站；探到哪个算哪个，全挂也不影响欧易那部分。
+          probe("beacon_health", "https://ethereum-beacon-chain.publicnode.com/eth/v1/node/health",
+                note="公共信标 RPC 是否可用")
+          probe("beacon_sync", "https://ethereum-beacon-chain.publicnode.com/eth/v1/beacon/states/head/finality_checkpoints",
+                note="信标链 head 状态")
+          probe("beaconcha_epoch", "https://beaconcha.in/api/v1/epoch/latest",
+                note="beaconcha.in（已知要 key，探一下确认）")
+          probe("llama_staking", "https://api.llama.fi/staking",
+                note="DefiLlama staking 聚合")
+          probe("llama_summary", "https://api.llama.fi/summary/eth2",
+                note="DefiLlama eth2 摘要")
+          probe("ultrasound_root", "https://ultrasound.money/api/",
+                note="ultrasound.money API 根")
 
           # ---------- 6) 行情快照（和指标对齐时间轴）----------
           probe("ticker", OKX + "/market/ticker?instId=ETH-USDT",
@@ -136,4 +139,11 @@ jobs:
           git config user.email metrics-fetch-bot@example.com
           git add data/metrics_latest.json
           git commit -m "metrics $(date -u +%FT%TZ)" || echo "no change"
-          git push
+          # 多个 workflow 会并发往 main 推，直接 push 会被拒；先 rebase 再推，失败重试
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push; then
+              echo "pushed on attempt $i"; exit 0
+            fi
+            echo "push attempt $i failed, retrying"; sleep $((i * 3))
+          done
+          echo "push failed after 5 attempts"; exit 1
