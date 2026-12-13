@@ -111,42 +111,16 @@ jobs:
               probe("ls_position_ratio[" + q.split("=")[0] + "]",
                     OKX + "/rubik/stat/contracts/long-short-position-ratio?" + q + "&period=%s&limit=168" % PERIOD,
                     note="多空持仓人数比")
-          # taker-volume 四种写法全 400，把可能的参数组合都探一遍，
-          # 靠 400 响应体里的 msg 反推正确参数名
-          for q in ["cfCode=ETHUSD&period=%s&limit=168" % PERIOD,
-                    "cfCode=ETHUSD&period=%s" % PERIOD,
-                    "instId=ETH-USDT-SWAP&period=%s&limit=168" % PERIOD,
-                    "instId=ETH-USDT-SWAP&instType=SWAP&period=%s" % PERIOD,
-                    "instFamily=ETH-USD&instType=SWAP&period=%s" % PERIOD,
-                    "ccy=ETH&instType=SWAP&period=%s" % PERIOD,
-                    "cfCode=ETH-USD&period=%s" % PERIOD,
-                    "ccy=ETH&period=%s&begin=1796900000000&end=1797200000000" % PERIOD]:
-              probe("taker_volume[" + q[:26] + "]",
-                    OKX + "/rubik/stat/taker-volume?" + q,
-                    note="主动买卖量（吃单方向）")
-          # 路径变体：也许不在 /rubik/stat/ 根下
-          for p in ["/rubik/stat/contracts/taker-volume", "/rubik/stat/taker-volume-history",
-                    "/rubik/stat/contracts/active-buy-sell"]:
-              probe("taker_path" + p.split("/")[-1][:14],
-                    OKX + p + "?ccy=ETH&period=%s&limit=168" % PERIOD,
-                    note="taker 路径变体")
-
-          # ---------- 4) 清算 / 爆仓 ----------
-          for q in ["instType=SWAP&period=%s&limit=168" % PERIOD,
-                    "ccy=ETH&period=%s&limit=168" % PERIOD,
-                    "instId=ETH-USDT-SWAP&period=%s" % PERIOD,
-                    "cfCode=ETHUSD&period=%s" % PERIOD]:
-              probe("liquidation[" + q[:20] + "]",
-                    OKX + "/rubik/stat/contracts/liquidation-orders?" + q,
-                    note="清算单统计")
+          # taker-volume 的正确参数（从 400 响应体反推出来的）：
+          #   instType 只收 SPOT / CONTRACTS（不是 SWAP），且必须同时给 ccy
+          probe("taker_volume", OKX + "/rubik/stat/taker-volume?instType=CONTRACTS&ccy=ETH&period=%s&limit=168" % PERIOD,
+                note="主动买卖量（吃单方向），instType=CONTRACTS + ccy=ETH")
+          probe("taker_volume_spot", OKX + "/rubik/stat/taker-volume?instType=SPOT&ccy=ETH&period=%s&limit=168" % PERIOD,
+                note="现货主动买卖量")
           probe("margin_loan", OKX + "/rubik/stat/margin/loan-ratio?ccy=ETH",
                 note="杠杆多空余额比")
-          # 多空持仓人数比的正确路径再试一次
-          for p in ["/rubik/stat/contracts/long-short-position-ratio",
-                    "/rubik/stat/contracts/position-ratio"]:
-              probe("posratio" + p.split("/")[-1][:12],
-                    OKX + p + "?ccy=ETH&period=%s&limit=168" % PERIOD,
-                    note="多空持仓比路径变体")
+          # 注：liquidation-orders / long-short-position-ratio 在欧易 v5 里是 404，
+          #     这两个指标没有公开 REST 接口，别再用例探了
 
           # ---------- 5) 质押退出队列（信标链，非欧易）----------
           # beaconcha.in 的 /api/v1/* 现在要 API key（返 401），所以这里探公共信标 RPC
