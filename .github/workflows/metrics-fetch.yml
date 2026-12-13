@@ -117,6 +117,15 @@ jobs:
                 note="主动买卖量（吃单方向），instType=CONTRACTS + ccy=ETH")
           probe("taker_volume_spot", OKX + "/rubik/stat/taker-volume?instType=SPOT&ccy=ETH&period=%s&limit=168" % PERIOD,
                 note="现货主动买卖量")
+          # 细粒度：小时级聚合会把"扫货"和"回落"混在一根里，拆到 5m/15m 才能看清
+          # 13:00 那一小时内部到底是主动买主导还是主动卖主导
+          for per in ["5m", "15m", "30m"]:
+              probe("taker_fine_%s" % per,
+                    OKX + "/rubik/stat/taker-volume?instType=CONTRACTS&ccy=ETH&period=%s&limit=400" % per,
+                    note="细粒度主动买卖 %s" % per)
+              probe("oi_fine_%s" % per,
+                    OKX + "/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=%s&limit=400" % per,
+                    note="细粒度未平仓 %s" % per)
           probe("margin_loan", OKX + "/rubik/stat/margin/loan-ratio?ccy=ETH",
                 note="杠杆多空余额比")
           # 注：liquidation-orders / long-short-position-ratio 在欧易 v5 里是 404，
