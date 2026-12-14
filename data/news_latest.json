@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T04:26:31Z",
+ "fetched_at": "2026-12-14T04:39:13Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+   "published_utc": "2026-12-14T04:34:37Z",
+   "published_raw": "Mon, 14 Dec 2026 04:34:37 +0000",
+   "summary": "The bitcoin OG received 3,901 BTC when the stack was valued at about $35.77 million in 2020., according to onchain data."
+  },
   {
    "source": "newsbtc",
    "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
@@ -1033,14 +1041,6 @@
    "published_utc": "2026-12-10T19:16:03Z",
    "published_raw": "Thu, 10 Dec 2026 19:16:03 +0000",
    "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-   "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-   "published_utc": "2026-12-10T18:57:02Z",
-   "published_raw": "Thu, 10 Dec 2026 18:57:02 +0000",
-   "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4."
   },
   {
    "source": "decrypt",
