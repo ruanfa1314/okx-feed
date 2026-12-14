@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-14T04:39:13Z",
+ "fetched_at": "2026-12-14T21:42:32Z",
  "keywords": [],
- "count": 153,
+ "count": 154,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -18,6 +18,638 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+   "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T21:27:06Z",
+   "published_raw": "Mon, 14 Dec 2026 21:27:06 +0000",
+   "summary": "The international operation targeted over 300 servers and domains, with US authorities seizing stablecoins through orders issued to Tether."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Strategy’s $5 billion buyback spree could leave half its original STRC shares in circulation",
+   "link": "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
+   "published_utc": "2026-12-14T21:20:06Z",
+   "published_raw": "Mon, 14 Dec 2026 21:20:06 +0000",
+   "summary": "Strategy spent nearly 13 times more on repurchasing its preferred stock than on acquiring Bitcoin last week, as its common shares continued to slide. In a Dec. 14 filing with the US Securities and Exchange Commission (SEC), the world's largest corporate Bitcoin holder disclosed that it raised $364.9 million through the sale of approximately 5.55… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "This Token’s Near-Total Collapse Exposes the Risk of Relying on Exchange Listings: Analyst",
+   "link": "https://cryptopotato.com/this-tokens-near-total-collapse-exposes-the-risk-of-relying-on-exchange-listings-analyst/",
+   "published_utc": "2026-12-14T21:09:15Z",
+   "published_raw": "Mon, 14 Dec 2026 21:09:15 +0000",
+   "summary": "Acala users have until February 2027 to withdraw external assets, but ACA and KAR will remain on their respective blockchains."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
+   "link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
+   "published_utc": "2026-12-14T20:50:38Z",
+   "published_raw": "Mon, 14 Dec 2026 20:50:38 +0000",
+   "summary": "▶ Bitcoin Magazine Peter Schiff Debates Bitcoin’s Post-Quantum Future Peter Schiff says asteroid mining and lab-made gold are no threat to gold, but AI cracking the cryptography behind Bitcoin is \"a real risk. This post Peter Schiff Debates Bitcoin’s Post-Quantum Future first appeared on Bitcoin Magazine and is written by Patrick Green ."
+  },
+  {
+   "source": "decrypt",
+   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+   "published_utc": "2026-12-14T20:36:02Z",
+   "published_raw": "Mon, 14 Dec 2026 20:36:02 +0000",
+   "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy."
+  },
+  {
+   "source": "theblock",
+   "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "link": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "published_utc": "2026-12-14T20:32:08Z",
+   "published_raw": "Mon, 14 Dec 2026 20:32:08 +0000",
+   "summary": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "AI is changing the world while we’re all busy making video games",
+   "link": "https://cryptoslate.com/ai-is-changing-the-world-while-were-all-busy-making-video-games/",
+   "published_utc": "2026-12-14T20:10:12Z",
+   "published_raw": "Mon, 14 Dec 2026 20:10:12 +0000",
+   "summary": "I can show you what’s improved in my game in about five seconds. How do I show you a software company losing a customer? Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T20:08:57Z",
+   "published_raw": "Mon, 14 Dec 2026 20:08:57 +0000",
+   "summary": "The Ethereum blockchain explorer is applying security patches and rotating credentials as it investigates whether user data was compromised."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Polymarket Launches NEX, a Rebuilt Exchange That Places Orders About 200x Faster",
+   "link": "https://cryptopotato.com/polymarket-launches-nex-a-rebuilt-exchange-that-places-orders-about-200x-faster/",
+   "published_utc": "2026-12-14T19:44:59Z",
+   "published_raw": "Mon, 14 Dec 2026 19:44:59 +0000",
+   "summary": "[PRESS RELEASE – New York, United States, December 14th, 2026] Built from scratch in about four months, the new exchange cuts order times from more than a second to milliseconds and handles 10x the trading volume Orders on Polymarket now go through in milliseconds instead of seconds. NEX, Polymarket’s new exchange, went live today on […]"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
+   "link": "https://cryptopotato.com/can-cardano-ada-plunge-to-0-10-by-christmas-3-ais-weigh-in/",
+   "published_utc": "2026-12-14T19:38:10Z",
+   "published_raw": "Mon, 14 Dec 2026 19:38:10 +0000",
+   "summary": "Gemini predicted that rather than extending its decline, ADA could stage a Santa Claus rally and climb above $0.15."
+  },
+  {
+   "source": "decrypt",
+   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+   "published_utc": "2026-12-14T19:36:04Z",
+   "published_raw": "Mon, 14 Dec 2026 19:36:04 +0000",
+   "summary": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
+   "link": "https://cryptoslate.com/bitcoin-shorts-have-tripled-but-two-catalysts-could-turn-the-tables-on-the-bears/",
+   "published_utc": "2026-12-14T19:10:08Z",
+   "published_raw": "Mon, 14 Dec 2026 19:10:08 +0000",
+   "summary": "Tuesday’s producer-price report gives traders a test of whether any futures rally can hold in the Bitcoin spot market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+   "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+   "published_utc": "2026-12-14T19:09:41Z",
+   "published_raw": "Mon, 14 Dec 2026 19:09:41 +0000",
+   "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety",
+   "link": "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/",
+   "published_utc": "2026-12-14T18:34:38Z",
+   "published_raw": "Mon, 14 Dec 2026 18:34:38 +0000",
+   "summary": "Belshe says under the proposed choices, users could face transaction costs up to 10 times more expensive just to avoid operational risks."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report",
+   "link": "https://bitcoinmagazine.com/news/trump-media-djt-shareholders-approve",
+   "published_utc": "2026-12-14T18:30:00Z",
+   "published_raw": "Mon, 14 Dec 2026 18:30:00 +0000",
+   "summary": "Bitcoin Magazine Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report Trump Media shareholders approved a merger with fusion company TAE on Monday, the New York Times reported, as bitcoin backs its $450 million in loans and coins moved to Binance. This post Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+   "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T18:18:19Z",
+   "published_raw": "Mon, 14 Dec 2026 18:18:19 +0000",
+   "summary": "The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it",
+   "link": "https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/",
+   "published_utc": "2026-12-14T18:00:58Z",
+   "published_raw": "Mon, 14 Dec 2026 18:00:58 +0000",
+   "summary": "Bitnomial can carry Friday’s rate and settlement price through Sunday’s reopening, when both futures can reprice. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+   "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+   "published_utc": "2026-12-14T17:46:03Z",
+   "published_raw": "Mon, 14 Dec 2026 17:46:03 +0000",
+   "summary": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry."
+  },
+  {
+   "source": "theblock",
+   "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+   "published_utc": "2026-12-14T17:40:15Z",
+   "published_raw": "Mon, 14 Dec 2026 17:40:15 +0000",
+   "summary": "Mallers warned that compromising property rights would make Bitcoin (BTC) forever irrelevant to the world."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T17:27:42Z",
+   "published_raw": "Mon, 14 Dec 2026 17:27:42 +0000",
+   "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million."
+  },
+  {
+   "source": "decrypt",
+   "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+   "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+   "published_utc": "2026-12-14T17:21:18Z",
+   "published_raw": "Mon, 14 Dec 2026 17:21:18 +0000",
+   "summary": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?",
+   "link": "https://cryptopotato.com/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-1m-btc/",
+   "published_utc": "2026-12-14T17:16:13Z",
+   "published_raw": "Mon, 14 Dec 2026 17:16:13 +0000",
+   "summary": "A rare buying opportunity or more pain ahead for BTC?"
+  },
+  {
+   "source": "decrypt",
+   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+   "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+   "published_utc": "2026-12-14T17:06:54Z",
+   "published_raw": "Mon, 14 Dec 2026 17:06:54 +0000",
+   "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability."
+  },
+  {
+   "source": "theblock",
+   "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
+   "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
+   "published_utc": "2026-12-14T17:01:39Z",
+   "published_raw": "Mon, 14 Dec 2026 17:01:39 +0000",
+   "summary": "Neel Kashkari contrasted AI with crypto on \"Face the Nation\", a day after Fed Governor Christopher Waller weighed in on DeFi."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Houthis claim attack on Saudi Arabia’s Hormuz bypass. Here’s why Yanbu matters",
+   "link": "https://cryptoslate.com/houthis-claim-attack-on-saudi-arabias-hormuz-bypass-heres-why-yanbu-matters/",
+   "published_utc": "2026-12-14T17:00:58Z",
+   "published_raw": "Mon, 14 Dec 2026 17:00:58 +0000",
+   "summary": "An advisory recorded an unverified Houthi claim, and the early Monday oil market showed little sign of a race for near-term barrels. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Trezor Data Breach Hits 114,133 Customers: Are Crypto Wallets Safe?",
+   "link": "https://www.newsbtc.com/crypto-news/trezor-data-breach-114000-customers/",
+   "published_utc": "2026-12-14T16:56:51Z",
+   "published_raw": "Mon, 14 Dec 2026 16:56:51 +0000",
+   "summary": "Trezor says 114,133 customers are affected across two datasets in the Skladon breach. Most of the older records date to 2021, raising fresh privacy and phishing concerns."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "The Global Issue:",
+   "link": "https://bitcoinmagazine.com/print/the-global-issue",
+   "published_utc": "2026-12-14T16:56:20Z",
+   "published_raw": "Mon, 14 Dec 2026 16:56:20 +0000",
+   "summary": "Bitcoin Magazine The Global Issue: The Global Issue takes a trip away from the Western-centric markets and political arena to see what Bitcoiners are actually using Bitcoin for in the rest of the world. This post The Global Issue: first appeared on Bitcoin Magazine and is written by Shinobi ."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
+   "link": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
+   "published_utc": "2026-12-14T16:55:00Z",
+   "published_raw": "Mon, 14 Dec 2026 16:55:00 +0000",
+   "summary": "Bitcoin Magazine Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End Bitget unveiled a post-quantum roadmap Monday, saying it will move its long-held cold-storage bitcoin to fresh addresses with unexposed public keys before the end of 2026. This post Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Tom Lee Calls the Timing ‘Optimal’ as BitMine Pushes ETH Holdings Past 6.1M",
+   "link": "https://cryptopotato.com/tom-lee-calls-the-timing-optimal-as-bitmine-pushes-eth-holdings-past-6-1m/",
+   "published_utc": "2026-12-14T16:50:27Z",
+   "published_raw": "Mon, 14 Dec 2026 16:50:27 +0000",
+   "summary": "The buyback came at an average of $11.81 a share, against $22.48 at BitMine's last repurchase in October and the $14.24 Tom Lee paid for his own shares on December 1."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
+   "link": "https://bitcoinmagazine.com/news/fed-officials-call-for-more-rate-hikes",
+   "published_utc": "2026-12-14T16:30:52Z",
+   "published_raw": "Mon, 14 Dec 2026 16:30:52 +0000",
+   "summary": "Bitcoin Magazine Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’ St. Louis Fed President Alberto Musalem said more rate hikes are needed “through the spring,” a day after Minneapolis Fed President Neel Kashkari said crypto has no use case. This post Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "decrypt",
+   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+   "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+   "published_utc": "2026-12-14T16:23:12Z",
+   "published_raw": "Mon, 14 Dec 2026 16:23:12 +0000",
+   "summary": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ripple Price Analysis: XRP Escapes Channel Breakdown – Can the Recovery Last?",
+   "link": "https://cryptopotato.com/ripple-price-analysis-xrp-escapes-channel-breakdown-can-the-recovery-last/",
+   "published_utc": "2026-12-14T16:18:06Z",
+   "published_raw": "Mon, 14 Dec 2026 16:18:06 +0000",
+   "summary": "XRP is trying to stabilize around $0.78 after an early-December sell-off briefly took it to approximately $0.64. The rebound has lifted the price back above the lower boundary of its long-term descending channel. However, the asset is still trading well below key resistance, so it is not yet clear whether this is a durable base […]"
+  },
+  {
+   "source": "theblock",
+   "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
+   "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+   "published_utc": "2026-12-14T16:06:08Z",
+   "published_raw": "Mon, 14 Dec 2026 16:06:08 +0000",
+   "summary": "Tether says it froze more than 3,800 wallets with law enforcement, bringing its total to 10,100+ wallets and $7.2 billion in USDT frozen."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Price Analysis: Will This 4-Hour Setup Send BTC Back to $40K?",
+   "link": "https://cryptopotato.com/bitcoin-price-analysis-will-this-4-hour-setup-send-btc-back-to-40k/",
+   "published_utc": "2026-12-14T16:03:10Z",
+   "published_raw": "Mon, 14 Dec 2026 16:03:10 +0000",
+   "summary": "Bitcoin remains under pressure after its rebound from the early-December crash stalled below the $50K resistance zone. With BTC now trading around $47K, a potential bearish pattern is forming on the 4-hour chart, which can expose the critical $40K support level once more. Meanwhile, funding rates have cooled back toward neutral after a brief negative […]"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "XRP fell 16.6% against the yen. Why would a new loan take 19.9% more tokens?",
+   "link": "https://cryptoslate.com/xrp-fell-16-6-against-the-yen-why-would-a-new-loan-take-19-9-more-tokens/",
+   "published_utc": "2026-12-14T16:00:58Z",
+   "published_raw": "Mon, 14 Dec 2026 16:00:58 +0000",
+   "summary": "At the Dec. 13 close, the modeled pledge for a ¥50 million business loan reached about 1.31 million XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Trezor shipping partner leak widens to include 114,000 customers",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
+   "published_utc": "2026-12-14T15:23:36Z",
+   "published_raw": "Mon, 14 Dec 2026 15:23:36 +0000",
+   "summary": "Leaked Trezor customer records included years-old customer names and addresses that should have been anonymized."
+  },
+  {
+   "source": "theblock",
+   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
+   "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
+   "published_utc": "2026-12-14T15:16:32Z",
+   "published_raw": "Mon, 14 Dec 2026 15:16:32 +0000",
+   "summary": "Kraken has launched Onchain Borrow, a product that lets users borrow USDC against their bitcoin without having to sell it."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Nearly 6% of Kaspa’s circulating supply moved into a single recovery wallet after Ledger’s security warning",
+   "link": "https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/",
+   "published_utc": "2026-12-14T15:00:47Z",
+   "published_raw": "Mon, 14 Dec 2026 15:00:47 +0000",
+   "summary": "Unlost claims custody after the Entity X transfer, while Ledger reviews reports of customer losses and the cause of the transfer remains unverified. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers",
+   "link": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets",
+   "published_utc": "2026-12-14T14:48:04Z",
+   "published_raw": "Mon, 14 Dec 2026 14:48:04 +0000",
+   "summary": "Bitcoin Magazine Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers Trezor said Skladon, its delivery partner, confirmed leaks of 10,169 recent orders and 103,964 older orders it failed to anonymize, following the roughly 27,000 orders exposed in November. This post Trezor Says Skladon Leaked Two More Datasets Covering 114,133 Customers first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "theblock",
+   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
+   "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+   "published_utc": "2026-12-14T14:39:11Z",
+   "published_raw": "Mon, 14 Dec 2026 14:39:11 +0000",
+   "summary": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside",
+   "link": "https://cryptopotato.com/drake-loses-big-crypto-bet-as-anthony-joshua-beats-tyson-fury-details-inside/",
+   "published_utc": "2026-12-14T14:33:03Z",
+   "published_raw": "Mon, 14 Dec 2026 14:33:03 +0000",
+   "summary": "Backing \"The Gypsy King\" turned out to be the wrong call."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
+   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327",
+   "published_utc": "2026-12-14T14:31:50Z",
+   "published_raw": "Mon, 14 Dec 2026 14:31:50 +0000",
+   "summary": "Bitcoin Magazine Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC Strive bought 99 bitcoin for $5 million at an average of $50,327 per coin, lifting its holdings to 44,310 BTC, which it valued at $2.06 billion as of Dec. 11. This post Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin is fighting to hold $47,000, and Oracle could make that battle harder tonight",
+   "link": "https://cryptoslate.com/bitcoin-is-fighting-to-hold-47000-and-oracle-could-make-that-battle-harder-tonight/",
+   "published_utc": "2026-12-14T14:30:57Z",
+   "published_raw": "Mon, 14 Dec 2026 14:30:57 +0000",
+   "summary": "Oracle reports after Monday’s close. Peer swap spreads and Nasdaq-100 futures could help show how far any repricing reaches. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "MovitOn Enters into a US$10 Million Investment Commitment with GEM Digital",
+   "link": "https://cryptopotato.com/moviton-enters-into-a-us10-million-investment-commitment-with-gem-digital/",
+   "published_utc": "2026-12-14T14:19:50Z",
+   "published_raw": "Mon, 14 Dec 2026 14:19:50 +0000",
+   "summary": "[PRESS RELEASE – Dubai, United Arab Emirates, December 14th, 2026] MovitOn Ltd., the company behind the MVON token and a Web3-powered peer-to-peer ecosystem, has secured an investment commitment of up to US$10 million from GEM Digital Limited. The agreement, dated December 3, 2026, is structured to run for up to 36 months (3 years) from […]"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork",
+   "link": "https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof",
+   "published_utc": "2026-12-14T14:15:00Z",
+   "published_raw": "Mon, 14 Dec 2026 14:15:00 +0000",
+   "summary": "Bitcoin Magazine David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork The ecash inventor released Q-Proof on Sunday, letting holders tie coins to a post-quantum key through their wallet’s Sign Message feature, and said the project has no token. This post David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin miners escaped much of Texas’s grid review, but their AI ambitions are still at risk",
+   "link": "https://cryptoslate.com/bitcoin-miners-escaped-much-of-texass-grid-review-but-their-ai-ambitions-are-still-at-risk/",
+   "published_utc": "2026-12-14T13:45:31Z",
+   "published_raw": "Mon, 14 Dec 2026 13:45:31 +0000",
+   "summary": "The smaller Texas sites are outside Batch Zero as ERCOT prepares to notify large projects about their eligibility. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
+   "link": "https://www.newsbtc.com/crypto-news/bnb-chain-new-blockchain-privacy-2027/",
+   "published_utc": "2026-12-14T13:40:02Z",
+   "published_raw": "Mon, 14 Dec 2026 13:40:02 +0000",
+   "summary": "BNB Chain is testing broader private transaction support on its upcoming blockchain, opening the door to confidential stablecoin payments and new uses for BNB."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
+   "published_utc": "2026-12-14T13:31:21Z",
+   "published_raw": "Mon, 14 Dec 2026 13:31:21 +0000",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks Strategy bought 500 bitcoin for $23.8 million last week and spent $307.2 million buying back STRC, while its board raised the preferred buyback program to $5 billion. This post Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
+   "published_utc": "2026-12-14T13:28:52Z",
+   "published_raw": "Mon, 14 Dec 2026 13:28:52 +0000",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks The bitcoin price fell as low as $46,660 at 6:42 a.m. ET Monday, giving back part of a 2.5% weekly gain, as bitcoin headed for its worst December since 2013. This post Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "decrypt",
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+   "published_utc": "2026-12-14T13:28:36Z",
+   "published_raw": "Mon, 14 Dec 2026 13:28:36 +0000",
+   "summary": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T13:22:54Z",
+   "published_raw": "Mon, 14 Dec 2026 13:22:54 +0000",
+   "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Strategy and Strive Ignore the FUD and Buy More Bitcoin (BTC)",
+   "link": "https://cryptopotato.com/strategy-and-strive-ignore-the-fud-and-buy-more-bitcoin-btc/",
+   "published_utc": "2026-12-14T13:10:37Z",
+   "published_raw": "Mon, 14 Dec 2026 13:10:37 +0000",
+   "summary": "The company's total holdings reached a new all-time high of 853,500 units."
+  },
+  {
+   "source": "theblock",
+   "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
+   "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
+   "published_utc": "2026-12-14T13:08:05Z",
+   "published_raw": "Mon, 14 Dec 2026 13:08:05 +0000",
+   "summary": "Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses."
+  },
+  {
+   "source": "decrypt",
+   "title": "Morning Minute: Washington Turns AI on the Hackers",
+   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+   "published_utc": "2026-12-14T13:03:28Z",
+   "published_raw": "Mon, 14 Dec 2026 13:03:28 +0000",
+   "summary": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+   "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T13:00:03Z",
+   "published_raw": "Mon, 14 Dec 2026 13:00:03 +0000",
+   "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "OpenAI’s Codex chief shows xQc how to put up to 128 AI agents to work on his game",
+   "link": "https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to-put-up-to-128-ai-agents-to-work-on-his-game/",
+   "published_utc": "2026-12-14T12:30:22Z",
+   "published_raw": "Mon, 14 Dec 2026 12:30:22 +0000",
+   "summary": "Watching xQc ‘rage prompt’ Claude and GPT-6.3 Astra on Twitch, I’ve come to the conclusion that making a video game is a spectator sport. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+   "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+   "published_utc": "2026-12-14T12:20:45Z",
+   "published_raw": "Mon, 14 Dec 2026 12:20:45 +0000",
+   "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ripple (XRP) at a Make-or-Break Level: 15% Pump or 40% Crash Next?",
+   "link": "https://cryptopotato.com/ripple-xrp-at-a-make-or-break-level-15-pump-or-40-crash-next/",
+   "published_utc": "2026-12-14T12:08:28Z",
+   "published_raw": "Mon, 14 Dec 2026 12:08:28 +0000",
+   "summary": "\"Everything depends on holding $0.78 right now,\" one analyst stressed."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+   "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T11:49:54Z",
+   "published_raw": "Mon, 14 Dec 2026 11:49:54 +0000",
+   "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks."
+  },
+  {
+   "source": "decrypt",
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+   "published_utc": "2026-12-14T11:28:37Z",
+   "published_raw": "Mon, 14 Dec 2026 11:28:37 +0000",
+   "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000."
+  },
+  {
+   "source": "decrypt",
+   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+   "published_utc": "2026-12-14T11:08:52Z",
+   "published_raw": "Mon, 14 Dec 2026 11:08:52 +0000",
+   "summary": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+   "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T10:50:07Z",
+   "published_raw": "Mon, 14 Dec 2026 10:50:07 +0000",
+   "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Breaks 9-Week Losing Run, but Recovery Faces Major Tests",
+   "link": "https://cryptopotato.com/bitcoin-breaks-9-week-losing-run-but-recovery-faces-major-tests/",
+   "published_utc": "2026-12-14T10:40:54Z",
+   "published_raw": "Mon, 14 Dec 2026 10:40:54 +0000",
+   "summary": "BTC briefly approached $51,000 before sellers pushed it lower, leaving the market's average acquisition cost above last week's close."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Will XRP Go Back Up? Funds Shed $32 Million Worth of XRP",
+   "link": "https://www.newsbtc.com/altcoin-news/will-xrp-go-back-up/",
+   "published_utc": "2026-12-14T10:40:42Z",
+   "published_raw": "Mon, 14 Dec 2026 10:40:42 +0000",
+   "summary": "XRP trades near $0.78 after tracked investment funds shed an estimated $32 million worth of the token. What would it take for XRP to climb back to $1?"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+   "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T10:25:49Z",
+   "published_raw": "Mon, 14 Dec 2026 10:25:49 +0000",
+   "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies."
+  },
+  {
+   "source": "theblock",
+   "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+   "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+   "published_utc": "2026-12-14T10:24:52Z",
+   "published_raw": "Mon, 14 Dec 2026 10:24:52 +0000",
+   "summary": "Etherscan is still investigating the incident to determine the exact scope and potential impact of the Microsoft vulnerabilities."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "The New Era in Crypto Trading: AI, Automation, and Emerging Markets With PrimeXBT",
+   "link": "https://cryptopotato.com/the-new-era-in-crypto-trading-ai-automation-and-emerging-markets-with-primexbt/",
+   "published_utc": "2026-12-14T09:31:30Z",
+   "published_raw": "Mon, 14 Dec 2026 09:31:30 +0000",
+   "summary": "Crypto trading has evolved significantly in recent years. What started as a market focused almost entirely on buying and holding digital assets has expanded into a much broader ecosystem that includes derivatives, algorithmic strategies, tokenized products, and multi-asset trading platforms. Artificial Intelligence is the latest force driving that transformation. Beyond powering new blockchain projects and […]"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "CRO and PI Defy Latest Altcoin Slumber, BTC Slips to $47K: Market Watch",
+   "link": "https://cryptopotato.com/cro-and-pi-defy-latest-altcoin-slumber-btc-slips-to-47k-market-watch/",
+   "published_utc": "2026-12-14T09:29:08Z",
+   "published_raw": "Mon, 14 Dec 2026 09:29:08 +0000",
+   "summary": "PIEVERSE is the other notable gainer over the past day."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "AI Could Destroy 90% of Vitalik’s Net Worth if Ethereum Breaks, but He’s Not Selling",
+   "link": "https://cryptopotato.com/ai-could-destroy-90-of-vitaliks-net-worth-if-ethereum-breaks-but-hes-not-selling/",
+   "published_utc": "2026-12-14T08:18:39Z",
+   "published_raw": "Mon, 14 Dec 2026 08:18:39 +0000",
+   "summary": "He also compared a potential breakdown of the banking system to a meltdown in crypto."
+  },
+  {
+   "source": "theblock",
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+   "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "published_utc": "2026-12-14T08:18:02Z",
+   "published_raw": "Mon, 14 Dec 2026 08:18:02 +0000",
+   "summary": "Bamboo entered voluntary administration as it faces liquidity pressure from the insolvency of a service provider and a market downturn."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+   "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+   "published_utc": "2026-12-14T08:14:01Z",
+   "published_raw": "Mon, 14 Dec 2026 08:14:01 +0000",
+   "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T08:13:59Z",
+   "published_raw": "Mon, 14 Dec 2026 08:13:59 +0000",
+   "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T07:36:02Z",
+   "published_raw": "Mon, 14 Dec 2026 07:36:02 +0000",
+   "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Pi Network’s PI Pumps 15% With No Clear Catalyst: What We Know and What We Don’t",
+   "link": "https://cryptopotato.com/pi-networks-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-dont/",
+   "published_utc": "2026-12-14T07:30:13Z",
+   "published_raw": "Mon, 14 Dec 2026 07:30:13 +0000",
+   "summary": "Is this another impressive but brief pump or will PI's recovery endure this time?"
+  },
+  {
+   "source": "theblock",
+   "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+   "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "published_utc": "2026-12-14T07:26:27Z",
+   "published_raw": "Mon, 14 Dec 2026 07:26:27 +0000",
+   "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Faces Another Big Week: 5 Events That Could Move Crypto Markets (Dec 14-18)",
+   "link": "https://cryptopotato.com/bitcoin-faces-another-big-week-5-events-that-could-move-crypto-markets-dec-14-18/",
+   "published_utc": "2026-12-14T07:01:12Z",
+   "published_raw": "Mon, 14 Dec 2026 07:01:12 +0000",
+   "summary": "More inflation data, consumer spending, Fed commentary, and another explosive Nvidia-related Senate hearing are all ahead."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-14T05:54:37Z",
+   "published_raw": "Mon, 14 Dec 2026 05:54:37 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Bitcoin Open Interest on Binance Returns to Levels Last Seen in 2024",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-binance-62-percent-drop/",
+   "published_utc": "2026-12-14T05:53:43Z",
+   "published_raw": "Mon, 14 Dec 2026 05:53:43 +0000",
+   "summary": "Bitcoin open interest on Binance has fallen to September 2024 levels, but the 62% drop may overstate how much futures exposure has actually disappeared."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak",
+   "link": "https://cryptopotato.com/xrp-etfs-see-biggest-outflows-since-january-as-sol-funds-extend-red-streak/",
+   "published_utc": "2026-12-14T05:08:40Z",
+   "published_raw": "Mon, 14 Dec 2026 05:08:40 +0000",
+   "summary": "XRP's price is in the green weekly, while SOL couldn't keep up."
+  },
   {
    "source": "theblock",
    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
@@ -107,28 +739,12 @@
    "summary": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook."
   },
   {
-   "source": "cryptoslate",
-   "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
-   "link": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
-   "published_utc": "2026-12-13T18:30:58Z",
-   "published_raw": "Sun, 13 Dec 2026 18:30:58 +0000",
-   "summary": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
    "link": "https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/",
    "published_utc": "2026-12-13T18:25:19Z",
    "published_raw": "Sun, 13 Dec 2026 18:25:19 +0000",
    "summary": "Goldman Sachs pulled its ETF after numerous delays."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
-   "link": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
-   "published_utc": "2026-12-13T17:30:03Z",
-   "published_raw": "Sun, 13 Dec 2026 17:30:03 +0000",
-   "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from longs. While that sounds like an unbelievably profitable couple… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -155,28 +771,12 @@
    "summary": "There was another warning sign for the BTC ETFs as well at the end of the business week."
   },
   {
-   "source": "cryptoslate",
-   "title": "Why moving 340,526 Bitcoin may have said little about selling",
-   "link": "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/",
-   "published_utc": "2026-12-13T16:15:34Z",
-   "published_raw": "Sun, 13 Dec 2026 16:15:34 +0000",
-   "summary": "The firm’s adjustment puts the Dec. 6 reading at 41.9 million coin days, compared with the published 753.9 million. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next?",
    "link": "https://cryptopotato.com/ethereum-price-analysis-eth-bounces-hits-critical-wall-is-a-liquidation-sweep-below-1-4k-next/",
    "published_utc": "2026-12-13T16:07:14Z",
    "published_raw": "Sun, 13 Dec 2026 16:07:14 +0000",
    "summary": "Ethereum has entered a gradual recovery phase following its aggressive decline toward the $1.24K region. However, the price remains below a significant supply zone, while the formation of an ascending channel raises concerns about the sustainability of the recent rebound. Ethereum Price Analysis: The Daily Chart On the daily timeframe, Ethereum has experienced a notable […]"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
-   "link": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
-   "published_utc": "2026-12-13T15:15:58Z",
-   "published_raw": "Sun, 13 Dec 2026 15:15:58 +0000",
-   "summary": "One vault was designed to lend USDC against assets tied to Hylo’s Earn Pool, where the attack burned 9.86 million hyUSD. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "decrypt",
@@ -195,36 +795,12 @@
    "summary": "NVDA's price has slumped by almost 50% from its October record, even as the company continues to report triple-digit revenue growth."
   },
   {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-13T14:25:00Z",
-   "published_raw": "Sun, 13 Dec 2026 14:25:00 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
-   "link": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
-   "published_utc": "2026-12-13T14:15:14Z",
-   "published_raw": "Sun, 13 Dec 2026 14:15:14 +0000",
-   "summary": "A two-armed robot passed every paper-cutting and wine-pouring trial after live training, while needle threading exposed the limits of hand-guided corrections. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In",
    "link": "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/",
    "published_utc": "2026-12-13T13:20:35Z",
    "published_raw": "Sun, 13 Dec 2026 13:20:35 +0000",
    "summary": "One analyst warned that whales have \"sold or redisributed\" about 40,000 BTC within a week, another said the bottomed might be near (or here)."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
-   "link": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
-   "published_utc": "2026-12-13T13:15:39Z",
-   "published_raw": "Sun, 13 Dec 2026 13:15:39 +0000",
-   "summary": "An indicative 1.7 BTC basket shows how eligible holders can exchange existing coins for new shares through an approved intermediary. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "newsbtc",
@@ -251,14 +827,6 @@
    "summary": "The exit queue went from nearly empty to about 1.5 million ETH in less than two weeks."
   },
   {
-   "source": "cryptoslate",
-   "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
-   "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
-   "published_utc": "2026-12-13T11:30:00Z",
-   "published_raw": "Sun, 13 Dec 2026 11:30:00 +0000",
-   "summary": "Plans to launch built-in lending and shared asset vaults on the XRP Ledger are on hold after late-stage audits uncovered software bugs. Vaults were set to activate on Dec. 9, followed by institutional lending on Dec. 11, until validators pulled their support and stopped the countdown. Eight days after Ripple withdrew its backing on Dec.… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,28 +843,12 @@
    "summary": "LIT, JUP, and QNT have also posted impressive gains over the past 24 hours."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
-   "link": "https://www.newsbtc.com/crypto-news/bitget-stock-futures-dividend-rules/",
-   "published_utc": "2026-12-13T09:07:05Z",
-   "published_raw": "Sun, 13 Dec 2026 09:07:05 +0000",
-   "summary": "Bitget has expanded dividend settlements to Asian stocks, US preferred shares and ETFs, introducing new costs and risks for traders holding perpetual futures."
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
    "link": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
    "published_utc": "2026-12-13T08:37:05Z",
    "published_raw": "Sun, 13 Dec 2026 08:37:05 +0000",
    "summary": "The latest decline was steeper than the previous increase, but the hash price is still near record lows."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
-   "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
-   "published_utc": "2026-12-13T08:30:56Z",
-   "published_raw": "Sun, 13 Dec 2026 08:30:56 +0000",
-   "summary": "In November 2026, Luxor's ASIC hardware desk told CryptoSlate it completed a US bulk sale of 10,000 used Bitmain Antminer S19j Pro machines at roughly $38 apiece. Every Bitcoin mining rig is a purpose-built computer designed to run cryptographic lottery guesses competing for block rewards, where speed ratings count trillions of guesses per second, a… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -323,60 +875,12 @@
    "summary": "Something appears to have changed in the way markets are talking about AI, the Kobeissi Letter said."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/",
-   "published_utc": "2026-12-13T03:53:22Z",
-   "published_raw": "Sun, 13 Dec 2026 03:53:22 +0000",
-   "summary": "Bitcoin deposits from short-term holders have fallen sharply on Binance and Coinbase. The latest price and ETF data show why easing selling pressure may not be enough for a lasting recovery."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
-   "published_utc": "2026-12-13T03:42:21Z",
-   "published_raw": "Sun, 13 Dec 2026 03:42:21 +0000",
-   "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/",
-   "published_utc": "2026-12-13T02:18:55Z",
-   "published_raw": "Sun, 13 Dec 2026 02:18:55 +0000",
-   "summary": "Large Bitcoin trades remain active despite the recent market crash. But spot trading data and ETF flows suggest that a lasting recovery still needs stronger demand."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-bottom-2022-low/",
-   "published_utc": "2026-12-13T01:53:44Z",
-   "published_raw": "Sun, 13 Dec 2026 01:53:44 +0000",
-   "summary": "Bitcoin’s P&L Index came within 0.09 points of its November 2022 floor. The December rebound is encouraging, but investor losses and realized price tell a more complicated story."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-   "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-   "published_utc": "2026-12-12T23:10:21Z",
-   "published_raw": "Sat, 12 Dec 2026 23:10:21 +0000",
-   "summary": "Two sessions of withdrawals cut the group’s weekly inflows, and BlackRock’s Friday outflow erased the other funds’ midweek gain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
    "link": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/",
    "published_utc": "2026-12-12T22:42:35Z",
    "published_raw": "Sat, 12 Dec 2026 22:42:35 +0000",
    "summary": "The letter lands a week after the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting some cryptography in use, while judging that they pose no immediate and widespread threat."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
-   "link": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
-   "published_utc": "2026-12-12T22:10:42Z",
-   "published_raw": "Sat, 12 Dec 2026 22:10:42 +0000",
-   "summary": "The Dec. 11 draft reserves up to 6,144 seats for the core, and the stake behind those votes would depend on consolidation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "theblock",
@@ -427,60 +931,12 @@
    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\""
   },
   {
-   "source": "cryptopotato",
-   "title": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55",
-   "link": "https://cryptopotato.com/xrp-is-stuck-in-consolidation-but-one-analyst-sees-a-wick-to-0-55/",
-   "published_utc": "2026-12-12T15:48:13Z",
-   "published_raw": "Sat, 12 Dec 2026 15:48:13 +0000",
-   "summary": "EGRAG CRYPTO warned that if BTC closes below $40,000, XRP could follow suit with another massive leg down. His long-term target, though, remains in the double digits."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On",
-   "link": "https://cryptopotato.com/bitcoin-price-analysis-btc-holds-key-trendline-support-as-consolidation-drags-on/",
-   "published_utc": "2026-12-12T15:16:27Z",
-   "published_raw": "Sat, 12 Dec 2026 15:16:27 +0000",
-   "summary": "Bitcoin’s recovery has lost momentum following a rejection from the $50K supply region, with the price currently consolidating around $48K. While buyers have managed to establish a higher low, the market remains vulnerable to further volatility as liquidity builds on boath sides of the current range. Bitcoin Price Analysis: The Daily Chart On the daily […]"
-  },
-  {
    "source": "decrypt",
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
    "published_utc": "2026-12-12T15:01:03Z",
    "published_raw": "Sat, 12 Dec 2026 15:01:03 +0000",
    "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
-   "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
-   "published_utc": "2026-12-12T15:00:16Z",
-   "published_raw": "Sat, 12 Dec 2026 15:00:16 +0000",
-   "summary": "▶ Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "US Economy Is Growing at a Historic Pace, But There’s a Catch",
-   "link": "https://cryptopotato.com/us-economy-is-growing-at-a-historic-pace-but-theres-a-catch/",
-   "published_utc": "2026-12-12T14:48:55Z",
-   "published_raw": "Sat, 12 Dec 2026 14:48:55 +0000",
-   "summary": "The numbers of the US economy look spectcular on the surface, but they come with some important caveats."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Pi Network Launches Major AI Feature: Here’s How Pioneers Could Earn PI",
-   "link": "https://cryptopotato.com/pi-network-launches-major-ai-feature-heres-how-pioneers-could-earn-pi/",
-   "published_utc": "2026-12-12T12:58:30Z",
-   "published_raw": "Sat, 12 Dec 2026 12:58:30 +0000",
-   "summary": "Here's what changed for Pioneers and how they can benefit."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Arthur Hayes Buys More HYPE, UNI, and ENA, Betting the Fed Is Printing Again",
-   "link": "https://cryptopotato.com/arthur-hayes-buys-more-hype-uni-and-ena-betting-the-fed-is-printing-again/",
-   "published_utc": "2026-12-12T12:20:49Z",
-   "published_raw": "Sat, 12 Dec 2026 12:20:49 +0000",
-   "summary": "Hayes sold 28 million ENA at prices below $0.2 in late October but he is buying it back at much lower levels."
   },
   {
    "source": "cointelegraph",
@@ -491,44 +947,12 @@
    "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said."
   },
   {
-   "source": "cryptopotato",
-   "title": "Popular Altcoin Crashes 34% While BTC Price Reclaims $47K: Weekend Watch",
-   "link": "https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/",
-   "published_utc": "2026-12-12T11:40:46Z",
-   "published_raw": "Sat, 12 Dec 2026 11:40:46 +0000",
-   "summary": "STABLE has also dumped hard, while PI is among the top-performing alts today."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
-   "link": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
-   "published_utc": "2026-12-12T09:21:13Z",
-   "published_raw": "Sat, 12 Dec 2026 09:21:13 +0000",
-   "summary": "The Microsoft co-founder didn't really offer any evidence, and no AI lab, agency, or exchange has supported his view so far."
-  },
-  {
    "source": "cointelegraph",
    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
    "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-12T09:13:00Z",
    "published_raw": "Sat, 12 Dec 2026 09:13:00 +0000",
    "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
-   "link": "https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/",
-   "published_utc": "2026-12-12T08:36:20Z",
-   "published_raw": "Sat, 12 Dec 2026 08:36:20 +0000",
-   "summary": "Meanwhile, the ETF landscape worsened once again on Thursday and Friday."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
-   "link": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
-   "published_utc": "2026-12-12T07:15:55Z",
-   "published_raw": "Sat, 12 Dec 2026 07:15:55 +0000",
-   "summary": "Here's what BitGo CEO Mike Belshe said, and whether he believes the danger is real."
   },
   {
    "source": "cointelegraph",
@@ -547,22 +971,6 @@
    "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more."
   },
   {
-   "source": "cryptopotato",
-   "title": "Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys",
-   "link": "https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/",
-   "published_utc": "2026-12-12T04:15:25Z",
-   "published_raw": "Sat, 12 Dec 2026 04:15:25 +0000",
-   "summary": "Users should update Ledger firmware and its Bitcoin app before moving Taproot funds to a fresh address created on the Ledger device itself."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
-   "link": "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/",
-   "published_utc": "2026-12-11T23:45:05Z",
-   "published_raw": "Fri, 11 Dec 2026 23:45:05 +0000",
-   "summary": "These coins were originally bought at a bargain price of $1.47 per ETH."
-  },
-  {
    "source": "cointelegraph",
    "title": "US lawmaker moves to block CFTC’s prediction market framework",
    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -577,22 +985,6 @@
    "published_utc": "2026-12-11T21:32:38Z",
    "published_raw": "Fri, 11 Dec 2026 21:32:38 +0000",
    "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "3 Reasons Why Chainlink Could Rally By 40%",
-   "link": "https://cryptopotato.com/3-reasons-why-chainlink-could-rally-by-40/",
-   "published_utc": "2026-12-11T21:32:08Z",
-   "published_raw": "Fri, 11 Dec 2026 21:32:08 +0000",
-   "summary": "Martinez predicted a potential surge to over $10."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
-   "link": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
-   "published_utc": "2026-12-11T21:19:38Z",
-   "published_raw": "Fri, 11 Dec 2026 21:19:38 +0000",
-   "summary": "▶ Bitcoin Magazine Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake. This post Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "theblock",
@@ -611,44 +1003,12 @@
    "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability."
   },
   {
-   "source": "cryptopotato",
-   "title": "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram",
-   "link": "https://cryptopotato.com/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram/",
-   "published_utc": "2026-12-11T19:07:27Z",
-   "published_raw": "Fri, 11 Dec 2026 19:07:27 +0000",
-   "summary": "Maestro has officially launched Maestro One, a new Telegram trading bot built around a single gasless USDC balance that covers multiple blockchains. The new feature removes the need for manual bridging or holding gas tokens, letting users jump in right away. One Balance Across Every Major Chain Opportunities rarely stay on a single network, with […]"
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-   "link": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-   "published_utc": "2026-12-11T18:40:20Z",
-   "published_raw": "Fri, 11 Dec 2026 18:40:20 +0000",
-   "summary": "Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act 49-50, with an SEC official aiming to finish within two years. This post US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "theblock",
    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
    "published_utc": "2026-12-11T18:39:21Z",
    "published_raw": "Fri, 11 Dec 2026 18:39:21 +0000",
    "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute",
-   "link": "https://cryptopotato.com/washington-tribunal-sides-with-coinbase-in-crypto-staking-dispute/",
-   "published_utc": "2026-12-11T18:15:06Z",
-   "published_raw": "Fri, 11 Dec 2026 18:15:06 +0000",
-   "summary": "The dispute began with a June 2023 state action that sought to halt Coinbase staking and impose a $4 million fine."
-  },
-  {
-   "source": "theblock",
-   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-   "published_utc": "2026-12-11T17:51:22Z",
-   "published_raw": "Fri, 11 Dec 2026 17:51:22 +0000",
-   "summary": "Goldman Sachs asked the SEC to withdraw its Bitcoin Premium Income ETF after seven delays, after buying income ETF issuer NEOS Investments."
   },
   {
    "source": "cointelegraph",
@@ -659,76 +1019,12 @@
    "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-   "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-   "published_utc": "2026-12-11T17:30:21Z",
-   "published_raw": "Fri, 11 Dec 2026 17:30:21 +0000",
-   "summary": "▶ Bitcoin Magazine Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-   "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-   "published_utc": "2026-12-11T17:15:00Z",
-   "published_raw": "Fri, 11 Dec 2026 17:15:00 +0000",
-   "summary": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments. This post Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "cointelegraph",
    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-11T17:05:44Z",
    "published_raw": "Fri, 11 Dec 2026 17:05:44 +0000",
    "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-   "published_utc": "2026-12-11T17:00:11Z",
-   "published_raw": "Fri, 11 Dec 2026 17:00:11 +0000",
-   "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Important Ripple News and XRP Price Update: December 11",
-   "link": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-11/",
-   "published_utc": "2026-12-11T16:15:05Z",
-   "published_raw": "Fri, 11 Dec 2026 16:15:05 +0000",
-   "summary": "A closer look at all the recent advancements surrounding Ripple's ecosystem."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-   "link": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-   "published_utc": "2026-12-11T16:15:00Z",
-   "published_raw": "Fri, 11 Dec 2026 16:15:00 +0000",
-   "summary": "Bitcoin Magazine TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff TD Cowen analyst Lance Vitanza cut the firm’s end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered its Strategy (MSTR) target to $180 from $260, keeping a Buy rating. This post TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "theblock",
-   "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-   "published_utc": "2026-12-11T15:39:24Z",
-   "published_raw": "Fri, 11 Dec 2026 15:39:24 +0000",
-   "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Plunges to 3-Year Low, Fed Spoils Recovery, BTC on Verge of Unwanted Record: Weekly Crypto Recap",
-   "link": "https://cryptopotato.com/bitcoin-plunges-to-3-year-low-fed-spoils-recovery-btc-on-verge-of-unwanted-record-weekly-crypto-recap/",
-   "published_utc": "2026-12-11T15:33:52Z",
-   "published_raw": "Fri, 11 Dec 2026 15:33:52 +0000",
-   "summary": "Bitcoin’s impressive recovery from $41,000 to over $51,000 was cut short by the Fed’s hawkish stance, leaving BTC on the verge of its longest weekly losing streak."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
-   "link": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
-   "published_utc": "2026-12-11T15:30:00Z",
-   "published_raw": "Fri, 11 Dec 2026 15:30:00 +0000",
-   "summary": "Bitcoin Magazine Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption The House passed a stopgap bill Wednesday with $2 billion for Pentagon cybersecurity and AI, money lawmakers say is meant for the NSA, as the Senate prepared to vote Friday. This post Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "decrypt",
@@ -739,52 +1035,12 @@
    "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-   "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-   "published_utc": "2026-12-11T14:55:00Z",
-   "published_raw": "Fri, 11 Dec 2026 14:55:00 +0000",
-   "summary": "Bitcoin Magazine Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design Block said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design. This post Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Crypto Price Analysis Dec-11: ETH, XRP, ADA, BNB, and HYPE",
-   "link": "https://cryptopotato.com/crypto-price-analysis-dec-11-eth-xrp-ada-bnb-and-hype/",
-   "published_utc": "2026-12-11T14:43:48Z",
-   "published_raw": "Fri, 11 Dec 2026 14:43:48 +0000",
-   "summary": "Today, we examine Ethereum, Ripple, Cardano, Binance Coin, and Hyperliquid in greater detail. Ethereum (ETH) Ethereum closed this week 6% lower as the price struggled under the $1,500 resistance. So far, buyers have made no attempt to break this resistance and appear unable to muster the momentum to seriously challenge it. The problem for this […]"
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-   "link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-   "published_utc": "2026-12-11T14:26:59Z",
-   "published_raw": "Fri, 11 Dec 2026 14:26:59 +0000",
-   "summary": "Bitcoin Magazine Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk Ledger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions “consistent with potential exploitation.” This post Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ripple Price Analysis: Can XRP Reclaim $1 or Is Another Crash Imminent?",
-   "link": "https://cryptopotato.com/ripple-price-analysis-can-xrp-reclaim-1-or-is-another-crash-imminent/",
-   "published_utc": "2026-12-11T14:23:31Z",
-   "published_raw": "Fri, 11 Dec 2026 14:23:31 +0000",
-   "summary": "XRP is trading around $0.78 after a brief drop below the lower boundary of its long-term descending channel was quickly bought back. The key question now is whether the wick to around $0.65 marked seller exhaustion or only a pause before another leg lower. The $1.00 zone overhead remains the decisive test. Ripple Price Analysis: […]"
-  },
-  {
    "source": "decrypt",
    "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
    "published_utc": "2026-12-11T14:02:30Z",
    "published_raw": "Fri, 11 Dec 2026 14:02:30 +0000",
    "summary": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
-   "published_utc": "2026-12-11T14:01:22Z",
-   "published_raw": "Fri, 11 Dec 2026 14:01:22 +0000",
-   "summary": "Bitcoin Magazine Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November The bitcoin price fell as low as $46,160 at 2:54 a.m. ET Friday, after the S&P 500 lost 2.9% and spot bitcoin ETFs posted net outflows. This post Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "decrypt",
@@ -801,22 +1057,6 @@
    "published_utc": "2026-12-11T13:15:00Z",
    "published_raw": "Fri, 11 Dec 2026 13:15:00 +0000",
    "summary": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025."
-  },
-  {
-   "source": "theblock",
-   "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-   "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-   "published_utc": "2026-12-11T13:14:57Z",
-   "published_raw": "Fri, 11 Dec 2026 13:14:57 +0000",
-   "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Is Breaking All the Wrong Records: Bottom Signal or More Pain Ahead?",
-   "link": "https://cryptopotato.com/bitcoin-is-breaking-all-the-wrong-records-bottom-signal-or-more-pain-ahead/",
-   "published_utc": "2026-12-11T12:51:24Z",
-   "published_raw": "Fri, 11 Dec 2026 12:51:24 +0000",
-   "summary": "BTC risks closing a tenth consecutive red week, something it has never done in its entire history."
   },
   {
    "source": "cointelegraph",
@@ -843,14 +1083,6 @@
    "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds."
   },
   {
-   "source": "theblock",
-   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-   "published_utc": "2026-12-11T11:45:59Z",
-   "published_raw": "Fri, 11 Dec 2026 11:45:59 +0000",
-   "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy."
-  },
-  {
    "source": "decrypt",
    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
@@ -867,116 +1099,12 @@
    "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards."
   },
   {
-   "source": "cointelegraph",
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T10:02:35Z",
-   "published_raw": "Fri, 11 Dec 2026 10:02:35 +0000",
-   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission."
-  },
-  {
    "source": "decrypt",
    "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
    "published_utc": "2026-12-11T10:01:56Z",
    "published_raw": "Fri, 11 Dec 2026 10:01:56 +0000",
    "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Washington state judge rules Coinbase staking is not a security",
-   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T09:14:53Z",
-   "published_raw": "Fri, 11 Dec 2026 09:14:53 +0000",
-   "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering."
-  },
-  {
-   "source": "theblock",
-   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-   "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
-   "published_utc": "2026-12-11T09:10:43Z",
-   "published_raw": "Fri, 11 Dec 2026 09:10:43 +0000",
-   "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves."
-  },
-  {
-   "source": "theblock",
-   "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
-   "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
-   "published_utc": "2026-12-11T09:01:13Z",
-   "published_raw": "Fri, 11 Dec 2026 09:01:13 +0000",
-   "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-   "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T07:58:36Z",
-   "published_raw": "Fri, 11 Dec 2026 07:58:36 +0000",
-   "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects."
-  },
-  {
-   "source": "theblock",
-   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
-   "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-   "published_utc": "2026-12-11T06:00:20Z",
-   "published_raw": "Fri, 11 Dec 2026 06:00:20 +0000",
-   "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-   "published_utc": "2026-12-11T05:35:00Z",
-   "published_raw": "Fri, 11 Dec 2026 05:35:00 +0000",
-   "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-   "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T03:51:23Z",
-   "published_raw": "Fri, 11 Dec 2026 03:51:23 +0000",
-   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-   "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-   "published_utc": "2026-12-11T03:06:42Z",
-   "published_raw": "Fri, 11 Dec 2026 03:06:42 +0000",
-   "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-   "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T02:43:27Z",
-   "published_raw": "Fri, 11 Dec 2026 02:43:27 +0000",
-   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T00:55:47Z",
-   "published_raw": "Fri, 11 Dec 2026 00:55:47 +0000",
-   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-11T00:11:47Z",
-   "published_raw": "Fri, 11 Dec 2026 00:11:47 +0000",
-   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-10T23:16:48Z",
-   "published_raw": "Thu, 10 Dec 2026 23:16:48 +0000",
-   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers."
   },
   {
    "source": "decrypt",
@@ -987,44 +1115,12 @@
    "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts."
   },
   {
-   "source": "cointelegraph",
-   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-10T21:29:16Z",
-   "published_raw": "Thu, 10 Dec 2026 21:29:16 +0000",
-   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "US regulators push ahead with crypto rules before Democrats take control",
-   "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-10T21:14:54Z",
-   "published_raw": "Thu, 10 Dec 2026 21:14:54 +0000",
-   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027."
-  },
-  {
    "source": "decrypt",
    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
    "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
    "published_utc": "2026-12-10T21:07:22Z",
    "published_raw": "Thu, 10 Dec 2026 21:07:22 +0000",
    "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-10T20:52:35Z",
-   "published_raw": "Thu, 10 Dec 2026 20:52:35 +0000",
-   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role."
-  },
-  {
-   "source": "theblock",
-   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-   "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-   "published_utc": "2026-12-10T20:40:56Z",
-   "published_raw": "Thu, 10 Dec 2026 20:40:56 +0000",
-   "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected."
   },
   {
    "source": "decrypt",
@@ -1153,94 +1249,6 @@
    "published_utc": "2026-12-09T18:15:03Z",
    "published_raw": "Wed, 09 Dec 2026 18:15:03 +0000",
    "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks."
-  },
-  {
-   "source": "decrypt",
-   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-   "published_utc": "2026-12-09T17:19:04Z",
-   "published_raw": "Wed, 09 Dec 2026 17:19:04 +0000",
-   "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell."
-  },
-  {
-   "source": "decrypt",
-   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-   "published_utc": "2026-12-09T16:16:03Z",
-   "published_raw": "Wed, 09 Dec 2026 16:16:03 +0000",
-   "summary": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet."
-  },
-  {
-   "source": "decrypt",
-   "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-   "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-   "published_utc": "2026-12-09T15:56:52Z",
-   "published_raw": "Wed, 09 Dec 2026 15:56:52 +0000",
-   "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000."
-  },
-  {
-   "source": "decrypt",
-   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-   "published_utc": "2026-12-09T13:40:05Z",
-   "published_raw": "Wed, 09 Dec 2026 13:40:05 +0000",
-   "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn."
-  },
-  {
-   "source": "decrypt",
-   "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-   "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
-   "published_utc": "2026-12-09T13:23:41Z",
-   "published_raw": "Wed, 09 Dec 2026 13:23:41 +0000",
-   "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors."
-  },
-  {
-   "source": "decrypt",
-   "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-   "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-   "published_utc": "2026-12-09T13:02:58Z",
-   "published_raw": "Wed, 09 Dec 2026 13:02:58 +0000",
-   "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows."
-  },
-  {
-   "source": "decrypt",
-   "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-   "published_utc": "2026-12-09T12:06:00Z",
-   "published_raw": "Wed, 09 Dec 2026 12:06:00 +0000",
-   "summary": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard."
-  },
-  {
-   "source": "decrypt",
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-   "published_utc": "2026-12-09T09:49:02Z",
-   "published_raw": "Wed, 09 Dec 2026 09:49:02 +0000",
-   "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025."
-  },
-  {
-   "source": "decrypt",
-   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-   "published_utc": "2026-12-08T21:46:03Z",
-   "published_raw": "Tue, 08 Dec 2026 21:46:03 +0000",
-   "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
-  },
-  {
-   "source": "decrypt",
-   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-   "published_utc": "2026-12-08T20:36:02Z",
-   "published_raw": "Tue, 08 Dec 2026 20:36:02 +0000",
-   "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though."
-  },
-  {
-   "source": "decrypt",
-   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-   "published_utc": "2026-12-08T19:46:03Z",
-   "published_raw": "Tue, 08 Dec 2026 19:46:03 +0000",
-   "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing."
   }
  ]
 }
