@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-15T15:46:32Z",
+ "fetched_at": "2026-12-15T16:52:11Z",
  "keywords": [],
- "count": 152,
+ "count": 153,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+   "published_utc": "2026-12-15T16:39:55Z",
+   "published_raw": "Tue, 15 Dec 2026 16:39:55 +0000",
+   "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+   "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
+   "published_utc": "2026-12-15T16:35:28Z",
+   "published_raw": "Tue, 15 Dec 2026 16:35:28 +0000",
+   "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+   "published_utc": "2026-12-15T16:30:00Z",
+   "published_raw": "Tue, 15 Dec 2026 16:30:00 +0000",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion Strategy’s head of investor relations said the company over-issued STRC from February to May, when it sold $5 billion to $6 billion of the preferred stock. This post Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "theblock",
+   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+   "published_utc": "2026-12-15T16:05:02Z",
+   "published_raw": "Tue, 15 Dec 2026 16:05:02 +0000",
+   "summary": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Gemini often left Polymarket odds out of its explanations after changing election forecasts",
+   "link": "https://cryptoslate.com/geminis-election-forecasts-moved-toward-polymarket-odds-and-rarely-said-so/",
+   "published_utc": "2026-12-15T16:00:22Z",
+   "published_raw": "Tue, 15 Dec 2026 16:00:22 +0000",
+   "summary": "In a midterm benchmark, two Gemini models left the newly revealed quote out of 69% to 75% of explanations after revisions of at least five percentage points. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+   "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+   "published_utc": "2026-12-15T16:00:00Z",
+   "published_raw": "Tue, 15 Dec 2026 16:00:00 +0000",
+   "summary": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform."
+  },
+  {
+   "source": "decrypt",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "published_utc": "2026-12-15T15:54:09Z",
+   "published_raw": "Tue, 15 Dec 2026 15:54:09 +0000",
+   "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next",
+   "link": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+   "published_utc": "2026-12-15T15:46:44Z",
+   "published_raw": "Tue, 15 Dec 2026 15:46:44 +0000",
+   "summary": "Bitcoin Magazine Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next Bloomberg Intelligence senior commodity strategist Mike McGlone said bitcoin is “a complete stock puppet” and predicted the S&P 500’s total return will turn negative by year end, as he held to his $10,000 bitcoin target. This post Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures?",
+   "link": "https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-as-whales-stay-quiet-and-retail-dominates-futures/",
+   "published_utc": "2026-12-15T15:46:18Z",
+   "published_raw": "Tue, 15 Dec 2026 15:46:18 +0000",
+   "summary": "Ethereum remains under heavy selling pressure after failing to sustain its recovery above the $1.5K region. The broader trend is still bearish, but the price is approaching the lower boundary of a descending channel and a major demand area, where a more meaningful reaction could emerge. Ethereum Price Analysis: The Daily Chart On the daily […]"
+  },
   {
    "source": "theblock",
    "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
@@ -435,14 +507,6 @@
    "summary": "Stratum Local gives compatible rigs a way to mine from their operator’s own block template, with Bitaxe tests and an experimental Avalon client. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
-   "source": "cryptoslate",
-   "title": "Businesses using multiple AI models may be diversifying less than they think",
-   "link": "https://cryptoslate.com/businesses-using-multiple-ai-models-may-be-diversifying-less-than-they-think/",
-   "published_utc": "2026-12-15T01:50:57Z",
-   "published_raw": "Tue, 15 Dec 2026 01:50:57 +0000",
-   "summary": "Google is adding Claude to its business assistant as a preprint finds 18 direct data or labor suppliers shared by Google and OpenAI. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "US states sue to block CFTC’s new prediction market rule",
    "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -547,14 +611,6 @@
    "summary": "The OCC is offering existing stablecoin issuers temporary waivers to continue operating as the GENIUS Act takes effect on Jan. 18."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Bitcoin: Crashing Upward",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
-   "published_utc": "2026-12-14T21:30:02Z",
-   "published_raw": "Mon, 14 Dec 2026 21:30:02 +0000",
-   "summary": "▶ Bitcoin Magazine Bitcoin: Crashing Upward Bitcoin's lowest closes have climbed every cycle, from $176 in 2015 to about $42,000 this month. This post Bitcoin: Crashing Upward first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
    "source": "cointelegraph",
    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
    "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -569,14 +625,6 @@
    "published_utc": "2026-12-14T21:09:15Z",
    "published_raw": "Mon, 14 Dec 2026 21:09:15 +0000",
    "summary": "Acala users have until February 2027 to withdraw external assets, but ACA and KAR will remain on their respective blockchains."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
-   "link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
-   "published_utc": "2026-12-14T20:50:38Z",
-   "published_raw": "Mon, 14 Dec 2026 20:50:38 +0000",
-   "summary": "▶ Bitcoin Magazine Peter Schiff Debates Bitcoin’s Post-Quantum Future Peter Schiff says asteroid mining and lab-made gold are no threat to gold, but AI cracking the cryptography behind Bitcoin is \"a real risk. This post Peter Schiff Debates Bitcoin’s Post-Quantum Future first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "decrypt",
@@ -763,22 +811,6 @@
    "summary": "Leaked Trezor customer records included years-old customer names and addresses that should have been anonymized."
   },
   {
-   "source": "theblock",
-   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-   "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-   "published_utc": "2026-12-14T15:16:32Z",
-   "published_raw": "Mon, 14 Dec 2026 15:16:32 +0000",
-   "summary": "Kraken has launched Onchain Borrow, a product that lets users borrow USDC against their bitcoin without having to sell it."
-  },
-  {
-   "source": "theblock",
-   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-   "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-   "published_utc": "2026-12-14T14:39:11Z",
-   "published_raw": "Mon, 14 Dec 2026 14:39:11 +0000",
-   "summary": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets."
-  },
-  {
    "source": "cryptopotato",
    "title": "Drake Loses Big Crypto Bet as Anthony Joshua Beats Tyson Fury: Details Inside",
    "link": "https://cryptopotato.com/drake-loses-big-crypto-bet-as-anthony-joshua-beats-tyson-fury-details-inside/",
@@ -825,14 +857,6 @@
    "published_utc": "2026-12-14T13:10:37Z",
    "published_raw": "Mon, 14 Dec 2026 13:10:37 +0000",
    "summary": "The company's total holdings reached a new all-time high of 853,500 units."
-  },
-  {
-   "source": "theblock",
-   "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-   "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-   "published_utc": "2026-12-14T13:08:05Z",
-   "published_raw": "Mon, 14 Dec 2026 13:08:05 +0000",
-   "summary": "Strategy's latest purchases came during a week that saw bitcoin end a run of nine consecutive weeks of losses."
   },
   {
    "source": "decrypt",
@@ -1003,14 +1027,6 @@
    "summary": "XRP's price is in the green weekly, while SOL couldn't keep up."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
-   "published_utc": "2026-12-14T04:10:49Z",
-   "published_raw": "Mon, 14 Dec 2026 04:10:49 +0000",
-   "summary": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery."
-  },
-  {
    "source": "cointelegraph",
    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1073,14 +1089,6 @@
    "published_utc": "2026-12-13T16:38:45Z",
    "published_raw": "Sun, 13 Dec 2026 16:38:45 +0000",
    "summary": "There was another warning sign for the BTC ETFs as well at the end of the business week."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next?",
-   "link": "https://cryptopotato.com/ethereum-price-analysis-eth-bounces-hits-critical-wall-is-a-liquidation-sweep-below-1-4k-next/",
-   "published_utc": "2026-12-13T16:07:14Z",
-   "published_raw": "Sun, 13 Dec 2026 16:07:14 +0000",
-   "summary": "Ethereum has entered a gradual recovery phase following its aggressive decline toward the $1.24K region. However, the price remains below a significant supply zone, while the formation of an ascending channel raises concerns about the sustainability of the recent rebound. Ethereum Price Analysis: The Daily Chart On the daily timeframe, Ethereum has experienced a notable […]"
   },
   {
    "source": "decrypt",
