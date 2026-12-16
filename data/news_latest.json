@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T18:25:02Z",
+ "fetched_at": "2026-12-16T18:58:34Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-16T18:54:11Z",
+   "published_raw": "Wed, 16 Dec 2026 18:54:11 +0000",
+   "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Anthropic’s AI agents could match March’s work volume in 3.8 hours by October",
+   "link": "https://cryptoslate.com/anthropic-estimates-a-195-fold-jump-in-ai-agent-output-what-did-it-count/",
+   "published_utc": "2026-12-16T18:30:10Z",
+   "published_raw": "Wed, 16 Dec 2026 18:30:10 +0000",
+   "summary": "The October comparison relies on estimated human work hours, while the Ethereum Foundation’s July account shows the time that checking AI-generated leads can take. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "decrypt",
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
@@ -465,14 +481,6 @@
    "published_utc": "2026-12-16T03:49:09Z",
    "published_raw": "Wed, 16 Dec 2026 03:49:09 +0000",
    "summary": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Tether has frozen $7.2 billion in USDT but how much has reached victims?",
-   "link": "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/",
-   "published_utc": "2026-12-16T03:30:51Z",
-   "published_raw": "Wed, 16 Dec 2026 03:30:51 +0000",
-   "summary": "Akira seizure records and a separate Maine fraud case show how far authorities got from taking custody of USDT to arranging a return. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -1001,14 +1009,6 @@
    "published_utc": "2026-12-15T04:59:04Z",
    "published_raw": "Tue, 15 Dec 2026 04:59:04 +0000",
    "summary": "The upgrade includes fixes affecting AMM liquidity tokens, escrow conditions, payment channels, and multi-purpose token calculations."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "US states sue to block CFTC’s new prediction market rule",
-   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-15T01:43:07Z",
-   "published_raw": "Tue, 15 Dec 2026 01:43:07 +0000",
-   "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets."
   },
   {
    "source": "cryptopotato",
