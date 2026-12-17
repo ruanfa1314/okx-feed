@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T06:40:42Z",
+ "fetched_at": "2026-12-17T07:21:18Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+   "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "published_utc": "2026-12-17T07:16:27Z",
+   "published_raw": "Thu, 17 Dec 2026 07:16:27 +0000",
+   "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
+   "link": "https://cryptopotato.com/third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25/",
+   "published_utc": "2026-12-17T06:52:25Z",
+   "published_raw": "Thu, 17 Dec 2026 06:52:25 +0000",
+   "summary": "The native token has soared by double digits despite the latest security incident."
+  },
   {
    "source": "cointelegraph",
    "title": "Here’s what happened in crypto today",
@@ -875,14 +891,6 @@
    "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses."
   },
   {
-   "source": "theblock",
-   "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-   "published_utc": "2026-12-15T17:37:29Z",
-   "published_raw": "Tue, 15 Dec 2026 17:37:29 +0000",
-   "summary": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF."
-  },
-  {
    "source": "decrypt",
    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
@@ -1153,14 +1161,6 @@
    "published_utc": "2026-12-14T19:09:41Z",
    "published_raw": "Mon, 14 Dec 2026 19:09:41 +0000",
    "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety",
-   "link": "https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/",
-   "published_utc": "2026-12-14T18:34:38Z",
-   "published_raw": "Mon, 14 Dec 2026 18:34:38 +0000",
-   "summary": "Belshe says under the proposed choices, users could face transaction costs up to 10 times more expensive just to avoid operational risks."
   },
   {
    "source": "decrypt",
