@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T13:49:29Z",
+ "fetched_at": "2026-12-17T15:08:32Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,70 @@
   }
  ],
  "items": [
+  {
+   "source": "bitcoinmag",
+   "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
+   "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+   "published_utc": "2026-12-17T14:58:00Z",
+   "published_raw": "Thu, 17 Dec 2026 14:58:00 +0000",
+   "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+   "link": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
+   "published_utc": "2026-12-17T14:25:47Z",
+   "published_raw": "Thu, 17 Dec 2026 14:25:47 +0000",
+   "summary": "Binance’s BTC/USDT records show sellers initiated far less volume on Dec. 16 UTC than they did on Dec. 5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
+   "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+   "published_utc": "2026-12-17T14:25:00Z",
+   "published_raw": "Thu, 17 Dec 2026 14:25:00 +0000",
+   "summary": "Bitcoin Magazine Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds Brazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm fails. This post Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12",
+   "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
+   "published_utc": "2026-12-17T14:04:36Z",
+   "published_raw": "Thu, 17 Dec 2026 14:04:36 +0000",
+   "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
+   "published_utc": "2026-12-17T14:00:50Z",
+   "published_raw": "Thu, 17 Dec 2026 14:00:50 +0000",
+   "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led stock rally extended into a second day. This post Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-17T14:00:00Z",
+   "published_raw": "Thu, 17 Dec 2026 14:00:00 +0000",
+   "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
+  },
+  {
+   "source": "theblock",
+   "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+   "published_utc": "2026-12-17T14:00:00Z",
+   "published_raw": "Thu, 17 Dec 2026 14:00:00 +0000",
+   "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
+   "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
+   "published_utc": "2026-12-17T13:53:40Z",
+   "published_raw": "Thu, 17 Dec 2026 13:53:40 +0000",
+   "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
   {
    "source": "cryptopotato",
    "title": "3 Reasons Why Ethereum (ETH) Could Plunge Again in the Short Term",
@@ -467,14 +531,6 @@
    "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year."
   },
   {
-   "source": "cryptoslate",
-   "title": "Anthropic’s AI agents could match March’s work volume in 3.8 hours by October",
-   "link": "https://cryptoslate.com/anthropic-estimates-a-195-fold-jump-in-ai-agent-output-what-did-it-count/",
-   "published_utc": "2026-12-16T18:30:10Z",
-   "published_raw": "Wed, 16 Dec 2026 18:30:10 +0000",
-   "summary": "The October comparison relies on estimated human work hours, while the Ethereum Foundation’s July account shows the time that checking AI-generated leads can take. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
@@ -507,14 +563,6 @@
    "summary": "Glamsterdam has cleared Hoodi, its final testnet, while Hegotá developers have begun testing post-quantum signatures on a joint devnet."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Why Bitcoin is The Cybersecurity Highground",
-   "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-   "published_utc": "2026-12-16T17:30:18Z",
-   "published_raw": "Wed, 16 Dec 2026 17:30:18 +0000",
-   "summary": "▶ Bitcoin Magazine Why Bitcoin is The Cybersecurity Highground AI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states. This post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
    "source": "decrypt",
    "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
    "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
@@ -529,14 +577,6 @@
    "published_utc": "2026-12-16T16:45:04Z",
    "published_raw": "Wed, 16 Dec 2026 16:45:04 +0000",
    "summary": "Stay Calm and Hyperliquid on Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the exchange processed 56% less, at $47.7 billion, showing how sensitive trading is on the platform. Much of the volume in the last week of November was traded on […]"
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-   "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-   "published_utc": "2026-12-16T16:44:54Z",
-   "published_raw": "Wed, 16 Dec 2026 16:44:54 +0000",
-   "summary": "Bitcoin Magazine AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat Kaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI’s Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithms poses a practical threat to real-world cryptography. This post AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "newsbtc",
@@ -579,28 +619,12 @@
    "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-   "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-   "published_utc": "2026-12-16T14:58:00Z",
-   "published_raw": "Wed, 16 Dec 2026 14:58:00 +0000",
-   "summary": "Bitcoin Magazine Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base Coinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have passed $11 billion in trading volume since August. This post Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "cryptopotato",
    "title": "Important Cardano News and ADA Price Update: December 16",
    "link": "https://cryptopotato.com/important-cardano-news-and-ada-price-update-december-16/",
    "published_utc": "2026-12-16T14:55:38Z",
    "published_raw": "Wed, 16 Dec 2026 14:55:38 +0000",
    "summary": "ADA whales have reportedly accumulated 280 million coins since December 9."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-   "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-   "published_utc": "2026-12-16T14:16:01Z",
-   "published_raw": "Wed, 16 Dec 2026 14:16:01 +0000",
-   "summary": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill. This post Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "cryptopotato",
@@ -827,14 +851,6 @@
    "summary": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts."
   },
   {
-   "source": "theblock",
-   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-   "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-   "published_utc": "2026-12-16T03:49:09Z",
-   "published_raw": "Wed, 16 Dec 2026 03:49:09 +0000",
-   "summary": "Michigan has reached a settlement with Kalshi that resolves a contempt motion alleging the platform violated a preliminary injunction."
-  },
-  {
    "source": "cointelegraph",
    "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
    "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -907,14 +923,6 @@
    "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool."
   },
   {
-   "source": "cointelegraph",
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-15T20:44:48Z",
-   "published_raw": "Tue, 15 Dec 2026 20:44:48 +0000",
-   "summary": "Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves."
-  },
-  {
    "source": "decrypt",
    "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
@@ -985,14 +993,6 @@
    "published_utc": "2026-12-15T17:10:24Z",
    "published_raw": "Tue, 15 Dec 2026 17:10:24 +0000",
    "summary": "\"There’s always a light at the end of the tunnel,\" one analyst said."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
-   "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
-   "published_utc": "2026-12-15T16:35:28Z",
-   "published_raw": "Tue, 15 Dec 2026 16:35:28 +0000",
-   "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact."
   },
   {
    "source": "decrypt",
