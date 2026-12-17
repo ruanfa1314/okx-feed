@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T19:23:12Z",
+ "fetched_at": "2026-12-17T19:46:26Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Quantum Fears Give Ethereum a Rare Edge Over Bitcoin: Here’s How Fast Both Are Moving",
+   "link": "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/",
+   "published_utc": "2026-12-17T19:38:30Z",
+   "published_raw": "Thu, 17 Dec 2026 19:38:30 +0000",
+   "summary": "The Ethereum Foundation now wants post-quantum protection on mainnet by early 2027, against the December 2029 target it set in September."
+  },
   {
    "source": "bitcoinmag",
    "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
@@ -1129,14 +1137,6 @@
    "published_utc": "2026-12-15T13:00:27Z",
    "published_raw": "Tue, 15 Dec 2026 13:00:27 +0000",
    "summary": "The ETFs are back in the red, while a Fed President said more hikes are coming next year."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Important Ripple News and XRP Price Update: December 15",
-   "link": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-15/",
-   "published_utc": "2026-12-15T12:40:48Z",
-   "published_raw": "Tue, 15 Dec 2026 12:40:48 +0000",
-   "summary": "Here are some of the biggest Ripple-related headlines as of late."
   },
   {
    "source": "decrypt",
