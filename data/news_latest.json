@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T00:38:45Z",
+ "fetched_at": "2026-12-17T00:57:58Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-17T00:44:15Z",
+   "published_raw": "Thu, 17 Dec 2026 00:44:15 +0000",
+   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked."
+  },
   {
    "source": "cryptoslate",
    "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
@@ -1001,14 +1009,6 @@
    "published_utc": "2026-12-15T11:39:06Z",
    "published_raw": "Tue, 15 Dec 2026 11:39:06 +0000",
    "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-   "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-15T11:30:00Z",
-   "published_raw": "Tue, 15 Dec 2026 11:30:00 +0000",
-   "summary": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading."
   },
   {
    "source": "decrypt",
