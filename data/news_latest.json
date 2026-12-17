@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T00:57:58Z",
+ "fetched_at": "2026-12-17T06:40:42Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -20,11 +20,67 @@
  "items": [
   {
    "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-17T06:00:00Z",
+   "published_raw": "Thu, 17 Dec 2026 06:00:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
+   "link": "https://www.newsbtc.com/crypto-news/21shares-hyperliquid-hype-holdings/",
+   "published_utc": "2026-12-17T05:48:42Z",
+   "published_raw": "Thu, 17 Dec 2026 05:48:42 +0000",
+   "summary": "Wallets attributed to 21Shares showed $50.8 million in HYPE in a December 17 snapshot. Net Coinbase transfers and a previous ETF filing explain why token balances matter more than dollar values."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-17T05:14:29Z",
+   "published_raw": "Thu, 17 Dec 2026 05:14:29 +0000",
+   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
+   "link": "https://www.newsbtc.com/altcoin-news/zcash-nu8-upgrade-quantum-resistant-payments/",
+   "published_utc": "2026-12-17T05:12:25Z",
+   "published_raw": "Thu, 17 Dec 2026 05:12:25 +0000",
+   "summary": "Zcash activated NU8 at block 3,685,000, introducing quantum-resistant public payments. The upgrade changes older privacy pools and future ZEC supply, but existing holdings do not automatically gain protection."
+  },
+  {
+   "source": "theblock",
+   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "published_utc": "2026-12-17T05:09:21Z",
+   "published_raw": "Thu, 17 Dec 2026 05:09:21 +0000",
+   "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Coinbase Users Face Major Disruptions This Weekend: Here’s What’s Happening",
+   "link": "https://cryptopotato.com/coinbase-users-face-major-disruptions-this-weekend-heres-whats-happening/",
+   "published_utc": "2026-12-17T05:02:33Z",
+   "published_raw": "Thu, 17 Dec 2026 05:02:33 +0000",
+   "summary": "Key services are expected to be unavailable for around four hours."
+  },
+  {
+   "source": "theblock",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "published_utc": "2026-12-17T04:35:00Z",
+   "published_raw": "Thu, 17 Dec 2026 04:35:00 +0000",
+   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more."
+  },
+  {
+   "source": "cointelegraph",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-17T00:44:15Z",
    "published_raw": "Thu, 17 Dec 2026 00:44:15 +0000",
-   "summary": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked."
+   "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market."
   },
   {
    "source": "cryptoslate",
@@ -65,14 +121,6 @@
    "published_utc": "2026-12-16T22:30:22Z",
    "published_raw": "Wed, 16 Dec 2026 22:30:22 +0000",
    "summary": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15. Just $26.9 million of the three-day rebound remained. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T22:18:37Z",
-   "published_raw": "Wed, 16 Dec 2026 22:18:37 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "decrypt",
@@ -859,28 +907,12 @@
    "summary": "\"There’s always a light at the end of the tunnel,\" one analyst said."
   },
   {
-   "source": "theblock",
-   "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-   "published_utc": "2026-12-15T16:39:55Z",
-   "published_raw": "Tue, 15 Dec 2026 16:39:55 +0000",
-   "summary": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell."
-  },
-  {
    "source": "newsbtc",
    "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
    "link": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
    "published_utc": "2026-12-15T16:35:28Z",
    "published_raw": "Tue, 15 Dec 2026 16:35:28 +0000",
    "summary": "Coinbase’s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact."
-  },
-  {
-   "source": "theblock",
-   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-   "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-   "published_utc": "2026-12-15T16:05:02Z",
-   "published_raw": "Tue, 15 Dec 2026 16:05:02 +0000",
-   "summary": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015."
   },
   {
    "source": "decrypt",
@@ -987,28 +1019,12 @@
    "summary": "[PRESS RELEASE – Tallinn, Estonia, December 15th, 2026] Businesses set their own payout security rules once. NOWPayments handles the checks as payout volumes grow. NOWPayments now can enforce merchant-defined crypto payment security rules on every API payout request. Finance teams decide which transfers can proceed, which should trigger an alert, and which must stop before […]"
   },
   {
-   "source": "newsbtc",
-   "title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
-   "link": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
-   "published_utc": "2026-12-15T12:07:01Z",
-   "published_raw": "Tue, 15 Dec 2026 12:07:01 +0000",
-   "summary": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test."
-  },
-  {
    "source": "decrypt",
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
    "published_utc": "2026-12-15T11:50:46Z",
    "published_raw": "Tue, 15 Dec 2026 11:50:46 +0000",
    "summary": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-   "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-15T11:39:06Z",
-   "published_raw": "Tue, 15 Dec 2026 11:39:06 +0000",
-   "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave."
   },
   {
    "source": "decrypt",
@@ -1057,14 +1073,6 @@
    "published_utc": "2026-12-15T05:59:16Z",
    "published_raw": "Tue, 15 Dec 2026 05:59:16 +0000",
    "summary": "[PRESS RELEASE – New York, United States, December 15th, 2026] From December 14 to 23, traders compete for $50,000 on Polymarket’s Pre-IPO perpetual futures, with volume on OpenAI, Databricks, Perplexity, Cognition, Anduril, Stripe, Ramp and Revolut counting five times toward the leaderboard Traders can now compete for $50,000 by trading the valuations of eight private […]"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Australia’s Crypto ATM Crackdown Wipes Out 70% of Operators",
-   "link": "https://www.newsbtc.com/news/australia-crypto-atm-crackdown/",
-   "published_utc": "2026-12-15T05:15:02Z",
-   "published_raw": "Tue, 15 Dec 2026 05:15:02 +0000",
-   "summary": "Australia has cancelled Cryptolink’s registration, leaving just three crypto ATM operators in a market that handles around A$275 million annually."
   },
   {
    "source": "cryptopotato",
@@ -1169,14 +1177,6 @@
    "published_utc": "2026-12-14T17:21:18Z",
    "published_raw": "Mon, 14 Dec 2026 17:21:18 +0000",
    "summary": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Mega Bullish Bitcoin Prediction Amid Market Chaos: Why This Analyst Still Sees $1M BTC?",
-   "link": "https://cryptopotato.com/mega-bullish-bitcoin-prediction-amid-market-chaos-why-this-analyst-still-sees-1m-btc/",
-   "published_utc": "2026-12-14T17:16:13Z",
-   "published_raw": "Mon, 14 Dec 2026 17:16:13 +0000",
-   "summary": "A rare buying opportunity or more pain ahead for BTC?"
   },
   {
    "source": "decrypt",
