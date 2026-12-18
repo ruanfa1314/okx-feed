@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T05:29:44Z",
+ "fetched_at": "2026-12-18T08:53:40Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "newsbtc",
+   "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+   "published_utc": "2026-12-18T08:25:23Z",
+   "published_raw": "Fri, 18 Dec 2026 08:25:23 +0000",
+   "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T07:24:15Z",
+   "published_raw": "Fri, 18 Dec 2026 07:24:15 +0000",
+   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Investors Face Worst Month of Losses Since FTX Collapse",
+   "link": "https://cryptopotato.com/bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse/",
+   "published_utc": "2026-12-18T06:51:25Z",
+   "published_raw": "Fri, 18 Dec 2026 06:51:25 +0000",
+   "summary": "Holders who bought BTC months ago are now selling under cost, and December's losses have already doubled November's full month total."
+  },
+  {
+   "source": "theblock",
+   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+   "published_utc": "2026-12-18T06:12:39Z",
+   "published_raw": "Fri, 18 Dec 2026 06:12:39 +0000",
+   "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T06:00:00Z",
+   "published_raw": "Fri, 18 Dec 2026 06:00:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "theblock",
+   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+   "published_utc": "2026-12-18T05:40:00Z",
+   "published_raw": "Fri, 18 Dec 2026 05:40:00 +0000",
+   "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
+  },
   {
    "source": "cryptopotato",
    "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
@@ -715,14 +763,6 @@
    "summary": "Key services are expected to be unavailable for around four hours."
   },
   {
-   "source": "theblock",
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "published_utc": "2026-12-17T04:35:00Z",
-   "published_raw": "Thu, 17 Dec 2026 04:35:00 +0000",
-   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more."
-  },
-  {
    "source": "cointelegraph",
    "title": "SEC staff says certain DeFi lending activities don’t require registration",
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -745,14 +785,6 @@
    "published_utc": "2026-12-16T22:41:49Z",
    "published_raw": "Wed, 16 Dec 2026 22:41:49 +0000",
    "summary": "Coinbase wants customers trading leveraged crypto products to receive the same asset protections as futures clients."
-  },
-  {
-   "source": "theblock",
-   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-   "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-   "published_utc": "2026-12-16T22:35:09Z",
-   "published_raw": "Wed, 16 Dec 2026 22:35:09 +0000",
-   "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated."
   },
   {
    "source": "decrypt",
@@ -931,14 +963,6 @@
    "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week."
   },
   {
-   "source": "cointelegraph",
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T13:05:34Z",
-   "published_raw": "Wed, 16 Dec 2026 13:05:34 +0000",
-   "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions."
-  },
-  {
    "source": "decrypt",
    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
    "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
@@ -979,14 +1003,6 @@
    "summary": "How real is the quantum threat to Bitcoin?"
   },
   {
-   "source": "cointelegraph",
-   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T10:26:07Z",
-   "published_raw": "Wed, 16 Dec 2026 10:26:07 +0000",
-   "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
-  },
-  {
    "source": "cryptopotato",
    "title": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch",
    "link": "https://cryptopotato.com/trump-jumps-13-daily-after-trump-xi-meeting-btc-fights-for-44k-market-watch/",
@@ -1017,14 +1033,6 @@
    "published_utc": "2026-12-16T07:10:29Z",
    "published_raw": "Wed, 16 Dec 2026 07:10:29 +0000",
    "summary": "Spot BTC ETF holders are 42% underwater, and public Bitcoin miners are down 27% per BTC mined at current market prices."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
-   "link": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
-   "published_utc": "2026-12-16T05:46:37Z",
-   "published_raw": "Wed, 16 Dec 2026 05:46:37 +0000",
-   "summary": "Binance's Ethereum futures buy volume has fallen almost 50% in a week to $2.92 billion a day. Outstanding ETH futures exposure barely changed."
   },
   {
    "source": "cryptopotato",
@@ -1145,14 +1153,6 @@
    "published_utc": "2026-12-15T15:54:09Z",
    "published_raw": "Tue, 15 Dec 2026 15:54:09 +0000",
    "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ethereum Price Analysis: What’s Next for ETH as Whales Stay Quiet and Retail Dominates Futures?",
-   "link": "https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-as-whales-stay-quiet-and-retail-dominates-futures/",
-   "published_utc": "2026-12-15T15:46:18Z",
-   "published_raw": "Tue, 15 Dec 2026 15:46:18 +0000",
-   "summary": "Ethereum remains under heavy selling pressure after failing to sustain its recovery above the $1.5K region. The broader trend is still bearish, but the price is approaching the lower boundary of a descending channel and a major demand area, where a more meaningful reaction could emerge. Ethereum Price Analysis: The Daily Chart On the daily […]"
   },
   {
    "source": "decrypt",
