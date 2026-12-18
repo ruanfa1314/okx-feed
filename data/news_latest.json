@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T02:47:00Z",
+ "fetched_at": "2026-12-18T05:29:44Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,38 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+   "link": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
+   "published_utc": "2026-12-18T05:11:35Z",
+   "published_raw": "Fri, 18 Dec 2026 05:11:35 +0000",
+   "summary": "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said."
+  },
+  {
+   "source": "theblock",
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "published_utc": "2026-12-18T04:44:13Z",
+   "published_raw": "Fri, 18 Dec 2026 04:44:13 +0000",
+   "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T04:43:46Z",
+   "published_raw": "Fri, 18 Dec 2026 04:43:46 +0000",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+   "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+   "published_utc": "2026-12-18T03:30:54Z",
+   "published_raw": "Fri, 18 Dec 2026 03:30:54 +0000",
+   "summary": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "theblock",
    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
@@ -105,14 +137,6 @@
    "published_utc": "2026-12-17T22:02:28Z",
    "published_raw": "Thu, 17 Dec 2026 22:02:28 +0000",
    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-17T21:59:21Z",
-   "published_raw": "Thu, 17 Dec 2026 21:59:21 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "cointelegraph",
@@ -467,14 +491,6 @@
    "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
-   "link": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
-   "published_utc": "2026-12-17T14:25:47Z",
-   "published_raw": "Thu, 17 Dec 2026 14:25:47 +0000",
-   "summary": "Binance’s BTC/USDT records show sellers initiated far less volume on Dec. 16 UTC than they did on Dec. 5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "bitcoinmag",
    "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
    "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
@@ -811,14 +827,6 @@
    "summary": "Large investors bought more than $2 billion worth of BTC in less than a week."
   },
   {
-   "source": "theblock",
-   "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-   "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-   "published_utc": "2026-12-16T19:21:42Z",
-   "published_raw": "Wed, 16 Dec 2026 19:21:42 +0000",
-   "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services."
-  },
-  {
    "source": "decrypt",
    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
    "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
@@ -1145,14 +1153,6 @@
    "published_utc": "2026-12-15T15:46:18Z",
    "published_raw": "Tue, 15 Dec 2026 15:46:18 +0000",
    "summary": "Ethereum remains under heavy selling pressure after failing to sustain its recovery above the $1.5K region. The broader trend is still bearish, but the price is approaching the lower boundary of a descending channel and a major demand area, where a more meaningful reaction could emerge. Ethereum Price Analysis: The Daily Chart On the daily […]"
-  },
-  {
-   "source": "cryptopotato",
-   "title": "How Crypto Payments Make It Easy for Businesses to Serve Global Customers",
-   "link": "https://cryptopotato.com/how-crypto-payments-make-it-easy-for-businesses-to-serve-global-customers/",
-   "published_utc": "2026-12-15T14:35:03Z",
-   "published_raw": "Tue, 15 Dec 2026 14:35:03 +0000",
-   "summary": "In today’s competitive business environment, many businesses look for ways to reach more customers around the world. But attracting customers is one thing; making it easy for them to pay for products and services is another challenge. Traditional payment systems have limited availability in certain regions. They can also involve high fees and slow settlements. […]"
   },
   {
    "source": "decrypt",
