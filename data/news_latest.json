@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T18:10:32Z",
+ "fetched_at": "2026-12-18T20:49:49Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,62 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+   "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+   "published_utc": "2026-12-18T20:48:09Z",
+   "published_raw": "Fri, 18 Dec 2026 20:48:09 +0000",
+   "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers",
+   "link": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/",
+   "published_utc": "2026-12-18T20:00:19Z",
+   "published_raw": "Fri, 18 Dec 2026 20:00:19 +0000",
+   "summary": "The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "published_utc": "2026-12-18T19:36:02Z",
+   "published_raw": "Fri, 18 Dec 2026 19:36:02 +0000",
+   "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+   "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+   "published_utc": "2026-12-18T19:16:12Z",
+   "published_raw": "Fri, 18 Dec 2026 19:16:12 +0000",
+   "summary": "▶ Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades first appeared on Bitcoin Magazine and is written by Patrick Green ."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
+   "link": "https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/",
+   "published_utc": "2026-12-18T19:06:16Z",
+   "published_raw": "Fri, 18 Dec 2026 19:06:16 +0000",
+   "summary": "Raymond believes open-source projects should judge AI-generated code by its quality, not reject contributions based on how they were made."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+   "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+   "published_utc": "2026-12-18T18:40:46Z",
+   "published_raw": "Fri, 18 Dec 2026 18:40:46 +0000",
+   "summary": "Traders held 51.3 million IBIT shares short at the November 30 settlement, before Bitcoin fell roughly another quarter by December 17. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back",
+   "link": "https://cryptopotato.com/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back/",
+   "published_utc": "2026-12-18T18:37:56Z",
+   "published_raw": "Fri, 18 Dec 2026 18:37:56 +0000",
+   "summary": "The stablecoin's market cap has roughly halved in two months to about $2 billion. Separately, CZ rejected reports that he \"sold\" $2 billion of USD1."
+  },
   {
    "source": "theblock",
    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
@@ -443,14 +499,6 @@
    "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
   },
   {
-   "source": "cryptoslate",
-   "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
-   "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
-   "published_utc": "2026-12-18T03:30:54Z",
-   "published_raw": "Fri, 18 Dec 2026 03:30:54 +0000",
-   "summary": "Ethereum confirmed Jan. 26 for Glamsterdam, giving Lido a tight window to keep stETH balance updates and wstETH conversion rates on schedule. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "theblock",
    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
    "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
@@ -465,14 +513,6 @@
    "published_utc": "2026-12-18T01:45:14Z",
    "published_raw": "Fri, 18 Dec 2026 01:45:14 +0000",
    "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
-   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
-   "published_utc": "2026-12-18T01:10:45Z",
-   "published_raw": "Fri, 18 Dec 2026 01:10:45 +0000",
-   "summary": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -601,14 +641,6 @@
    "published_utc": "2026-12-17T19:19:08Z",
    "published_raw": "Thu, 17 Dec 2026 19:19:08 +0000",
    "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%. This post Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
-   "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-   "published_utc": "2026-12-17T19:09:08Z",
-   "published_raw": "Thu, 17 Dec 2026 19:09:08 +0000",
-   "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the time, against odds of about 1 in 402 million per block. The reward is the 3.125 BTC block subsidy plus […] This post Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "theblock",
@@ -777,14 +809,6 @@
    "published_utc": "2026-12-17T15:27:34Z",
    "published_raw": "Thu, 17 Dec 2026 15:27:34 +0000",
    "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?"
-  },
-  {
-   "source": "theblock",
-   "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
-   "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
-   "published_utc": "2026-12-17T15:17:39Z",
-   "published_raw": "Thu, 17 Dec 2026 15:17:39 +0000",
-   "summary": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7."
   },
   {
    "source": "newsbtc",
@@ -1123,22 +1147,6 @@
    "summary": "How real is the quantum threat to Bitcoin?"
   },
   {
-   "source": "cryptopotato",
-   "title": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch",
-   "link": "https://cryptopotato.com/trump-jumps-13-daily-after-trump-xi-meeting-btc-fights-for-44k-market-watch/",
-   "published_utc": "2026-12-16T09:09:21Z",
-   "published_raw": "Wed, 16 Dec 2026 09:09:21 +0000",
-   "summary": "LTC and VVV have also rebounded swiftly."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s Oldest Coins Moved at 10 Times the Previous Record, Galaxy Research Says",
-   "link": "https://cryptopotato.com/bitcoins-oldest-coins-moved-at-10-times-the-previous-record-galaxy-research-says/",
-   "published_utc": "2026-12-16T08:49:47Z",
-   "published_raw": "Wed, 16 Dec 2026 08:49:47 +0000",
-   "summary": "A 50 BTC block reward mined in 2010 was spent overnight as well."
-  },
-  {
    "source": "decrypt",
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -1225,14 +1233,6 @@
    "published_utc": "2026-12-15T13:38:39Z",
    "published_raw": "Tue, 15 Dec 2026 13:38:39 +0000",
    "summary": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?"
-  },
-  {
-   "source": "decrypt",
-   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-   "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-   "published_utc": "2026-12-15T11:50:46Z",
-   "published_raw": "Tue, 15 Dec 2026 11:50:46 +0000",
-   "summary": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
   }
  ]
 }
