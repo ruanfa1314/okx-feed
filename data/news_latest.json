@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:40:07Z",
+ "fetched_at": "2026-12-18T02:47:00Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,46 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "published_utc": "2026-12-18T02:36:49Z",
+   "published_raw": "Fri, 18 Dec 2026 02:36:49 +0000",
+   "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T01:45:14Z",
+   "published_raw": "Fri, 18 Dec 2026 01:45:14 +0000",
+   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Zcash activates an opt-in quantum defense for its $8 billion public pool",
+   "link": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/",
+   "published_utc": "2026-12-18T01:10:45Z",
+   "published_raw": "Fri, 18 Dec 2026 01:10:45 +0000",
+   "summary": "ZEC rose about 11% over 24 hours, and holders need a compatible wallet and a new address to use the protection. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T00:18:02Z",
+   "published_raw": "Fri, 18 Dec 2026 00:18:02 +0000",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+   "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+   "published_utc": "2026-12-17T23:50:43Z",
+   "published_raw": "Thu, 17 Dec 2026 23:50:43 +0000",
+   "summary": "The wait can depend on how quickly the vault frees assets and how quickly Flare’s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "decrypt",
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -491,14 +531,6 @@
    "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography."
   },
   {
-   "source": "cryptoslate",
-   "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
-   "link": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
-   "published_utc": "2026-12-17T13:25:21Z",
-   "published_raw": "Thu, 17 Dec 2026 13:25:21 +0000",
-   "summary": "Kaiyi Zhang says he lost access to an AI account while finishing the preprint, as cryptographers seek access to advanced models under safeguards. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -521,14 +553,6 @@
    "published_utc": "2026-12-17T12:30:46Z",
    "published_raw": "Thu, 17 Dec 2026 12:30:46 +0000",
    "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-   "link": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-   "published_utc": "2026-12-17T12:25:46Z",
-   "published_raw": "Thu, 17 Dec 2026 12:25:46 +0000",
-   "summary": "For the Dec. 17 sample, converting Binance’s Tether quote left an average gap of 0.010%, close to the 0.007% dollar-only gap against Kraken. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -827,14 +851,6 @@
    "summary": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation."
   },
   {
-   "source": "theblock",
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "published_utc": "2026-12-16T18:12:13Z",
-   "published_raw": "Wed, 16 Dec 2026 18:12:13 +0000",
-   "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said."
-  },
-  {
    "source": "cryptopotato",
    "title": "Vitalik Buterin: Glamsterdam Will Help Ethereum Handle PQAI Signature Costs",
    "link": "https://cryptopotato.com/vitalik-buterin-glamsterdam-will-help-ethereum-handle-pqai-signature-costs/",
@@ -963,14 +979,6 @@
    "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
   },
   {
-   "source": "cointelegraph",
-   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T10:05:34Z",
-   "published_raw": "Wed, 16 Dec 2026 10:05:34 +0000",
-   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
-  },
-  {
    "source": "cryptopotato",
    "title": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch",
    "link": "https://cryptopotato.com/trump-jumps-13-daily-after-trump-xi-meeting-btc-fights-for-44k-market-watch/",
@@ -985,14 +993,6 @@
    "published_utc": "2026-12-16T08:49:47Z",
    "published_raw": "Wed, 16 Dec 2026 08:49:47 +0000",
    "summary": "A 50 BTC block reward mined in 2010 was spent overnight as well."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T08:43:09Z",
-   "published_raw": "Wed, 16 Dec 2026 08:43:09 +0000",
-   "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
   },
   {
    "source": "newsbtc",
