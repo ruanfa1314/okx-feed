@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T15:57:55Z",
+ "fetched_at": "2026-12-18T18:10:32Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,86 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+   "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+   "published_utc": "2026-12-18T18:06:12Z",
+   "published_raw": "Fri, 18 Dec 2026 18:06:12 +0000",
+   "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months."
+  },
+  {
+   "source": "decrypt",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "published_utc": "2026-12-18T17:52:03Z",
+   "published_raw": "Fri, 18 Dec 2026 17:52:03 +0000",
+   "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-18T17:40:44Z",
+   "published_raw": "Fri, 18 Dec 2026 17:40:44 +0000",
+   "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
+   "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
+   "published_utc": "2026-12-18T17:25:19Z",
+   "published_raw": "Fri, 18 Dec 2026 17:25:19 +0000",
+   "summary": "RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "published_utc": "2026-12-18T17:08:44Z",
+   "published_raw": "Fri, 18 Dec 2026 17:08:44 +0000",
+   "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+   "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+   "published_utc": "2026-12-18T16:55:00Z",
+   "published_raw": "Fri, 18 Dec 2026 16:55:00 +0000",
+   "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "theblock",
+   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+   "published_utc": "2026-12-18T16:53:55Z",
+   "published_raw": "Fri, 18 Dec 2026 16:53:55 +0000",
+   "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+   "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+   "published_utc": "2026-12-18T16:30:00Z",
+   "published_raw": "Fri, 18 Dec 2026 16:30:00 +0000",
+   "summary": "Bitcoin Magazine Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography. This post Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap",
+   "link": "https://cryptopotato.com/bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rates-weekly-recap/",
+   "published_utc": "2026-12-18T16:29:43Z",
+   "published_raw": "Fri, 18 Dec 2026 16:29:43 +0000",
+   "summary": "HYPE, XMR, and LINK are just a few of the larger-cap alts that have outpaced BTC over the past week."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
+   "link": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
+   "published_utc": "2026-12-18T16:05:42Z",
+   "published_raw": "Fri, 18 Dec 2026 16:05:42 +0000",
+   "summary": "Bitcoin has fallen nearly 68% from its peak, and the Fear & Greed Index is lower than it was at the last two cycle lows. Even if Bitcoin falls to $1, I’ll still be buying as long as I can trust the network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "bitcoinmag",
    "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
@@ -403,14 +483,6 @@
    "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
   },
   {
-   "source": "cryptoslate",
-   "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
-   "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
-   "published_utc": "2026-12-17T23:50:43Z",
-   "published_raw": "Thu, 17 Dec 2026 23:50:43 +0000",
-   "summary": "The wait can depend on how quickly the vault frees assets and how quickly Flare’s system turns FXRP back into native XRP. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
@@ -425,14 +497,6 @@
    "published_utc": "2026-12-17T22:41:13Z",
    "published_raw": "Thu, 17 Dec 2026 22:41:13 +0000",
    "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
-   "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
-   "published_utc": "2026-12-17T22:40:30Z",
-   "published_raw": "Thu, 17 Dec 2026 22:40:30 +0000",
-   "summary": "With activation still pending, the proposed schedule would cut issuance rewards for delegators and reduce dilution for unstaked holders. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -571,14 +635,6 @@
    "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-   "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-   "published_utc": "2026-12-17T18:35:29Z",
-   "published_raw": "Thu, 17 Dec 2026 18:35:29 +0000",
-   "summary": "▶ Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
    "source": "cryptopotato",
    "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
    "link": "https://cryptopotato.com/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-slide/",
@@ -649,14 +705,6 @@
    "published_utc": "2026-12-17T16:55:02Z",
    "published_raw": "Thu, 17 Dec 2026 16:55:02 +0000",
    "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-   "published_utc": "2026-12-17T16:55:00Z",
-   "published_raw": "Thu, 17 Dec 2026 16:55:00 +0000",
-   "summary": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.” This post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "cryptopotato",
@@ -739,14 +787,6 @@
    "summary": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7."
   },
   {
-   "source": "theblock",
-   "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
-   "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
-   "published_utc": "2026-12-17T15:09:30Z",
-   "published_raw": "Thu, 17 Dec 2026 15:09:30 +0000",
-   "summary": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027."
-  },
-  {
    "source": "newsbtc",
    "title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12",
    "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
@@ -761,14 +801,6 @@
    "published_utc": "2026-12-17T14:00:00Z",
    "published_raw": "Thu, 17 Dec 2026 14:00:00 +0000",
    "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
-  },
-  {
-   "source": "theblock",
-   "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-   "published_utc": "2026-12-17T14:00:00Z",
-   "published_raw": "Thu, 17 Dec 2026 14:00:00 +0000",
-   "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures."
   },
   {
    "source": "cryptopotato",
@@ -955,14 +987,6 @@
    "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals."
   },
   {
-   "source": "cointelegraph",
-   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-16T21:19:53Z",
-   "published_raw": "Wed, 16 Dec 2026 21:19:53 +0000",
-   "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume."
-  },
-  {
    "source": "cryptopotato",
    "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
    "link": "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/",
@@ -1115,14 +1139,6 @@
    "summary": "A 50 BTC block reward mined in 2010 was spent overnight as well."
   },
   {
-   "source": "cryptopotato",
-   "title": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns",
-   "link": "https://cryptopotato.com/bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns/",
-   "published_utc": "2026-12-16T07:10:29Z",
-   "published_raw": "Wed, 16 Dec 2026 07:10:29 +0000",
-   "summary": "Spot BTC ETF holders are 42% underwater, and public Bitcoin miners are down 27% per BTC mined at current market prices."
-  },
-  {
    "source": "decrypt",
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -1217,22 +1233,6 @@
    "published_utc": "2026-12-15T11:50:46Z",
    "published_raw": "Tue, 15 Dec 2026 11:50:46 +0000",
    "summary": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-  },
-  {
-   "source": "decrypt",
-   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-   "published_utc": "2026-12-15T11:11:07Z",
-   "published_raw": "Tue, 15 Dec 2026 11:11:07 +0000",
-   "summary": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized."
-  },
-  {
-   "source": "decrypt",
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "published_utc": "2026-12-15T10:40:27Z",
-   "published_raw": "Tue, 15 Dec 2026 10:40:27 +0000",
-   "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush."
   }
  ]
 }
