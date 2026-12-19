@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T17:56:36Z",
+ "fetched_at": "2026-12-19T18:34:45Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "published_utc": "2026-12-19T18:32:21Z",
+   "published_raw": "Sat, 19 Dec 2026 18:32:21 +0000",
+   "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+   "link": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+   "published_utc": "2026-12-19T18:30:43Z",
+   "published_raw": "Sat, 19 Dec 2026 18:30:43 +0000",
+   "summary": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
@@ -249,14 +265,6 @@
    "published_utc": "2026-12-18T21:16:29Z",
    "published_raw": "Fri, 18 Dec 2026 21:16:29 +0000",
    "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
-   "link": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-   "published_utc": "2026-12-18T21:10:16Z",
-   "published_raw": "Fri, 18 Dec 2026 21:10:16 +0000",
-   "summary": "TokenLogic proposes drawing up to 39,639 ETH from the DAO’s holdings to help cover the shortfall on Aave’s main Ethereum market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -905,14 +913,6 @@
    "published_utc": "2026-12-17T17:00:00Z",
    "published_raw": "Thu, 17 Dec 2026 17:00:00 +0000",
    "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]"
-  },
-  {
-   "source": "theblock",
-   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-   "published_utc": "2026-12-17T16:55:02Z",
-   "published_raw": "Thu, 17 Dec 2026 16:55:02 +0000",
-   "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block."
   },
   {
    "source": "cryptopotato",
