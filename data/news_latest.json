@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T18:34:45Z",
+ "fetched_at": "2026-12-19T21:43:10Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -19,6 +19,38 @@
  ],
  "items": [
   {
+   "source": "cryptopotato",
+   "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+   "link": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+   "published_utc": "2026-12-19T21:04:09Z",
+   "published_raw": "Sat, 19 Dec 2026 21:04:09 +0000",
+   "summary": "North Korean-linked hackers accounted for nearly 86% of stolen crypto value in 2026, despite being connected to only 41 of 350 attacks."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+   "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+   "published_utc": "2026-12-19T20:30:04Z",
+   "published_raw": "Sat, 19 Dec 2026 20:30:04 +0000",
+   "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+   "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+   "published_utc": "2026-12-19T19:30:12Z",
+   "published_raw": "Sat, 19 Dec 2026 19:30:12 +0000",
+   "summary": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
+   "link": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
+   "published_utc": "2026-12-19T19:14:10Z",
+   "published_raw": "Sat, 19 Dec 2026 19:14:10 +0000",
+   "summary": "The FBI identified four CITA Lab domains and urged crypto companies to check whether employees had interacted with the fake recruiters."
+  },
+  {
    "source": "theblock",
    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
@@ -33,6 +65,14 @@
    "published_utc": "2026-12-19T18:30:43Z",
    "published_raw": "Sat, 19 Dec 2026 18:30:43 +0000",
    "summary": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "published_utc": "2026-12-19T18:30:04Z",
+   "published_raw": "Sat, 19 Dec 2026 18:30:04 +0000",
+   "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "cryptoslate",
@@ -193,22 +233,6 @@
    "published_utc": "2026-12-19T00:50:58Z",
    "published_raw": "Sat, 19 Dec 2026 00:50:58 +0000",
    "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
-   "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
-   "published_utc": "2026-12-18T23:40:53Z",
-   "published_raw": "Fri, 18 Dec 2026 23:40:53 +0000",
-   "summary": "Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-   "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
-   "published_utc": "2026-12-18T22:30:12Z",
-   "published_raw": "Fri, 18 Dec 2026 22:30:12 +0000",
-   "summary": "A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block’s Q2 2020 Bitcoin profits. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -747,14 +771,6 @@
    "summary": "Brown's new Agriculture role gives him oversight of the CFTC, putting crypto derivatives and prediction markets within his committee's reach."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
-   "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-   "published_utc": "2026-12-17T22:27:14Z",
-   "published_raw": "Thu, 17 Dec 2026 22:27:14 +0000",
-   "summary": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
    "source": "cointelegraph",
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1057,22 +1073,6 @@
    "published_utc": "2026-12-17T09:26:02Z",
    "published_raw": "Thu, 17 Dec 2026 09:26:02 +0000",
    "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday",
-   "link": "https://cryptopotato.com/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday/",
-   "published_utc": "2026-12-17T09:08:52Z",
-   "published_raw": "Thu, 17 Dec 2026 09:08:52 +0000",
-   "summary": "Critics contrasted the stablecoin's growth to about $3B in market cap with XRP's dump to around $0.75. Neverhtless, many still congratulaed Ripple."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
-   "link": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
-   "published_utc": "2026-12-17T07:37:37Z",
-   "published_raw": "Thu, 17 Dec 2026 07:37:37 +0000",
-   "summary": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC."
   },
   {
    "source": "newsbtc",
