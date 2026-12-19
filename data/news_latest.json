@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:43:10Z",
+ "fetched_at": "2026-12-19T22:13:47Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "published_utc": "2026-12-19T21:47:34Z",
+   "published_raw": "Sat, 19 Dec 2026 21:47:34 +0000",
+   "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols."
+  },
   {
    "source": "cryptopotato",
    "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
@@ -921,14 +929,6 @@
    "published_utc": "2026-12-17T17:06:05Z",
    "published_raw": "Thu, 17 Dec 2026 17:06:05 +0000",
    "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "published_utc": "2026-12-17T17:00:00Z",
-   "published_raw": "Thu, 17 Dec 2026 17:00:00 +0000",
-   "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]"
   },
   {
    "source": "cryptopotato",
