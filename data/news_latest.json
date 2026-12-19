@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T06:59:55Z",
+ "fetched_at": "2026-12-19T07:58:52Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
+   "link": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
+   "published_utc": "2026-12-19T07:36:58Z",
+   "published_raw": "Sat, 19 Dec 2026 07:36:58 +0000",
+   "summary": "Is it finally coming to fruition or is this just another classic Robert Kiyosaki rant?"
+  },
   {
    "source": "theblock",
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -1137,14 +1145,6 @@
    "published_utc": "2026-12-16T14:55:38Z",
    "published_raw": "Wed, 16 Dec 2026 14:55:38 +0000",
    "summary": "ADA whales have reportedly accumulated 280 million coins since December 9."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Strategy’s BTC Floor Drops to $16,152 as IR Head Admits STRC Was Over-Issued",
-   "link": "https://cryptopotato.com/strategys-btc-floor-drops-to-16152-as-ir-head-admits-strc-was-over-issued/",
-   "published_utc": "2026-12-16T14:00:08Z",
-   "published_raw": "Wed, 16 Dec 2026 14:00:08 +0000",
-   "summary": "Buybacks and cash management lowered Strategy's BTC floor, claimed the company."
   },
   {
    "source": "decrypt",
