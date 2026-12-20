@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T22:13:47Z",
+ "fetched_at": "2026-12-20T00:04:01Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "published_utc": "2026-12-19T23:08:53Z",
+   "published_raw": "Sat, 19 Dec 2026 23:08:53 +0000",
+   "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+   "link": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+   "published_utc": "2026-12-19T22:48:12Z",
+   "published_raw": "Sat, 19 Dec 2026 22:48:12 +0000",
+   "summary": "This company statement came just after another warning from a week ago."
+  },
   {
    "source": "theblock",
    "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
@@ -883,14 +899,6 @@
    "summary": "CZ converted the $2B USD1 received through MGX’s Binance investment into BTC and other assets before USD1’s market value plunged from $5.4B to $2B."
   },
   {
-   "source": "theblock",
-   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-   "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-   "published_utc": "2026-12-17T18:05:02Z",
-   "published_raw": "Thu, 17 Dec 2026 18:05:02 +0000",
-   "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage."
-  },
-  {
    "source": "decrypt",
    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
    "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
@@ -1057,14 +1065,6 @@
    "published_utc": "2026-12-17T10:51:54Z",
    "published_raw": "Thu, 17 Dec 2026 10:51:54 +0000",
    "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch",
-   "link": "https://cryptopotato.com/zec-and-link-rebound-8-btc-eyes-45k-market-watch/",
-   "published_utc": "2026-12-17T10:15:52Z",
-   "published_raw": "Thu, 17 Dec 2026 10:15:52 +0000",
-   "summary": "Other notable gainers today include LIT, ENA, and PUMP."
   },
   {
    "source": "cointelegraph",
