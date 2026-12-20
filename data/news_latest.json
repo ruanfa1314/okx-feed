@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T01:04:14Z",
+ "fetched_at": "2026-12-20T05:42:08Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
+   "link": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/",
+   "published_utc": "2026-12-20T05:30:10Z",
+   "published_raw": "Sun, 20 Dec 2026 05:30:10 +0000",
+   "summary": "RLUSD keeps its existing status as the DIFC puts a reserve test in the definition used for certain stablecoin payments and trade settlement. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+   "link": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
+   "published_utc": "2026-12-20T04:50:25Z",
+   "published_raw": "Sun, 20 Dec 2026 04:50:25 +0000",
+   "summary": "Terra's founder is expected to be released in 2031, according to Federal records. But here's his life in prison now."
+  },
   {
    "source": "theblock",
    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
@@ -249,14 +265,6 @@
    "published_utc": "2026-12-19T02:10:16Z",
    "published_raw": "Sat, 19 Dec 2026 02:10:16 +0000",
    "summary": "A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Russia could reverse months of USDT tax charges under new legislation",
-   "link": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/",
-   "published_utc": "2026-12-19T00:50:58Z",
-   "published_raw": "Sat, 19 Dec 2026 00:50:58 +0000",
-   "summary": "Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -1033,14 +1041,6 @@
    "published_utc": "2026-12-17T12:30:46Z",
    "published_raw": "Thu, 17 Dec 2026 12:30:46 +0000",
    "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "This Is What Peter Schiff Thinks Will Happen to Bitcoin and Strategy in 2027",
-   "link": "https://cryptopotato.com/this-is-what-peter-schiff-thinks-will-happen-to-bitcoin-and-strategy-in-2027/",
-   "published_utc": "2026-12-17T12:01:01Z",
-   "published_raw": "Thu, 17 Dec 2026 12:01:01 +0000",
-   "summary": "Schiff believes BTC ETF investors could begin selling heavily as they reassess losses and abandon hopes of prices reaching up to $500K."
   },
   {
    "source": "newsbtc",
