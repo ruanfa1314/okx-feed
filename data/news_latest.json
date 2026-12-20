@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T16:21:10Z",
+ "fetched_at": "2026-12-20T18:29:20Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,38 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "When can France’s tax rules block a Bitcoin withdrawal?",
+   "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+   "published_utc": "2026-12-20T18:18:22Z",
+   "published_raw": "Sun, 20 Dec 2026 18:18:22 +0000",
+   "summary": "A Jan. 1 deadline applies to existing customers’ declarations, while two reminders and a 60-day period determine when a covered provider must block transactions. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "published_utc": "2026-12-20T18:12:08Z",
+   "published_raw": "Sun, 20 Dec 2026 18:12:08 +0000",
+   "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
+   "link": "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/",
+   "published_utc": "2026-12-20T17:45:06Z",
+   "published_raw": "Sun, 20 Dec 2026 17:45:06 +0000",
+   "summary": "Tokens from World Liberty's first two public sales and AI Financial's purchase are down nearly $1.8 billion, CNBC estimated."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+   "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
+   "published_utc": "2026-12-20T17:18:17Z",
+   "published_raw": "Sun, 20 Dec 2026 17:18:17 +0000",
+   "summary": "A 5,000-token pool simulation gave wrapped XRP on Base a 5.24 RLUSD edge over the XRP Ledger before network and access costs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "The best way to launch a token in 2027",
@@ -227,14 +259,6 @@
    "summary": "Payward expects its first xPO sales in January, and holders who want out while a company stays private will have to rely on secondary buyers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
-   "source": "cryptoslate",
-   "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
-   "link": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short/",
-   "published_utc": "2026-12-20T05:30:10Z",
-   "published_raw": "Sun, 20 Dec 2026 05:30:10 +0000",
-   "summary": "RLUSD keeps its existing status as the DIFC puts a reserve test in the definition used for certain stablecoin payments and trade settlement. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
    "link": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
@@ -273,14 +297,6 @@
    "published_utc": "2026-12-19T21:04:09Z",
    "published_raw": "Sat, 19 Dec 2026 21:04:09 +0000",
    "summary": "North Korean-linked hackers accounted for nearly 86% of stolen crypto value in 2026, despite being connected to only 41 of 350 attacks."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
-   "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
-   "published_utc": "2026-12-19T20:30:04Z",
-   "published_raw": "Sat, 19 Dec 2026 20:30:04 +0000",
-   "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -979,14 +995,6 @@
    "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
   },
   {
-   "source": "theblock",
-   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-   "published_utc": "2026-12-17T20:22:00Z",
-   "published_raw": "Thu, 17 Dec 2026 20:22:00 +0000",
-   "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin."
-  },
-  {
    "source": "decrypt",
    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
    "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
@@ -1001,14 +1009,6 @@
    "published_utc": "2026-12-17T20:05:06Z",
    "published_raw": "Thu, 17 Dec 2026 20:05:06 +0000",
    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Quantum Fears Give Ethereum a Rare Edge Over Bitcoin: Here’s How Fast Both Are Moving",
-   "link": "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/",
-   "published_utc": "2026-12-17T19:38:30Z",
-   "published_raw": "Thu, 17 Dec 2026 19:38:30 +0000",
-   "summary": "The Ethereum Foundation now wants post-quantum protection on mainnet by early 2027, against the December 2029 target it set in September."
   },
   {
    "source": "decrypt",
