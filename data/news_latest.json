@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:28:19Z",
+ "fetched_at": "2026-12-20T23:53:08Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
+   "link": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/",
+   "published_utc": "2026-12-20T22:40:20Z",
+   "published_raw": "Sun, 20 Dec 2026 22:40:20 +0000",
+   "summary": "Will Coinbase become \"the trusted financial account for the agentic economy?\""
+  },
   {
    "source": "theblock",
    "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
@@ -921,14 +929,6 @@
    "published_utc": "2026-12-18T05:40:00Z",
    "published_raw": "Fri, 18 Dec 2026 05:40:00 +0000",
    "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
-   "link": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
-   "published_utc": "2026-12-18T05:11:35Z",
-   "published_raw": "Fri, 18 Dec 2026 05:11:35 +0000",
-   "summary": "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said."
   },
   {
    "source": "cointelegraph",
