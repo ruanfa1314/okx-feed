@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T13:25:48Z",
+ "fetched_at": "2026-12-20T16:21:10Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "The best way to launch a token in 2027",
+   "link": "https://cryptoslate.com/token-launch-2027-fewer-exchanges/",
+   "published_utc": "2026-12-20T16:18:13Z",
+   "published_raw": "Sun, 20 Dec 2026 16:18:13 +0000",
+   "summary": "My advice for launching a token in 2027 is to list on fewer exchanges and maintain each one properly. In my experience, two or three well-maintained venues often serve traders better than ten thinly traded ones. Many founders still want to launch as widely as possible. But every new listing is another order book to… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+   "link": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
+   "published_utc": "2026-12-20T15:58:26Z",
+   "published_raw": "Sun, 20 Dec 2026 15:58:26 +0000",
+   "summary": "ETH bulls finally have something to celebrate on the ETF front."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Crypto Presales Will Come Back When Buying Early Pays Again",
+   "link": "https://www.newsbtc.com/altcoin-news/will-crypto-presales-come-back/",
+   "published_utc": "2026-12-20T15:30:50Z",
+   "published_raw": "Sun, 20 Dec 2026 15:30:50 +0000",
+   "summary": "A $100 Monad allocation was once worth $195. Then it fell to $24. The next team asking buyers to get in early has to explain what they get for taking that risk."
+  },
+  {
+   "source": "decrypt",
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "published_utc": "2026-12-20T15:01:04Z",
+   "published_raw": "Sun, 20 Dec 2026 15:01:04 +0000",
+   "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+   "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+   "published_utc": "2026-12-20T15:00:50Z",
+   "published_raw": "Sun, 20 Dec 2026 15:00:50 +0000",
+   "summary": "Selling elsewhere nearly offset Binance’s spot buying ahead of Monday’s U.S. stock market open. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "published_utc": "2026-12-20T14:53:50Z",
+   "published_raw": "Sun, 20 Dec 2026 14:53:50 +0000",
+   "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish",
+   "link": "https://cryptopotato.com/we-asked-chatgpt-if-openais-latest-math-breakthrough-could-break-bitcoin-the-answer-was-bullish/",
+   "published_utc": "2026-12-20T14:11:08Z",
+   "published_raw": "Sun, 20 Dec 2026 14:11:08 +0000",
+   "summary": "The laetst math breakthrough involves the same curves used in BTC's cryptography. That's why we asked its OpenAI's brainchild about its thoughts."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
+   "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/",
+   "published_utc": "2026-12-20T14:01:34Z",
+   "published_raw": "Sun, 20 Dec 2026 14:01:34 +0000",
+   "summary": "The next memecoin season could be huge and still leave your old coins behind. Just look at the eight newcomers that took over Solana in six months."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "How the fight against financial crime is helping criminals",
+   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-20T14:00:00Z",
+   "published_raw": "Sun, 20 Dec 2026 14:00:00 +0000",
+   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
+  },
   {
    "source": "cryptoslate",
    "title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?",
@@ -211,14 +283,6 @@
    "summary": "Solana led by holding addresses, while after-close Tesla and Nvidia quotes showed how the swap route varied by token and trade direction. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
-   "source": "cryptoslate",
-   "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
-   "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
-   "published_utc": "2026-12-19T19:30:12Z",
-   "published_raw": "Sat, 19 Dec 2026 19:30:12 +0000",
-   "summary": "The coalition’s Dec. 18 proposal would exclude covered crypto funds from NISA if Japan amends its investment-trust rules. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
    "link": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
@@ -233,14 +297,6 @@
    "published_utc": "2026-12-19T18:32:21Z",
    "published_raw": "Sat, 19 Dec 2026 18:32:21 +0000",
    "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
-   "link": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
-   "published_utc": "2026-12-19T18:30:43Z",
-   "published_raw": "Sat, 19 Dec 2026 18:30:43 +0000",
-   "summary": "CME’s standard December futures and monthly options settle on Christmas Eve, 16 hours before Deribit’s inverse Bitcoin options expire. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "bitcoinmag",
@@ -955,14 +1011,6 @@
    "summary": "The Ethereum Foundation now wants post-quantum protection on mainnet by early 2027, against the December 2029 target it set in September."
   },
   {
-   "source": "theblock",
-   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-   "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-   "published_utc": "2026-12-17T19:08:48Z",
-   "published_raw": "Thu, 17 Dec 2026 19:08:48 +0000",
-   "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades."
-  },
-  {
    "source": "decrypt",
    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
@@ -977,14 +1025,6 @@
    "published_utc": "2026-12-17T18:45:33Z",
    "published_raw": "Thu, 17 Dec 2026 18:45:33 +0000",
    "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
-   "link": "https://cryptopotato.com/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-slide/",
-   "published_utc": "2026-12-17T18:18:01Z",
-   "published_raw": "Thu, 17 Dec 2026 18:18:01 +0000",
-   "summary": "CZ converted the $2B USD1 received through MGX’s Binance investment into BTC and other assets before USD1’s market value plunged from $5.4B to $2B."
   },
   {
    "source": "decrypt",
@@ -1027,14 +1067,6 @@
    "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January."
   },
   {
-   "source": "cryptopotato",
-   "title": "Top Internet Computer Price Predictions as ICP Collapses 42% Monthly",
-   "link": "https://cryptopotato.com/top-internet-computer-price-predictions-as-icp-collapses-42-monthly/",
-   "published_utc": "2026-12-17T16:49:40Z",
-   "published_raw": "Thu, 17 Dec 2026 16:49:40 +0000",
-   "summary": "\"ICP will reach $15 in the next 120 days,\" one analyst envisioned."
-  },
-  {
    "source": "decrypt",
    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
    "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
@@ -1049,14 +1081,6 @@
    "published_utc": "2026-12-17T15:27:34Z",
    "published_raw": "Thu, 17 Dec 2026 15:27:34 +0000",
    "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Ethereum Beats Solana and Base in S&P’s Risk Test, Scoring 12 Out of 12",
-   "link": "https://www.newsbtc.com/altcoin-news/ethereum-sp-global-blockchain-risk-assessment/",
-   "published_utc": "2026-12-17T14:04:36Z",
-   "published_raw": "Thu, 17 Dec 2026 14:04:36 +0000",
-   "summary": "Ethereum received the best overall blockchain risk score among four networks assessed by S&P Global. All 12 areas were classified as low risk, ahead of Solana, Arbitrum and Base."
   },
   {
    "source": "cointelegraph",
@@ -1081,22 +1105,6 @@
    "published_utc": "2026-12-17T13:00:00Z",
    "published_raw": "Thu, 17 Dec 2026 13:00:00 +0000",
    "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-17T12:30:46Z",
-   "published_raw": "Thu, 17 Dec 2026 12:30:46 +0000",
-   "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
-   "published_utc": "2026-12-17T11:39:50Z",
-   "published_raw": "Thu, 17 Dec 2026 11:39:50 +0000",
-   "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone."
   },
   {
    "source": "decrypt",
@@ -1233,14 +1241,6 @@
    "published_utc": "2026-12-15T15:54:09Z",
    "published_raw": "Tue, 15 Dec 2026 15:54:09 +0000",
    "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures."
-  },
-  {
-   "source": "decrypt",
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "published_utc": "2026-12-15T14:01:02Z",
-   "published_raw": "Tue, 15 Dec 2026 14:01:02 +0000",
-   "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code."
   }
  ]
 }
