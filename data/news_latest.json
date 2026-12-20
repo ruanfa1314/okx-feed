@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T11:12:49Z",
+ "fetched_at": "2026-12-20T13:25:48Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Metaplanet fell 371,104 voting rights short of quorum. Which votes still count?",
+   "link": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+   "published_utc": "2026-12-20T13:12:06Z",
+   "published_raw": "Sun, 20 Dec 2026 13:12:06 +0000",
+   "summary": "A missed quorum delayed a vote that could expand capacity for class-share dividends and buybacks at the Bitcoin treasury company. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-20T12:15:00Z",
+   "published_raw": "Sun, 20 Dec 2026 12:15:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
+   "link": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
+   "published_utc": "2026-12-20T12:12:31Z",
+   "published_raw": "Sun, 20 Dec 2026 12:12:31 +0000",
+   "summary": "Binance says it committed company funds to back affected balances after the Oct. 29 breach, and it reopened withdrawals in phases. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-20T11:53:00Z",
+   "published_raw": "Sun, 20 Dec 2026 11:53:00 +0000",
+   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
+   "link": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/",
+   "published_utc": "2026-12-20T11:37:37Z",
+   "published_raw": "Sun, 20 Dec 2026 11:37:37 +0000",
+   "summary": "The quantum panic became the talk in crypto land, with almost 70% of conversations related to it. How are things changing now?"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+   "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+   "published_utc": "2026-12-20T11:12:09Z",
+   "published_raw": "Sun, 20 Dec 2026 11:12:09 +0000",
+   "summary": "The group recorded a $12.6 million net inflow Friday, with BlackRock leading the four funds that posted net inflows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptopotato",
    "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
@@ -203,14 +251,6 @@
    "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
-   "source": "cryptoslate",
-   "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
-   "link": "https://cryptoslate.com/trump-stablecoin-reserve-interest/",
-   "published_utc": "2026-12-19T17:30:06Z",
-   "published_raw": "Sat, 19 Dec 2026 17:30:06 +0000",
-   "summary": "Nearly $2.8 billion backing Donald Trump's USD1 stablecoin was invested in a single Fidelity money market fund at the end of October. At the prevailing interest rate, that investment could have generated $107.6 million a year for the businesses behind the stablecoin, while the people holding USD1 had no claim to the money. BitGo, the… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
    "link": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
@@ -235,14 +275,6 @@
    "summary": "Snetiment has barely budged from the recent 10-year low, and traders remain split on what's next for BTC despite today's impressive rebound."
   },
   {
-   "source": "cryptoslate",
-   "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
-   "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
-   "published_utc": "2026-12-19T15:53:29Z",
-   "published_raw": "Sat, 19 Dec 2026 15:53:29 +0000",
-   "summary": "If you're going to put a Bitcoin miner's name on somebody's electricity bill, the best place to do it is probably right next to a minus sign. TeraWulf has negotiated just such a spot on the winter bills of households across eastern Kentucky. Under a deal now before state regulators, the company would put up… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
    "link": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
@@ -265,14 +297,6 @@
    "published_utc": "2026-12-19T14:53:54Z",
    "published_raw": "Sat, 19 Dec 2026 14:53:54 +0000",
    "summary": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution. It allows users to buy Ethereum (ETH) on Paybis with relatively small amounts of money. But how much crypto do buyers actually receive […]"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
-   "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
-   "published_utc": "2026-12-19T14:53:26Z",
-   "published_raw": "Sat, 19 Dec 2026 14:53:26 +0000",
-   "summary": "Wallets using the old routes need to switch to the Core Vault and check the result of each request on Flare. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -353,14 +377,6 @@
    "published_utc": "2026-12-18T22:05:48Z",
    "published_raw": "Fri, 18 Dec 2026 22:05:48 +0000",
    "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-18T21:58:56Z",
-   "published_raw": "Fri, 18 Dec 2026 21:58:56 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "decrypt",
@@ -1027,14 +1043,6 @@
    "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets."
   },
   {
-   "source": "cryptopotato",
-   "title": "Ethereum Price Analysis: Where to Next for ETH After Massive 11% Daily Surge?",
-   "link": "https://cryptopotato.com/ethereum-price-analysis-where-to-next-for-eth-after-massive-11-daily-surge/",
-   "published_utc": "2026-12-17T15:58:38Z",
-   "published_raw": "Thu, 17 Dec 2026 15:58:38 +0000",
-   "summary": "Ethereum has rebounded toward $1.41K after another sell-off, but the recovery is approaching the upper boundary of a descending channel. Meanwhile, the spot market continues to show large-order activity during the decline, making the next reaction at resistance particularly significant. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH remains within a descending […]"
-  },
-  {
    "source": "decrypt",
    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
@@ -1089,14 +1097,6 @@
    "published_utc": "2026-12-17T11:39:50Z",
    "published_raw": "Thu, 17 Dec 2026 11:39:50 +0000",
    "summary": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-17T11:39:11Z",
-   "published_raw": "Thu, 17 Dec 2026 11:39:11 +0000",
-   "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions."
   },
   {
    "source": "decrypt",
