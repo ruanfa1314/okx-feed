@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T16:17:57Z",
+ "fetched_at": "2026-12-21T19:04:07Z",
  "keywords": [],
  "count": 150,
  "sources_ok": [
@@ -18,6 +18,134 @@
   }
  ],
  "items": [
+  {
+   "source": "decrypt",
+   "title": "Top 10 Best-Performing Crypto Assets of 2026",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "published_utc": "2026-12-21T19:01:03Z",
+   "published_raw": "Mon, 21 Dec 2026 19:01:03 +0000",
+   "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Can Bitcoin Beat the Quantum Threat? Developers Have a 4 Step Plan",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-security-plan-waystone/",
+   "published_utc": "2026-12-21T18:33:13Z",
+   "published_raw": "Mon, 21 Dec 2026 18:33:13 +0000",
+   "summary": "Two Bitcoin addresses could start with bc1z and give their owners different protection. The choice a wallet makes could mean paying for a second move."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-21T18:26:41Z",
+   "published_raw": "Mon, 21 Dec 2026 18:26:41 +0000",
+   "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "‘Are You Going to Delist Them?’ Brian Armstrong’s Crypto Comments Trigger Awkward Questions",
+   "link": "https://cryptopotato.com/are-you-going-to-delist-them-brian-armstrongs-crypto-comments-trigger-awkward-questions/",
+   "published_utc": "2026-12-21T18:23:22Z",
+   "published_raw": "Mon, 21 Dec 2026 18:23:22 +0000",
+   "summary": "Brian Armstrong said that crypto must move beyond speculation, but critics argue Coinbase helped create the very problem he now condemns."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
+   "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+   "published_utc": "2026-12-21T18:10:41Z",
+   "published_raw": "Mon, 21 Dec 2026 18:10:41 +0000",
+   "summary": "The first Monday-to-Wednesday comparison showed 1,738 more open contracts, with leveraged funds’ net short near 14.2% of open interest on both dates. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Litecoin Price Jumps 25% in Two Weeks. Can LTC Hit $50 by Year End?",
+   "link": "https://www.newsbtc.com/news/litecoin/litecoin-price-prediction-50-year-end/",
+   "published_utc": "2026-12-21T17:55:58Z",
+   "published_raw": "Mon, 21 Dec 2026 17:55:58 +0000",
+   "summary": "Litecoin beat Bitcoin by 25% in two weeks and still ended Sunday below its November close. A second look at weekend volume gives buyers a reason to stick around."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+   "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+   "published_utc": "2026-12-21T17:51:41Z",
+   "published_raw": "Mon, 21 Dec 2026 17:51:41 +0000",
+   "summary": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage. This post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-21T17:42:56Z",
+   "published_raw": "Mon, 21 Dec 2026 17:42:56 +0000",
+   "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ethereum (ETH) Flashes Bullish Signal Unseen Since September: Are Bears Finally Retreating?",
+   "link": "https://cryptopotato.com/ethereum-eth-flashes-bullish-signal-unseen-since-september-are-bears-finally-retreating/",
+   "published_utc": "2026-12-21T17:20:22Z",
+   "published_raw": "Mon, 21 Dec 2026 17:20:22 +0000",
+   "summary": "\"A potential recovery is taking shape, but I'm not calling a reversal just yet,\" one analyst stated."
+  },
+  {
+   "source": "theblock",
+   "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+   "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+   "published_utc": "2026-12-21T17:05:02Z",
+   "published_raw": "Mon, 21 Dec 2026 17:05:02 +0000",
+   "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading."
+  },
+  {
+   "source": "decrypt",
+   "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+   "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+   "published_utc": "2026-12-21T17:01:03Z",
+   "published_raw": "Mon, 21 Dec 2026 17:01:03 +0000",
+   "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
+   "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+   "published_utc": "2026-12-21T17:00:10Z",
+   "published_raw": "Mon, 21 Dec 2026 17:00:10 +0000",
+   "summary": "I went back to check what happened to 50 BTC mined in 2009 that moved earlier this month. Sixteen days later, the new output was still unspent. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
+   "link": "https://cryptopotato.com/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view/",
+   "published_utc": "2026-12-21T16:58:05Z",
+   "published_raw": "Mon, 21 Dec 2026 16:58:05 +0000",
+   "summary": "Back's early correspondence with Satoshi remains one reason his name continues to appear in debates about Bitcoin's mysterious creator."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+   "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-21T16:48:15Z",
+   "published_raw": "Mon, 21 Dec 2026 16:48:15 +0000",
+   "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop",
+   "link": "https://cryptopotato.com/ripple-price-analysis-weak-xrp-demand-raises-risk-of-another-drop/",
+   "published_utc": "2026-12-21T16:40:59Z",
+   "published_raw": "Mon, 21 Dec 2026 16:40:59 +0000",
+   "summary": "XRP is under renewed pressure near $0.75 after another rejection below $0.80. Weak demand from spot ETFs has added to the weakness, as the funds lost about $5M last week, following roughly $32M in outflows the week before. The token now sits just under a broken channel boundary, with the $0.70 demand zone back in […]"
+  },
+  {
+   "source": "theblock",
+   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+   "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+   "published_utc": "2026-12-21T16:30:54Z",
+   "published_raw": "Mon, 21 Dec 2026 16:30:54 +0000",
+   "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers."
+  },
   {
    "source": "cryptoslate",
    "title": "Tether’s $55 million USDT wind-down reveals a growing liquidity divide",
@@ -128,7 +256,7 @@
    "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
    "published_utc": "2026-12-21T14:28:41Z",
    "published_raw": "Mon, 21 Dec 2026 14:28:41 +0000",
-   "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop."
+   "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
   },
   {
    "source": "cointelegraph",
@@ -499,28 +627,12 @@
    "summary": "Some of the projects had raised tens of millions of dollars, including Drift, ThunderCore, and MonkeyTilt, before announcing closures."
   },
   {
-   "source": "cryptoslate",
-   "title": "Franklin Templeton’s BENJI can move on Christmas Day. Can investors cash out?",
-   "link": "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
-   "published_utc": "2026-12-20T20:18:46Z",
-   "published_raw": "Sun, 20 Dec 2026 20:18:46 +0000",
-   "summary": "tZERO’s deal would expand access for eligible partner clients, while cash redemptions follow fund hours and intermediary cutoffs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
    "link": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/",
    "published_utc": "2026-12-20T19:26:45Z",
    "published_raw": "Sun, 20 Dec 2026 19:26:45 +0000",
    "summary": "Taurus kept the keys in Thales hardware modules, saying MPC versions of SLH-DSA are still at an early research stage."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "OpenAI researchers scored 51% on the Codex decisions they rated most important",
-   "link": "https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/",
-   "published_utc": "2026-12-20T19:18:02Z",
-   "published_raw": "Sun, 20 Dec 2026 19:18:02 +0000",
-   "summary": "Researchers got 51% of attempted questions right on choices they rated most important, and the chart interval reaches the guessing baseline. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -595,14 +707,6 @@
    "summary": "The laetst math breakthrough involves the same curves used in BTC's cryptography. That's why we asked its OpenAI's brainchild about its thoughts."
   },
   {
-   "source": "newsbtc",
-   "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
-   "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/",
-   "published_utc": "2026-12-20T14:01:34Z",
-   "published_raw": "Sun, 20 Dec 2026 14:01:34 +0000",
-   "summary": "The next memecoin season could be huge and still leave your old coins behind. Just look at the eight newcomers that took over Solana in six months."
-  },
-  {
    "source": "cointelegraph",
    "title": "How the fight against financial crime is helping criminals",
    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -633,14 +737,6 @@
    "published_utc": "2026-12-20T09:44:09Z",
    "published_raw": "Sun, 20 Dec 2026 09:44:09 +0000",
    "summary": "BTC's price dipped again but there's no immediate danger."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/",
-   "published_utc": "2026-12-20T09:17:55Z",
-   "published_raw": "Sun, 20 Dec 2026 09:17:55 +0000",
-   "summary": "Bitcoin coins untouched for more than six months moved in record volume since 2020. Wallet migration and exchange flows complicate the selling story."
   },
   {
    "source": "cointelegraph",
@@ -787,38 +883,6 @@
    "summary": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution. It allows users to buy Ethereum (ETH) on Paybis with relatively small amounts of money. But how much crypto do buyers actually receive […]"
   },
   {
-   "source": "cryptopotato",
-   "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
-   "link": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
-   "published_utc": "2026-12-19T14:38:13Z",
-   "published_raw": "Sat, 19 Dec 2026 14:38:13 +0000",
-   "summary": "One of the new wallets was funded in the same 2016 blocks as addresses that moved hours earlier."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
-   "link": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
-   "published_utc": "2026-12-19T12:18:23Z",
-   "published_raw": "Sat, 19 Dec 2026 12:18:23 +0000",
-   "summary": "Alts like SOL and DOGE have marked also massive gains today."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
-   "link": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
-   "published_utc": "2026-12-19T10:19:12Z",
-   "published_raw": "Sat, 19 Dec 2026 10:19:12 +0000",
-   "summary": "The greenback has surged to a 21-month high while BTC continues to struggle below $50,000. History points to a reversal, though."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
-   "link": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
-   "published_utc": "2026-12-19T08:40:10Z",
-   "published_raw": "Sat, 19 Dec 2026 08:40:10 +0000",
-   "summary": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake."
-  },
-  {
    "source": "theblock",
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
@@ -923,14 +987,6 @@
    "summary": "▶ Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade. This post Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
-   "source": "theblock",
-   "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-   "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-   "published_utc": "2026-12-18T18:06:12Z",
-   "published_raw": "Fri, 18 Dec 2026 18:06:12 +0000",
-   "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months."
-  },
-  {
    "source": "decrypt",
    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
@@ -953,22 +1009,6 @@
    "published_utc": "2026-12-18T17:08:44Z",
    "published_raw": "Fri, 18 Dec 2026 17:08:44 +0000",
    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-   "published_utc": "2026-12-18T16:55:00Z",
-   "published_raw": "Fri, 18 Dec 2026 16:55:00 +0000",
-   "summary": "Bitcoin Magazine UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed. This post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "theblock",
-   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-   "published_utc": "2026-12-18T16:53:55Z",
-   "published_raw": "Fri, 18 Dec 2026 16:53:55 +0000",
-   "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration."
   },
   {
    "source": "cointelegraph",
@@ -1049,30 +1089,6 @@
    "published_utc": "2026-12-18T09:54:19Z",
    "published_raw": "Fri, 18 Dec 2026 09:54:19 +0000",
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-18T07:24:15Z",
-   "published_raw": "Fri, 18 Dec 2026 07:24:15 +0000",
-   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-   "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-18T04:43:46Z",
-   "published_raw": "Fri, 18 Dec 2026 04:43:46 +0000",
-   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-18T01:45:14Z",
-   "published_raw": "Fri, 18 Dec 2026 01:45:14 +0000",
-   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
   },
   {
    "source": "decrypt",
@@ -1201,22 +1217,6 @@
    "published_utc": "2026-12-16T16:18:09Z",
    "published_raw": "Wed, 16 Dec 2026 16:18:09 +0000",
    "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends."
-  },
-  {
-   "source": "decrypt",
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "published_utc": "2026-12-16T13:01:02Z",
-   "published_raw": "Wed, 16 Dec 2026 13:01:02 +0000",
-   "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly."
-  },
-  {
-   "source": "decrypt",
-   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-   "published_utc": "2026-12-15T22:32:00Z",
-   "published_raw": "Tue, 15 Dec 2026 22:32:00 +0000",
-   "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding."
   }
  ]
 }
