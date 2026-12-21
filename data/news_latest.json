@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T06:23:43Z",
+ "fetched_at": "2026-12-21T09:00:44Z",
  "keywords": [],
  "count": 153,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+   "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+   "published_utc": "2026-12-21T08:26:17Z",
+   "published_raw": "Mon, 21 Dec 2026 08:26:17 +0000",
+   "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Is Bitcoin’s Bottom Already Taking Shape? This Price Range Deserves Attention",
+   "link": "https://cryptopotato.com/is-bitcoins-bottom-already-taking-shape-this-price-range-deserves-attention/",
+   "published_utc": "2026-12-21T08:17:40Z",
+   "published_raw": "Mon, 21 Dec 2026 08:17:40 +0000",
+   "summary": "Rather than predicting one exact bottom, one analyst thinks Bitcoin could establish a floor somewhere between $33,600 and $44,800."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Adam Back Thinks Satoshi Nakamoto Will Finally Move His Bitcoin",
+   "link": "https://www.newsbtc.com/bitcoin-news/adam-back-satoshi-nakamoto-bitcoin/",
+   "published_utc": "2026-12-21T08:06:02Z",
+   "published_raw": "Mon, 21 Dec 2026 08:06:02 +0000",
+   "summary": "A single payment could show that someone still controls an early Bitcoin wallet. How much would actually be up for sale?"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Anthropic Draws Nearly Twice Nvidia’s Open Interest on Hyperliquid",
+   "link": "https://www.newsbtc.com/markets/anthropic-hyperliquid-open-interest/",
+   "published_utc": "2026-12-21T07:34:23Z",
+   "published_raw": "Mon, 21 Dec 2026 07:34:23 +0000",
+   "summary": "Only Bitcoin, HYPE and Ethereum ranked above Anthropic on Hyperliquid. A closer look at the 5,570 shorts shows why the count can fool traders."
+  },
+  {
+   "source": "theblock",
+   "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+   "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+   "published_utc": "2026-12-21T06:59:40Z",
+   "published_raw": "Mon, 21 Dec 2026 06:59:40 +0000",
+   "summary": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s Christmas Week Could Be Anything but Quiet: 4 Events That Could Move BTC",
+   "link": "https://cryptopotato.com/bitcoins-christmas-week-could-be-anything-but-quiet-4-events-that-could-move-btc/",
+   "published_utc": "2026-12-21T06:40:18Z",
+   "published_raw": "Mon, 21 Dec 2026 06:40:18 +0000",
+   "summary": "The Fed will be back in focus, while reduced market liquidity could amplify every BTC move."
+  },
   {
    "source": "cointelegraph",
    "title": "Here’s what happened in crypto today",
@@ -161,6 +209,14 @@
    "published_utc": "2026-12-20T16:18:13Z",
    "published_raw": "Sun, 20 Dec 2026 16:18:13 +0000",
    "summary": "My advice for launching a token in 2027 is to list on fewer exchanges and maintain each one properly. In my experience, two or three well-maintained venues often serve traders better than ten thinly traded ones. Many founders still want to launch as widely as possible. But every new listing is another order book to… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+   "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+   "published_utc": "2026-12-20T16:00:13Z",
+   "published_raw": "Sun, 20 Dec 2026 16:00:13 +0000",
+   "summary": "Bitcoin Magazine Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught Hydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes. This post Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught first appeared on Bitcoin Magazine and is written by Mark Mason ."
   },
   {
    "source": "cryptopotato",
@@ -763,14 +819,6 @@
    "summary": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said."
   },
   {
-   "source": "bitcoinmag",
-   "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-   "published_utc": "2026-12-18T13:54:50Z",
-   "published_raw": "Fri, 18 Dec 2026 13:54:50 +0000",
-   "summary": "Bitcoin Magazine JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption. This post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "cointelegraph",
    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
    "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -817,14 +865,6 @@
    "published_utc": "2026-12-18T12:55:58Z",
    "published_raw": "Fri, 18 Dec 2026 12:55:58 +0000",
    "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
-   "link": "https://www.newsbtc.com/altcoin-news/forward-industries-solana-treasury-loss/",
-   "published_utc": "2026-12-18T12:47:38Z",
-   "published_raw": "Fri, 18 Dec 2026 12:47:38 +0000",
-   "summary": "Forward Industries held 8.48 million SOL and equivalents as of December 11, but its treasury value fell by more than half since September. Its $548 million annual loss and new loan terms reveal the cost of the downturn."
   },
   {
    "source": "cointelegraph",
@@ -899,14 +939,6 @@
    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks."
   },
   {
-   "source": "cryptopotato",
-   "title": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
-   "link": "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/",
-   "published_utc": "2026-12-18T09:41:48Z",
-   "published_raw": "Fri, 18 Dec 2026 09:41:48 +0000",
-   "summary": "In a 7-2 vote, the Bank of Japan raised its policy rate to a 31-year high of 1.5%."
-  },
-  {
    "source": "theblock",
    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
    "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
@@ -915,44 +947,12 @@
    "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts."
   },
   {
-   "source": "cryptopotato",
-   "title": "Crypto Price Analysis Dec-18: ETH, XRP, ADA, BNB, and HYPE",
-   "link": "https://cryptopotato.com/crypto-price-analysis-dec-18-eth-xrp-ada-bnb-and-hype/",
-   "published_utc": "2026-12-18T09:00:26Z",
-   "published_raw": "Fri, 18 Dec 2026 09:00:26 +0000",
-   "summary": "Today, we examine Ethereum, Ripple, Cardano, Binance Coin, and Hyperliquid in greater detail. Ethereum (ETH) Ethereum has been flat this week as the price moved sideways below the key resistance at $1,500. Sellers also tested the support at $1,300 most recently and were unable to break below it. As long as $1,300 holds, buyers have […]"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
-   "published_utc": "2026-12-18T08:25:23Z",
-   "published_raw": "Fri, 18 Dec 2026 08:25:23 +0000",
-   "summary": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure."
-  },
-  {
    "source": "cointelegraph",
    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-18T07:24:15Z",
    "published_raw": "Fri, 18 Dec 2026 07:24:15 +0000",
    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-  },
-  {
-   "source": "theblock",
-   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-   "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-   "published_utc": "2026-12-18T06:12:39Z",
-   "published_raw": "Fri, 18 Dec 2026 06:12:39 +0000",
-   "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement."
-  },
-  {
-   "source": "theblock",
-   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-   "published_utc": "2026-12-18T05:40:00Z",
-   "published_raw": "Fri, 18 Dec 2026 05:40:00 +0000",
-   "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
   },
   {
    "source": "cointelegraph",
