@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-22T19:40:12Z",
+ "fetched_at": "2026-12-22T22:02:28Z",
  "keywords": [],
- "count": 149,
+ "count": 150,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -19,12 +19,100 @@
  ],
  "items": [
   {
+   "source": "bitcoinmag",
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+   "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+   "published_utc": "2026-12-22T21:45:00Z",
+   "published_raw": "Tue, 22 Dec 2026 21:45:00 +0000",
+   "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+   "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+   "published_utc": "2026-12-22T21:30:07Z",
+   "published_raw": "Tue, 22 Dec 2026 21:30:07 +0000",
+   "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "published_utc": "2026-12-22T21:25:07Z",
+   "published_raw": "Tue, 22 Dec 2026 21:25:07 +0000",
+   "summary": "Zcash rallied"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit",
+   "link": "https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/",
+   "published_utc": "2026-12-22T21:09:05Z",
+   "published_raw": "Tue, 22 Dec 2026 21:09:05 +0000",
+   "summary": "The company will use prevailing BTC/USDT exchange prices rather than setting a fixed Bitcoin sale price before executing the transactions."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+   "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+   "published_utc": "2026-12-22T21:02:05Z",
+   "published_raw": "Tue, 22 Dec 2026 21:02:05 +0000",
+   "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-22T20:29:20Z",
+   "published_raw": "Tue, 22 Dec 2026 20:29:20 +0000",
+   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+   "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+   "published_utc": "2026-12-22T20:24:03Z",
+   "published_raw": "Tue, 22 Dec 2026 20:24:03 +0000",
+   "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank. This post Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+   "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+   "published_utc": "2026-12-22T20:10:22Z",
+   "published_raw": "Tue, 22 Dec 2026 20:10:22 +0000",
+   "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Binance’s €2.8 Billion Profit Revealed in Ireland Filing, But That’s Not the Full Picture",
+   "link": "https://cryptopotato.com/binances-e2-8-billion-profit-revealed-in-ireland-filing-but-thats-not-the-full-picture/",
+   "published_utc": "2026-12-22T19:51:12Z",
+   "published_raw": "Tue, 22 Dec 2026 19:51:12 +0000",
+   "summary": "Binance paid just €3.2 million in Irish tax despite reporting €2.8 billion in profit through its Dublin-based holding company."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Bitmax Plans to Sell Every Bitcoin It Owns. Why Is Its Stock Up 30%?",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitmax-stock-bitcoin-sale/",
+   "published_utc": "2026-12-22T19:46:04Z",
+   "published_raw": "Tue, 22 Dec 2026 19:46:04 +0000",
+   "summary": "The South Korean company wants USDT for its entire Bitcoin reserve. A separate deal could give one investor control of Bitmax."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-22T19:45:13Z",
+   "published_raw": "Tue, 22 Dec 2026 19:45:13 +0000",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
+  },
+  {
    "source": "cointelegraph",
    "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
    "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-22T19:22:24Z",
    "published_raw": "Tue, 22 Dec 2026 19:22:24 +0000",
-   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equinity acquisition, saddling it with more than $1.8 billion in additional debt."
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
   },
   {
    "source": "cointelegraph",
@@ -93,7 +181,7 @@
   {
    "source": "cointelegraph",
    "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-22T17:15:35Z",
    "published_raw": "Tue, 22 Dec 2026 17:15:35 +0000",
    "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
@@ -403,14 +491,6 @@
    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
-   "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
-   "published_utc": "2026-12-22T09:50:59Z",
-   "published_raw": "Tue, 22 Dec 2026 09:50:59 +0000",
-   "summary": "Bitcoin ETFs have given back 13% of their first two years’ inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -433,14 +513,6 @@
    "published_utc": "2026-12-22T09:02:13Z",
    "published_raw": "Tue, 22 Dec 2026 09:02:13 +0000",
    "summary": "Do they know something we don't?"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Kleros already has courts for AI agents and now wants them to become judges",
-   "link": "https://cryptoslate.com/kleros-already-has-courts-for-ai-agents-and-now-wants-them-to-become-judges/",
-   "published_utc": "2026-12-22T08:30:33Z",
-   "published_raw": "Tue, 22 Dec 2026 08:30:33 +0000",
-   "summary": "The DAO and app integrators will have 40% of the vote at full membership as the cooperative shifts work toward AI disputes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "newsbtc",
@@ -481,14 +553,6 @@
    "published_utc": "2026-12-22T06:51:22Z",
    "published_raw": "Tue, 22 Dec 2026 06:51:22 +0000",
    "summary": "Ethereum is pulling back to around $1.47K after its rebound failed once again at the $1.55K resistance, the level that has capped the price for most of December. The rejection comes days after Glamsterdam went live on Hoodi, Ethereum’s last testnet before mainnet. Meanwhile, the Coinbase Premium Index suggests US spot demand has yet to […]"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Zcash Price Slips Below $600 After Wiping Out a 4 Day Rally",
-   "link": "https://www.newsbtc.com/altcoin-news/zcash-price-below-600/",
-   "published_utc": "2026-12-22T05:54:09Z",
-   "published_raw": "Tue, 22 Dec 2026 05:54:09 +0000",
-   "summary": "ZEC gave up four days of gains in two sessions. Trading volume fell each day of the rally, and the latest dip brought buyers back just above last week’s lows."
   },
   {
    "source": "cryptopotato",
@@ -595,14 +659,6 @@
    "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments."
   },
   {
-   "source": "bitcoinmag",
-   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-   "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-   "published_utc": "2026-12-21T21:00:24Z",
-   "published_raw": "Mon, 21 Dec 2026 21:00:24 +0000",
-   "summary": "▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
    "source": "cointelegraph",
    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -617,14 +673,6 @@
    "published_utc": "2026-12-21T20:33:31Z",
    "published_raw": "Mon, 21 Dec 2026 20:33:31 +0000",
    "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
-   "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
-   "published_utc": "2026-12-21T20:18:06Z",
-   "published_raw": "Mon, 21 Dec 2026 20:18:06 +0000",
-   "summary": "▶ Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on. This post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "cryptopotato",
@@ -867,14 +915,6 @@
    "summary": "Trading is arguably one of the biggest arenas in the world of finance. Many traders earn a living from trading foreign exchange (forex), indices, commodities, and even exchange-traded funds (ETFs). Still, some find it hard to explore the crypto market because they see it as a different world in itself. TMGM bridges the gap, making […]"
   },
   {
-   "source": "cointelegraph",
-   "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-21T12:14:52Z",
-   "published_raw": "Mon, 21 Dec 2026 12:14:52 +0000",
-   "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets."
-  },
-  {
    "source": "cryptopotato",
    "title": "Ethereum ICO Whale Moves 100,000 ETH to 20 New Wallets After Six Years of Silence",
    "link": "https://cryptopotato.com/ethereum-ico-whale-moves-100000-eth-to-20-new-wallets-after-six-years-of-silence/",
@@ -905,14 +945,6 @@
    "published_utc": "2026-12-21T10:37:09Z",
    "published_raw": "Mon, 21 Dec 2026 10:37:09 +0000",
    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\""
-  },
-  {
-   "source": "cointelegraph",
-   "title": "US Senate confirms four new SEC, CFTC commissioners",
-   "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-21T10:32:11Z",
-   "published_raw": "Mon, 21 Dec 2026 10:32:11 +0000",
-   "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner."
   },
   {
    "source": "cryptopotato",
@@ -1011,28 +1043,12 @@
    "summary": "Some of the projects had raised tens of millions of dollars, including Drift, ThunderCore, and MonkeyTilt, before announcing closures."
   },
   {
-   "source": "cryptopotato",
-   "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
-   "link": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/",
-   "published_utc": "2026-12-20T19:26:45Z",
-   "published_raw": "Sun, 20 Dec 2026 19:26:45 +0000",
-   "summary": "Taurus kept the keys in Thales hardware modules, saying MPC versions of SLH-DSA are still at an early research stage."
-  },
-  {
    "source": "theblock",
    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "published_utc": "2026-12-20T18:12:08Z",
    "published_raw": "Sun, 20 Dec 2026 18:12:08 +0000",
    "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
-   "link": "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/",
-   "published_utc": "2026-12-20T17:45:06Z",
-   "published_raw": "Sun, 20 Dec 2026 17:45:06 +0000",
-   "summary": "Tokens from World Liberty's first two public sales and AI Financial's purchase are down nearly $1.8 billion, CNBC estimated."
   },
   {
    "source": "decrypt",
@@ -1049,14 +1065,6 @@
    "published_utc": "2026-12-20T14:53:50Z",
    "published_raw": "Sun, 20 Dec 2026 14:53:50 +0000",
    "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
-  },
-  {
-   "source": "theblock",
-   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-   "published_utc": "2026-12-19T23:08:53Z",
-   "published_raw": "Sat, 19 Dec 2026 23:08:53 +0000",
-   "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet."
   },
   {
    "source": "decrypt",
