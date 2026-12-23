@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T02:27:41Z",
+ "fetched_at": "2026-12-23T06:35:39Z",
  "keywords": [],
  "count": 150,
  "sources_ok": [
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "published_utc": "2026-12-23T06:00:00Z",
+   "published_raw": "Wed, 23 Dec 2026 06:00:00 +0000",
+   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-23T05:57:22Z",
+   "published_raw": "Wed, 23 Dec 2026 05:57:22 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Anthropic Just Shifted Bitcoin’s Quantum Debate: Here’s How BTC’s Price Reacted",
+   "link": "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/",
+   "published_utc": "2026-12-23T05:52:36Z",
+   "published_raw": "Wed, 23 Dec 2026 05:52:36 +0000",
+   "summary": "Did Anthropic pour more oil on the already burning quantum fire?"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch",
+   "link": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/",
+   "published_utc": "2026-12-23T05:02:09Z",
+   "published_raw": "Wed, 23 Dec 2026 05:02:09 +0000",
+   "summary": "On-chain valuation and long-term holder conviction indicate a historically attractive accumulation zone, but derivatives positioning suggests leverage has not been fully cleared."
+  },
+  {
+   "source": "newsbtc",
+   "title": "XRP Deposit Gap More Than Doubles on Binance. Is a Selloff Next?",
+   "link": "https://www.newsbtc.com/altcoin-news/xrp-deposit-gap-binance/",
+   "published_utc": "2026-12-23T04:56:03Z",
+   "published_raw": "Wed, 23 Dec 2026 04:56:03 +0000",
+   "summary": "Binance recorded 18,734 more wallets depositing XRP than withdrawing it in a week. The change in its XRP balance tells a quieter story."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+   "link": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
+   "published_utc": "2026-12-23T04:40:45Z",
+   "published_raw": "Wed, 23 Dec 2026 04:40:45 +0000",
+   "summary": "Hong Kong’s SFC asks firms to consider a cooling-off period of at least 24 hours and lists an additional address check as another option. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move?",
+   "link": "https://www.newsbtc.com/altcoin-news/apechain-migration-january-30/",
+   "published_utc": "2026-12-23T04:24:40Z",
+   "published_raw": "Wed, 23 Dec 2026 04:24:40 +0000",
+   "summary": "ApeChain wants holders to move eligible tokens by January 25. Two swaps keep the same ticker, and apeETH holders are waiting for their option to reopen."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-23T04:07:23Z",
+   "published_raw": "Wed, 23 Dec 2026 04:07:23 +0000",
+   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+   "link": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+   "published_utc": "2026-12-23T02:30:51Z",
+   "published_raw": "Wed, 23 Dec 2026 02:30:51 +0000",
+   "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
@@ -44,7 +116,7 @@
   },
   {
    "source": "cointelegraph",
-   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-22T23:02:28Z",
    "published_raw": "Tue, 22 Dec 2026 23:02:28 +0000",
@@ -57,14 +129,6 @@
    "published_utc": "2026-12-22T22:44:50Z",
    "published_raw": "Tue, 22 Dec 2026 22:44:50 +0000",
    "summary": "OKX has disputed most of GCSA's 10 additional vulnerability claims, while maintaining that several findings involved systems and code belonging elsewhere."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T22:41:22Z",
-   "published_raw": "Tue, 22 Dec 2026 22:41:22 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "cryptoslate",
@@ -331,14 +395,6 @@
    "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
-   "link": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
-   "published_utc": "2026-12-22T16:00:34Z",
-   "published_raw": "Tue, 22 Dec 2026 16:00:34 +0000",
-   "summary": "Bitcoin’s estimated cost basis still fell after CoinGlass filtered internal transfers. Wednesday’s U.S. releases will test whether spot buyers can sustain the rebound. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "bitcoinmag",
    "title": "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
    "link": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
@@ -377,14 +433,6 @@
    "published_utc": "2026-12-22T14:55:20Z",
    "published_raw": "Tue, 22 Dec 2026 14:55:20 +0000",
    "summary": "Bitcoin's previous cycles gained between 122% and 266% after the 974-day mark, but the latest cycle has already broken that pattern."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
-   "link": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
-   "published_utc": "2026-12-22T14:40:38Z",
-   "published_raw": "Tue, 22 Dec 2026 14:40:38 +0000",
-   "summary": "The estimate assumes full redemption on Andromeda and includes three unpaid claims whose tokens have already been burned. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -555,14 +603,6 @@
    "summary": "Do they know something we don't?"
   },
   {
-   "source": "newsbtc",
-   "title": "Ethereum Open Interest Jumps 20% on Binance but Only About 8% in ETH",
-   "link": "https://www.newsbtc.com/altcoin-news/ethereum-open-interest-binance-price-impact/",
-   "published_utc": "2026-12-22T08:09:13Z",
-   "published_raw": "Tue, 22 Dec 2026 08:09:13 +0000",
-   "summary": "ETH’s price gain explains more than half the rise in Binance futures exposure. On Monday, sellers pushed ether below $1,500 in a single hour."
-  },
-  {
    "source": "cointelegraph",
    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
    "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -577,14 +617,6 @@
    "published_utc": "2026-12-22T07:43:19Z",
    "published_raw": "Tue, 22 Dec 2026 07:43:19 +0000",
    "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin Realized Losses Hit a 15-Year High. Was 2018 Worse?",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-2018-comparison/",
-   "published_utc": "2026-12-22T06:53:54Z",
-   "published_raw": "Tue, 22 Dec 2026 06:53:54 +0000",
-   "summary": "Bitcoin’s 30-day net loss reached 1.49 million BTC. Relative to supply, it was almost a tie with 2018. In 2022, Bitcoin took another 133 days to bottom after its worst reading."
   },
   {
    "source": "cryptopotato",
@@ -851,14 +883,6 @@
    "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins."
   },
   {
-   "source": "cointelegraph",
-   "title": "Aptos community approves post-quantum signatures with 100% support",
-   "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-21T13:51:00Z",
-   "published_raw": "Mon, 21 Dec 2026 13:51:00 +0000",
-   "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses."
-  },
-  {
    "source": "cryptopotato",
    "title": "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory… and Zero Gains",
    "link": "https://cryptopotato.com/whats-wrong-with-xrp-9-years-of-progress-key-partnerships-sec-victory-and-zero-gains/",
@@ -1011,22 +1035,6 @@
    "summary": "The Fed will be back in focus, while reduced market liquidity could amplify every BTC move."
   },
   {
-   "source": "cryptopotato",
-   "title": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
-   "link": "https://cryptopotato.com/ripple-xrp-etfs-on-track-for-worst-month-ever-as-solana-sol-funds-see-minor-gains/",
-   "published_utc": "2026-12-21T04:58:39Z",
-   "published_raw": "Mon, 21 Dec 2026 04:58:39 +0000",
-   "summary": "Demand for XRP ETFs continues to dwindle, but there's minor positivity for the SOL ETFs."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
-   "link": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/",
-   "published_utc": "2026-12-20T22:40:20Z",
-   "published_raw": "Sun, 20 Dec 2026 22:40:20 +0000",
-   "summary": "Will Coinbase become \"the trusted financial account for the agentic economy?\""
-  },
-  {
    "source": "theblock",
    "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
@@ -1057,14 +1065,6 @@
    "published_utc": "2026-12-20T15:01:04Z",
    "published_raw": "Sun, 20 Dec 2026 15:01:04 +0000",
    "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
-  },
-  {
-   "source": "theblock",
-   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-   "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-   "published_utc": "2026-12-20T14:53:50Z",
-   "published_raw": "Sun, 20 Dec 2026 14:53:50 +0000",
-   "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
   },
   {
    "source": "decrypt",
