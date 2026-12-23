@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T20:14:25Z",
+ "fetched_at": "2026-12-23T23:03:06Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Uniswap Clocked $690 Billion in Trading Volume in 2026, Outpacing Its DEX Rivals Combined",
+   "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/",
+   "published_utc": "2026-12-23T22:36:15Z",
+   "published_raw": "Wed, 23 Dec 2026 22:36:15 +0000",
+   "summary": "Decentralized exchanges gained ground against centralized platforms in 2026, as Uniswap captured 31% of DEX trading volume across major networks."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "US power grid faces a 16,300 MW capacity shortfall as data center demand grows",
+   "link": "https://cryptoslate.com/us-power-grid-faces-a-16300-mw-capacity-shortfall-as-data-center-demand-grows/",
+   "published_utc": "2026-12-23T22:30:03Z",
+   "published_raw": "Wed, 23 Dec 2026 22:30:03 +0000",
+   "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM’s reliability requirement for 2029–30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+   "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+   "published_utc": "2026-12-23T21:25:11Z",
+   "published_raw": "Wed, 23 Dec 2026 21:25:11 +0000",
+   "summary": "▶ Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green ."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-23T21:19:00Z",
+   "published_raw": "Wed, 23 Dec 2026 21:19:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "theblock",
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "published_utc": "2026-12-23T21:12:47Z",
+   "published_raw": "Wed, 23 Dec 2026 21:12:47 +0000",
+   "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
+   "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
+   "published_utc": "2026-12-23T21:10:00Z",
+   "published_raw": "Wed, 23 Dec 2026 21:10:00 +0000",
+   "summary": "Beaconchain’s Dec. 23 snapshot put the consolidation queue about 20% above full exits, with different implications for how much ETH becomes liquid. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
+   "link": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/",
+   "published_utc": "2026-12-23T21:09:50Z",
+   "published_raw": "Wed, 23 Dec 2026 21:09:50 +0000",
+   "summary": "Three Kyrgyz firms already face an EU transaction ban. On January 7, the rule expands to exchanges that Brussels never singled out."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "US Senate Confirms Four SEC and CFTC Commissioners, Including Peirce’s Successor",
+   "link": "https://cryptopotato.com/us-senate-confirms-four-sec-and-cftc-commissioners-including-peirces-successor/",
+   "published_utc": "2026-12-23T21:08:59Z",
+   "published_raw": "Wed, 23 Dec 2026 21:08:59 +0000",
+   "summary": "Johnson returns to federal markets regulation after leaving the CFTC in September 2025, when she said reforms she had proposed would matter if the agency gained oversight of digital asset markets."
+  },
+  {
+   "source": "decrypt",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "published_utc": "2026-12-23T21:01:03Z",
+   "published_raw": "Wed, 23 Dec 2026 21:01:03 +0000",
+   "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+  },
   {
    "source": "cryptopotato",
    "title": "Network Broker Brings Institutional XRP Yield to the Community on XRPL Lending Network",
@@ -347,14 +419,6 @@
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin short squeeze faded as spot sellers took the lead",
-   "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
-   "published_utc": "2026-12-23T12:14:53Z",
-   "published_raw": "Wed, 23 Dec 2026 12:14:53 +0000",
-   "summary": "Bitcoin traded below Tuesday’s close as aggressive sellers led across tracked spot exchanges ahead of U.S. inflation and GDP data. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "ETH/BTC Forecast: Why Ethereum Could Outperform Bitcoin After Another Dip",
    "link": "https://cryptopotato.com/eth-btc-forecast-why-ethereum-could-outperform-bitcoin-after-another-dip/",
@@ -377,14 +441,6 @@
    "published_utc": "2026-12-23T11:38:12Z",
    "published_raw": "Wed, 23 Dec 2026 11:38:12 +0000",
    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
-   "link": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
-   "published_utc": "2026-12-23T11:30:42Z",
-   "published_raw": "Wed, 23 Dec 2026 11:30:42 +0000",
-   "summary": "Variational Research projects more than $200 million in USDC deposits and liquidity, with new Omni accounts expected to settle on Arc first. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -531,14 +587,6 @@
    "summary": "Binance recorded 18,734 more wallets depositing XRP than withdrawing it in a week. The change in its XRP balance tells a quieter story."
   },
   {
-   "source": "newsbtc",
-   "title": "ApeChain Ditches LayerZero for Chainlink. Which Tokens Need to Move?",
-   "link": "https://www.newsbtc.com/altcoin-news/apechain-migration-january-30/",
-   "published_utc": "2026-12-23T04:24:40Z",
-   "published_raw": "Wed, 23 Dec 2026 04:24:40 +0000",
-   "summary": "ApeChain wants holders to move eligible tokens by January 25. Two swaps keep the same ticker, and apeETH holders are waiting for their option to reopen."
-  },
-  {
    "source": "cointelegraph",
    "title": "Governments take services offline as AI hackers threaten Christmas",
    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -577,14 +625,6 @@
    "published_utc": "2026-12-22T22:30:34Z",
    "published_raw": "Tue, 22 Dec 2026 22:30:34 +0000",
    "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-   "published_utc": "2026-12-22T22:30:00Z",
-   "published_raw": "Tue, 22 Dec 2026 22:30:00 +0000",
-   "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "theblock",
@@ -907,14 +947,6 @@
    "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
   },
   {
-   "source": "cointelegraph",
-   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T03:36:21Z",
-   "published_raw": "Tue, 22 Dec 2026 03:36:21 +0000",
-   "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance."
-  },
-  {
    "source": "cryptopotato",
    "title": "KuCoin Chaos: No Year-End Bonuses and 30% Pay Cut for Executives (Report)",
    "link": "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/",
@@ -993,22 +1025,6 @@
    "published_utc": "2026-12-21T17:01:03Z",
    "published_raw": "Mon, 21 Dec 2026 17:01:03 +0000",
    "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Could Satoshi Finally Move His Bitcoin? Adam Back Shares His View",
-   "link": "https://cryptopotato.com/could-satoshi-finally-move-his-bitcoin-adam-back-shares-his-view/",
-   "published_utc": "2026-12-21T16:58:05Z",
-   "published_raw": "Mon, 21 Dec 2026 16:58:05 +0000",
-   "summary": "Back's early correspondence with Satoshi remains one reason his name continues to appear in debates about Bitcoin's mysterious creator."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop",
-   "link": "https://cryptopotato.com/ripple-price-analysis-weak-xrp-demand-raises-risk-of-another-drop/",
-   "published_utc": "2026-12-21T16:40:59Z",
-   "published_raw": "Mon, 21 Dec 2026 16:40:59 +0000",
-   "summary": "XRP is under renewed pressure near $0.75 after another rejection below $0.80. Weak demand from spot ETFs has added to the weakness, as the funds lost about $5M last week, following roughly $32M in outflows the week before. The token now sits just under a broken channel boundary, with the $0.70 demand zone back in […]"
   },
   {
    "source": "theblock",
@@ -1097,14 +1113,6 @@
    "published_utc": "2026-12-21T09:50:01Z",
    "published_raw": "Mon, 21 Dec 2026 09:50:01 +0000",
    "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access."
-  },
-  {
-   "source": "theblock",
-   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-   "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-   "published_utc": "2026-12-21T08:26:17Z",
-   "published_raw": "Mon, 21 Dec 2026 08:26:17 +0000",
-   "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain."
   },
   {
    "source": "decrypt",
@@ -1225,14 +1233,6 @@
    "published_utc": "2026-12-17T20:05:41Z",
    "published_raw": "Thu, 17 Dec 2026 20:05:41 +0000",
    "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted."
-  },
-  {
-   "source": "decrypt",
-   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-   "published_utc": "2026-12-17T18:46:03Z",
-   "published_raw": "Thu, 17 Dec 2026 18:46:03 +0000",
-   "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force."
   }
  ]
 }
