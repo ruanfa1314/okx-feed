@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T23:58:44Z",
+ "fetched_at": "2026-12-23T02:27:41Z",
  "keywords": [],
  "count": 150,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+   "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+   "published_utc": "2026-12-23T01:10:05Z",
+   "published_raw": "Wed, 23 Dec 2026 01:10:05 +0000",
+   "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec. 21, marking a third consecutive session of net inflows and bringing total subscriptions over the period to approximately $119 million. In contrast, Bitcoin… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-23T00:55:18Z",
+   "published_raw": "Wed, 23 Dec 2026 00:55:18 +0000",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+  },
   {
    "source": "cryptoslate",
    "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
@@ -57,6 +73,14 @@
    "published_utc": "2026-12-22T22:40:49Z",
    "published_raw": "Tue, 22 Dec 2026 22:40:49 +0000",
    "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+   "published_utc": "2026-12-22T22:30:34Z",
+   "published_raw": "Tue, 22 Dec 2026 22:30:34 +0000",
+   "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "bitcoinmag",
@@ -323,14 +347,6 @@
    "summary": "Bitcoin Magazine South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit Bitmax said it plans to sell its 551.5 bitcoin for 25.77 million USDT by Dec. 31, and its shares rose 29.98% to the daily limit on Tuesday. This post South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-   "source": "bitcoinmag",
-   "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
-   "link": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
-   "published_utc": "2026-12-22T15:45:00Z",
-   "published_raw": "Tue, 22 Dec 2026 15:45:00 +0000",
-   "summary": "Bitcoin Magazine DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans The Justice Department’s Scam Center Strike Force seized 48 domains tied to the PO Wealth Sharing and Vantapeak crypto Ponzi scheme, which pushed recruits to deposit funds and recruit members. This post DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "newsbtc",
    "title": "Can Solana Grow Its $4.57 Billion RWA Market to $50 Billion in 2027?",
    "link": "https://www.newsbtc.com/news/solana/solana-rwa-market-50-billion-2027/",
@@ -393,14 +409,6 @@
    "published_utc": "2026-12-22T13:32:19Z",
    "published_raw": "Tue, 22 Dec 2026 13:32:19 +0000",
    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
-   "link": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
-   "published_utc": "2026-12-22T13:30:34Z",
-   "published_raw": "Tue, 22 Dec 2026 13:30:34 +0000",
-   "summary": "The Bitcoin Credit Stack’s Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue’s own mark. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "newsbtc",
@@ -865,14 +873,6 @@
    "published_utc": "2026-12-21T13:35:36Z",
    "published_raw": "Mon, 21 Dec 2026 13:35:36 +0000",
    "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?"
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-21T13:28:07Z",
-   "published_raw": "Mon, 21 Dec 2026 13:28:07 +0000",
-   "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks."
   },
   {
    "source": "decrypt",
