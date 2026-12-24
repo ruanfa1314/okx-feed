@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T00:54:14Z",
+ "fetched_at": "2026-12-24T03:21:10Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,30 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-24T02:53:07Z",
+   "published_raw": "Thu, 24 Dec 2026 02:53:07 +0000",
+   "summary": "Tether froze more than $3.7 billion in illicit assets this year."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-24T01:28:26Z",
+   "published_raw": "Thu, 24 Dec 2026 01:28:26 +0000",
+   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds",
+   "link": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/",
+   "published_utc": "2026-12-24T01:00:50Z",
+   "published_raw": "Thu, 24 Dec 2026 01:00:50 +0000",
+   "summary": "A federal judge kept Drift users’ suit alive and asked Massachusetts’ highest court when crypto firms may owe a duty to third parties. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cointelegraph",
    "title": "5 unsettling ways AI could change privacy forever",
@@ -361,14 +385,6 @@
    "published_utc": "2026-12-23T14:55:49Z",
    "published_raw": "Wed, 23 Dec 2026 14:55:49 +0000",
    "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
-   "link": "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
-   "published_utc": "2026-12-23T14:50:39Z",
-   "published_raw": "Wed, 23 Dec 2026 14:50:39 +0000",
-   "summary": "JPMorgan Chase and Bank of America avoided higher surcharges. Bitcoin traders are watching whether dollar borrowing costs rise faster than the futures premium. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "decrypt",
@@ -883,28 +899,12 @@
    "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown."
   },
   {
-   "source": "cointelegraph",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T10:14:15Z",
-   "published_raw": "Tue, 22 Dec 2026 10:14:15 +0000",
-   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak."
-  },
-  {
    "source": "decrypt",
    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
    "published_utc": "2026-12-22T10:05:07Z",
    "published_raw": "Tue, 22 Dec 2026 10:05:07 +0000",
    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-   "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T09:27:56Z",
-   "published_raw": "Tue, 22 Dec 2026 09:27:56 +0000",
-   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion."
   },
   {
    "source": "cryptopotato",
