@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T23:03:06Z",
+ "fetched_at": "2026-12-24T00:54:14Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -19,6 +19,38 @@
  ],
  "items": [
   {
+   "source": "cointelegraph",
+   "title": "5 unsettling ways AI could change privacy forever",
+   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-24T00:20:48Z",
+   "published_raw": "Thu, 24 Dec 2026 00:20:48 +0000",
+   "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "US sues California to keep Kalshi’s sports prediction markets open",
+   "link": "https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/",
+   "published_utc": "2026-12-23T23:40:19Z",
+   "published_raw": "Wed, 23 Dec 2026 23:40:19 +0000",
+   "summary": "The CFTC wants to block state enforcement against regulated exchanges and their partners as California seeks a statewide sports-trading halt. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+   "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+   "published_utc": "2026-12-23T23:31:02Z",
+   "published_raw": "Wed, 23 Dec 2026 23:31:02 +0000",
+   "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+   "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+   "published_utc": "2026-12-23T23:15:20Z",
+   "published_raw": "Wed, 23 Dec 2026 23:15:20 +0000",
+   "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green ."
+  },
+  {
    "source": "cryptopotato",
    "title": "Uniswap Clocked $690 Billion in Trading Volume in 2026, Outpacing Its DEX Rivals Combined",
    "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/",
@@ -33,6 +65,14 @@
    "published_utc": "2026-12-23T22:30:03Z",
    "published_raw": "Wed, 23 Dec 2026 22:30:03 +0000",
    "summary": "Fewer commitments outweighed a higher clearing price as data-center demand pushed up PJM’s reliability requirement for 2029–30. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+   "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+   "published_utc": "2026-12-23T22:15:30Z",
+   "published_raw": "Wed, 23 Dec 2026 22:15:30 +0000",
+   "summary": "▶ Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "bitcoinmag",
@@ -395,14 +435,6 @@
    "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
-   "link": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
-   "published_utc": "2026-12-23T12:50:38Z",
-   "published_raw": "Wed, 23 Dec 2026 12:50:38 +0000",
-   "summary": "Almost all of the virtual space in the Dec. 23 queue sat in buckets labeled 0.2 sat/vB or lower. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
    "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
@@ -489,14 +521,6 @@
    "published_utc": "2026-12-23T09:38:14Z",
    "published_raw": "Wed, 23 Dec 2026 09:38:14 +0000",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-   "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-   "published_utc": "2026-12-23T09:32:00Z",
-   "published_raw": "Wed, 23 Dec 2026 09:32:00 +0000",
-   "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
   },
   {
    "source": "cointelegraph",
@@ -617,14 +641,6 @@
    "published_utc": "2026-12-22T22:44:50Z",
    "published_raw": "Tue, 22 Dec 2026 22:44:50 +0000",
    "summary": "OKX has disputed most of GCSA's 10 additional vulnerability claims, while maintaining that several findings involved systems and code belonging elsewhere."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-   "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-   "published_utc": "2026-12-22T22:30:34Z",
-   "published_raw": "Tue, 22 Dec 2026 22:30:34 +0000",
-   "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
   },
   {
    "source": "theblock",
@@ -907,14 +923,6 @@
    "summary": "Do they know something we don't?"
   },
   {
-   "source": "cointelegraph",
-   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
-   "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T07:55:40Z",
-   "published_raw": "Tue, 22 Dec 2026 07:55:40 +0000",
-   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control."
-  },
-  {
    "source": "theblock",
    "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
    "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
@@ -1081,14 +1089,6 @@
    "published_utc": "2026-12-21T13:27:48Z",
    "published_raw": "Mon, 21 Dec 2026 13:27:48 +0000",
    "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
-  },
-  {
-   "source": "theblock",
-   "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-   "published_utc": "2026-12-21T13:01:10Z",
-   "published_raw": "Mon, 21 Dec 2026 13:01:10 +0000",
-   "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins."
   },
   {
    "source": "decrypt",
