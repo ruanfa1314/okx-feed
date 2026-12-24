@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T21:36:20Z",
+ "fetched_at": "2026-12-24T23:30:28Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Tether Steps In as Singapore Police Recover Nearly $3.84M From Crypto Theft",
+   "link": "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/",
+   "published_utc": "2026-12-24T23:07:26Z",
+   "published_raw": "Thu, 24 Dec 2026 23:07:26 +0000",
+   "summary": "The theft involved multiple wallets and blockchain networks, but investigators managed to recover approximately 96% of the victim's reported losses."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+   "published_utc": "2026-12-24T22:40:48Z",
+   "published_raw": "Thu, 24 Dec 2026 22:40:48 +0000",
+   "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
@@ -337,14 +353,6 @@
    "published_utc": "2026-12-24T11:31:07Z",
    "published_raw": "Thu, 24 Dec 2026 11:31:07 +0000",
    "summary": "Whale accumulation is picking up again, but Bitcoin still needs to reclaim $50,000 to improve its year-end recovery prospects."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
-   "link": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
-   "published_utc": "2026-12-24T11:20:56Z",
-   "published_raw": "Thu, 24 Dec 2026 11:20:56 +0000",
-   "summary": "Bitcoin jumped from about $45,500 to $49,500 in two hours on Dec. 22 as Anthropic's cryptography notes spread among traders. More than half of the gain was gone by Dec. 23, when Bitcoin traded near $47,000. Estimates of the bearish bets that exchanges liquidated run from at least $134 million to $362 million, and that… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -985,14 +993,6 @@
    "published_utc": "2026-12-22T16:23:32Z",
    "published_raw": "Tue, 22 Dec 2026 16:23:32 +0000",
    "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Cardano’s Leios Upgrade Moves Closer to Hard Fork After Record Development Run",
-   "link": "https://cryptopotato.com/cardanos-leios-upgrade-moves-closer-to-hard-fork-after-record-development-run/",
-   "published_utc": "2026-12-22T16:04:07Z",
-   "published_raw": "Tue, 22 Dec 2026 16:04:07 +0000",
-   "summary": "Quantum computing gives the throughput work a second purpose, with Charles Hoskinson presenting Leios as a cushion against future slowdowns."
   },
   {
    "source": "decrypt",
