@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-24T18:48:54Z",
+ "fetched_at": "2026-12-24T21:36:20Z",
  "keywords": [],
- "count": 153,
+ "count": 152,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
+   "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+   "published_utc": "2026-12-24T21:30:14Z",
+   "published_raw": "Thu, 24 Dec 2026 21:30:14 +0000",
+   "summary": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+   "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
+   "published_utc": "2026-12-24T20:24:48Z",
+   "published_raw": "Thu, 24 Dec 2026 20:24:48 +0000",
+   "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
+   "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+   "published_utc": "2026-12-24T20:20:02Z",
+   "published_raw": "Thu, 24 Dec 2026 20:20:02 +0000",
+   "summary": "If relief ends Dec. 31, the instructions a broker has at sale time could decide whether a US investor realizes a gain or a loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Binance Wipes Out $5.39 Million in XRP Shorts, Then Bulls Lose $0.80",
+   "link": "https://www.newsbtc.com/news/ripple/xrp-short-liquidations-binance-80-cents/",
+   "published_utc": "2026-12-24T20:17:12Z",
+   "published_raw": "Thu, 24 Dec 2026 20:17:12 +0000",
+   "summary": "Binance liquidated $5.39 million in XRP shorts in one week. Two days accounted for nearly two thirds of that total."
+  },
+  {
+   "source": "theblock",
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "published_utc": "2026-12-24T20:01:02Z",
+   "published_raw": "Thu, 24 Dec 2026 20:01:02 +0000",
+   "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Can XLM Pull Off Another 468% Rally and Break $0.64?",
+   "link": "https://www.newsbtc.com/news/stellar-xlm/xlm-price-stellar-064-rally/",
+   "published_utc": "2026-12-24T19:57:44Z",
+   "published_raw": "Thu, 24 Dec 2026 19:57:44 +0000",
+   "summary": "More XLM changed hands on Binance in a single day of the 2024 rally than in the first 23 days of this December combined."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+   "link": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+   "published_utc": "2026-12-24T19:30:24Z",
+   "published_raw": "Thu, 24 Dec 2026 19:30:24 +0000",
+   "summary": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green ."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+   "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+   "published_utc": "2026-12-24T19:00:37Z",
+   "published_raw": "Thu, 24 Dec 2026 19:00:37 +0000",
+   "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Evernode Hack Update: Developers Plan New Network and EVR Token",
+   "link": "https://cryptopotato.com/evernode-hack-update-developers-plan-new-network-and-evr-token/",
+   "published_utc": "2026-12-24T18:46:05Z",
+   "published_raw": "Thu, 24 Dec 2026 18:46:05 +0000",
+   "summary": "The attacker has submitted an \"everdrain\" governance proposal that could transfer all EVR held in Evernode's hooks into their own account."
+  },
   {
    "source": "newsbtc",
    "title": "NIGHT Price Soared 27% in 4 Days. It Took Just 3 to Erase Half the Gains",
@@ -283,14 +355,6 @@
    "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
   },
   {
-   "source": "cryptoslate",
-   "title": "Ripple brings forward XRP’s quantum security plans by a year",
-   "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
-   "published_utc": "2026-12-24T10:00:58Z",
-   "published_raw": "Thu, 24 Dec 2026 10:00:58 +0000",
-   "summary": "Ripple and the XRP Ledger Foundation target a 2027 transition, while Bitwise, Franklin and Grayscale all name Coinbase Custody in fund disclosures. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "$188 Million Payday Under Fire: Tom Lee Says Bitmine Bonus Depends on Performance",
    "link": "https://cryptopotato.com/188-million-payday-under-fire-tom-lee-says-bitmine-bonus-depends-on-performance/",
@@ -313,14 +377,6 @@
    "published_utc": "2026-12-24T09:08:08Z",
    "published_raw": "Thu, 24 Dec 2026 09:08:08 +0000",
    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption",
-   "link": "https://cryptoslate.com/ripples-rlusd-issuer-could-qualify-for-a-one-year-genius-act-stablecoin-exemption/",
-   "published_utc": "2026-12-24T08:50:50Z",
-   "published_raw": "Thu, 24 Dec 2026 08:50:50 +0000",
-   "summary": "The GENIUS Act exemption starts Jan. 18, 2027, with a cutoff for eligibility and a cap tied to prior issuance. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "theblock",
@@ -355,36 +411,12 @@
    "summary": "Meanwhile, early Solana investor appears to have sold almost $18 million worth of SOL just recently."
   },
   {
-   "source": "cryptoslate",
-   "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
-   "link": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/",
-   "published_utc": "2026-12-24T06:50:15Z",
-   "published_raw": "Thu, 24 Dec 2026 06:50:15 +0000",
-   "summary": "The proposed definition also covers storage and modification, with public comments due January 21. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
    "link": "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/",
    "published_utc": "2026-12-24T06:32:59Z",
    "published_raw": "Thu, 24 Dec 2026 06:32:59 +0000",
    "summary": "At Christmas, liquidity is the wild card: with fewer participants around, the same order can move the price further it normally would."
-  },
-  {
-   "source": "newsbtc",
-   "title": "PUMP Price Jumps 9% but Why Are Weekend Buyers Still in the Red?",
-   "link": "https://www.newsbtc.com/altcoin-news/pump-price-rally-weekend-high/",
-   "published_utc": "2026-12-24T05:42:22Z",
-   "published_raw": "Thu, 24 Dec 2026 05:42:22 +0000",
-   "summary": "PUMP gained more in four hours than it kept by midnight. A second bounce near $0.00246 gave buyers another chance to take back $0.0029."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Google Search Can Now See Your Crypto If You Link Coinbase",
-   "link": "https://www.newsbtc.com/news/coinbase-google-ai-mode/",
-   "published_utc": "2026-12-24T05:25:53Z",
-   "published_raw": "Thu, 24 Dec 2026 05:25:53 +0000",
-   "summary": "Google Search can now use a linked Coinbase account to answer crypto questions. A second wallet can turn a 41% Bitcoin allocation into 61%."
   },
   {
    "source": "cointelegraph",
@@ -625,14 +657,6 @@
    "published_utc": "2026-12-23T15:59:00Z",
    "published_raw": "Wed, 23 Dec 2026 15:59:00 +0000",
    "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027. This post Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
-   "link": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
-   "published_utc": "2026-12-23T15:38:56Z",
-   "published_raw": "Wed, 23 Dec 2026 15:38:56 +0000",
-   "summary": "Bitcoin Magazine Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027 President Volodymyr Zelenskyy signed Law No. 5085-IX on virtual assets, setting licensing rules and crypto taxes from July 1, 2027, with IMF-requested changes due by March. This post Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "theblock",
@@ -995,22 +1019,6 @@
    "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round."
   },
   {
-   "source": "cryptopotato",
-   "title": "Bitcoin Falls 28% Below 2024 Halving Price in Historic First",
-   "link": "https://cryptopotato.com/bitcoin-falls-28-below-2024-halving-price-in-historic-first/",
-   "published_utc": "2026-12-22T14:55:20Z",
-   "published_raw": "Tue, 22 Dec 2026 14:55:20 +0000",
-   "summary": "Bitcoin's previous cycles gained between 122% and 266% after the 974-day mark, but the latest cycle has already broken that pattern."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Top Cardano Price Predictions as ADA Rebounds 5% Weekly",
-   "link": "https://cryptopotato.com/top-cardano-price-predictions-as-ada-rebounds-5-weekly/",
-   "published_utc": "2026-12-22T13:55:20Z",
-   "published_raw": "Tue, 22 Dec 2026 13:55:20 +0000",
-   "summary": "\"ADA bears had their fun,\" one analyst argued."
-  },
-  {
    "source": "decrypt",
    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
    "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
@@ -1075,28 +1083,12 @@
    "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
   },
   {
-   "source": "theblock",
-   "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-   "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-   "published_utc": "2026-12-21T17:05:02Z",
-   "published_raw": "Mon, 21 Dec 2026 17:05:02 +0000",
-   "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading."
-  },
-  {
    "source": "decrypt",
    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
    "published_utc": "2026-12-21T17:01:03Z",
    "published_raw": "Mon, 21 Dec 2026 17:01:03 +0000",
    "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
-  },
-  {
-   "source": "theblock",
-   "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-   "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
-   "published_utc": "2026-12-21T16:30:54Z",
-   "published_raw": "Mon, 21 Dec 2026 16:30:54 +0000",
-   "summary": "Hong Kong is tightening crypto withdrawals safeguards following a series of hacks on crypto brokers."
   },
   {
    "source": "decrypt",
