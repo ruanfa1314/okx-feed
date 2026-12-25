@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-25T06:10:45Z",
+ "fetched_at": "2026-12-25T09:32:42Z",
  "keywords": [],
- "count": 152,
+ "count": 151,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "newsbtc",
+   "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/",
+   "published_utc": "2026-12-25T09:24:36Z",
+   "published_raw": "Fri, 25 Dec 2026 09:24:36 +0000",
+   "summary": "Bitcoin gained $4,150 in four days. A moving line on the chart explains why buyers have less room for a pullback than it seems."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
+   "link": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/",
+   "published_utc": "2026-12-25T08:52:31Z",
+   "published_raw": "Fri, 25 Dec 2026 08:52:31 +0000",
+   "summary": "More bitcoin traded on Binance in the minute BTC broke $50,000 than in the first half of the hour. Nine minutes later, the rally had given up the level."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T08:44:07Z",
+   "published_raw": "Fri, 25 Dec 2026 08:44:07 +0000",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "The US government is now DeFi’s toughest competitor",
+   "link": "https://cryptoslate.com/defi-us-government-competition/",
+   "published_utc": "2026-12-25T08:30:42Z",
+   "published_raw": "Fri, 25 Dec 2026 08:30:42 +0000",
+   "summary": "For a brief period in the summer of 2020, some of the most lucrative opportunities in finance involved vegetables. People moved tens and hundreds of millions of dollars between experimental DeFi projects named after yams, sushi, and other assorted foodstuffs, buying tokens that had barely existed long enough to get a price and occasionally making… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
+   "link": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
+   "published_utc": "2026-12-25T07:41:11Z",
+   "published_raw": "Fri, 25 Dec 2026 07:41:11 +0000",
+   "summary": "X is going viral with posts about this so-called new Ripple filing concerning XRP, but it's not exactly \"new.\""
+  },
+  {
+   "source": "newsbtc",
+   "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/",
+   "published_utc": "2026-12-25T06:11:02Z",
+   "published_raw": "Fri, 25 Dec 2026 06:11:02 +0000",
+   "summary": "Bitcoin funds needed $274.1 million just to break even for the week. A single Grayscale fund gave Ethereum ETFs a $9.2 million lead."
+  },
   {
    "source": "cointelegraph",
    "title": "Here’s what happened in crypto today",
@@ -323,22 +371,6 @@
    "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-christmas-expiry/",
-   "published_utc": "2026-12-24T13:50:31Z",
-   "published_raw": "Thu, 24 Dec 2026 13:50:31 +0000",
-   "summary": "Bitcoin could reach $50,000 on Christmas morning and still leave most call buyers empty-handed. A half-hour average decides who gets paid."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
-   "link": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
-   "published_utc": "2026-12-24T13:40:16Z",
-   "published_raw": "Thu, 24 Dec 2026 13:40:16 +0000",
-   "summary": "CryptoSlate’s estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List",
    "link": "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/",
@@ -361,14 +393,6 @@
    "published_utc": "2026-12-24T12:24:16Z",
    "published_raw": "Thu, 24 Dec 2026 12:24:16 +0000",
    "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Algorand Price Gains 12.6% in a Week. Why Is 11 Cents So Hard to Break?",
-   "link": "https://www.newsbtc.com/altcoin-news/algorand-price-algo-11-cents/",
-   "published_utc": "2026-12-24T12:00:10Z",
-   "published_raw": "Thu, 24 Dec 2026 12:00:10 +0000",
-   "summary": "The Algorand price rose 12.6% in a week but lost 11 cents on three separate days. Spot volume and a $10 million stablecoin rebound offer clues to the next move."
   },
   {
    "source": "cryptopotato",
@@ -401,14 +425,6 @@
    "published_utc": "2026-12-24T09:20:56Z",
    "published_raw": "Thu, 24 Dec 2026 09:20:56 +0000",
    "summary": "Facing criticism over his massive compensation, Tom Lee claims he will receive nothing unless Bitmine achieves its targets."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
-   "link": "https://www.newsbtc.com/altcoin-news/pepe-price-whale-transfer-short-sellers/",
-   "published_utc": "2026-12-24T09:18:50Z",
-   "published_raw": "Thu, 24 Dec 2026 09:18:50 +0000",
-   "summary": "The Pepe price lost $0.000004 after a 416 billion PEPE transfer. Short sellers are paying to stay in the trade, but longs took 75% of liquidations."
   },
   {
    "source": "cointelegraph",
@@ -963,28 +979,12 @@
    "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
   },
   {
-   "source": "cointelegraph",
-   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T19:09:44Z",
-   "published_raw": "Tue, 22 Dec 2026 19:09:44 +0000",
-   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements."
-  },
-  {
    "source": "decrypt",
    "title": "Five of the Best-Performing Crypto Stocks of 2026",
    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
    "published_utc": "2026-12-22T19:01:02Z",
    "published_raw": "Tue, 22 Dec 2026 19:01:02 +0000",
    "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
-   "link": "https://cryptopotato.com/santa-rally-for-ethereum-eth-hinges-on-a-critical-development-analyst/",
-   "published_utc": "2026-12-22T18:36:27Z",
-   "published_raw": "Tue, 22 Dec 2026 18:36:27 +0000",
-   "summary": "\"Ethereum needs to hold above $1,450 here, or else things could get ugly,\" X user Ted suggested."
   },
   {
    "source": "decrypt",
@@ -1225,14 +1225,6 @@
    "published_utc": "2026-12-18T10:31:02Z",
    "published_raw": "Fri, 18 Dec 2026 10:31:02 +0000",
    "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it."
-  },
-  {
-   "source": "decrypt",
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "published_utc": "2026-12-17T22:59:41Z",
-   "published_raw": "Thu, 17 Dec 2026 22:59:41 +0000",
-   "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff."
   }
  ]
 }
