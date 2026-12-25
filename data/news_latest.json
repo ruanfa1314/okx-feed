@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T09:32:42Z",
+ "fetched_at": "2026-12-25T13:55:33Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,86 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+   "link": "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/",
+   "published_utc": "2026-12-25T13:40:24Z",
+   "published_raw": "Fri, 25 Dec 2026 13:40:24 +0000",
+   "summary": "CZ and Devasini dominate the latest crypto wealth estimates, while falling Coinbase shares and Strategy's Bitcoin losses tell another story."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T13:33:38Z",
+   "published_raw": "Fri, 25 Dec 2026 13:33:38 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T13:31:41Z",
+   "published_raw": "Fri, 25 Dec 2026 13:31:41 +0000",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
+   "published_utc": "2026-12-25T13:30:13Z",
+   "published_raw": "Fri, 25 Dec 2026 13:30:13 +0000",
+   "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak",
+   "link": "https://www.newsbtc.com/news/ripple/xrp-exchange-reserves-52-million/",
+   "published_utc": "2026-12-25T12:32:37Z",
+   "published_raw": "Fri, 25 Dec 2026 12:32:37 +0000",
+   "summary": "XRP broke a run of 507 hourly closes below $0.83. Sellers still led 55% of the day’s spot volume on Binance."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+   "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
+   "published_utc": "2026-12-25T12:30:46Z",
+   "published_raw": "Fri, 25 Dec 2026 12:30:46 +0000",
+   "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US banking regulator must set aside enough money to cover a year's expenses.… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+   "link": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
+   "published_utc": "2026-12-25T11:50:29Z",
+   "published_raw": "Fri, 25 Dec 2026 11:50:29 +0000",
+   "summary": "BTC just tapped a 16-day peak, but is that another dead-cat bounce?"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+   "link": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
+   "published_utc": "2026-12-25T11:03:53Z",
+   "published_raw": "Fri, 25 Dec 2026 11:03:53 +0000",
+   "summary": "On-chain data also reveals a rather suspicious swap involving 40 wallets."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
+   "link": "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/",
+   "published_utc": "2026-12-25T10:03:04Z",
+   "published_raw": "Fri, 25 Dec 2026 10:03:04 +0000",
+   "summary": "ZEC is already among the top performers in the past 24 hours, so how long can this rally last?"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T09:42:25Z",
+   "published_raw": "Fri, 25 Dec 2026 09:42:25 +0000",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
+  },
   {
    "source": "newsbtc",
    "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
@@ -65,14 +145,6 @@
    "published_utc": "2026-12-25T06:11:02Z",
    "published_raw": "Fri, 25 Dec 2026 06:11:02 +0000",
    "summary": "Bitcoin funds needed $274.1 million just to break even for the week. A single Grayscale fund gave Ethereum ETFs a $9.2 million lead."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-25T06:00:00Z",
-   "published_raw": "Fri, 25 Dec 2026 06:00:00 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "cryptopotato",
@@ -307,14 +379,6 @@
    "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
   },
   {
-   "source": "cryptoslate",
-   "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-   "link": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-   "published_utc": "2026-12-24T16:00:43Z",
-   "published_raw": "Thu, 24 Dec 2026 16:00:43 +0000",
-   "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
    "link": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
@@ -337,22 +401,6 @@
    "published_utc": "2026-12-24T15:28:51Z",
    "published_raw": "Thu, 24 Dec 2026 15:28:51 +0000",
    "summary": "A stablecoin can be fully backed and still face a freeze on new tokens. US regulators are reviewing the rule that could trigger one."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
-   "link": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
-   "published_utc": "2026-12-24T14:40:34Z",
-   "published_raw": "Thu, 24 Dec 2026 14:40:34 +0000",
-   "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-2027-outlook/",
-   "published_utc": "2026-12-24T14:29:45Z",
-   "published_raw": "Thu, 24 Dec 2026 14:29:45 +0000",
-   "summary": "BlackRock took in $58.7 million in a day. The rest of the US Bitcoin ETF market lost $38.9 million. A change in futures prices could bring a different buyer back."
   },
   {
    "source": "decrypt",
@@ -891,14 +939,6 @@
    "summary": "Did Anthropic pour more oil on the already burning quantum fire?"
   },
   {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch",
-   "link": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/",
-   "published_utc": "2026-12-23T05:02:09Z",
-   "published_raw": "Wed, 23 Dec 2026 05:02:09 +0000",
-   "summary": "On-chain valuation and long-term holder conviction indicate a historically attractive accumulation zone, but derivatives positioning suggests leverage has not been fully cleared."
-  },
-  {
    "source": "cointelegraph",
    "title": "Governments take services offline as AI hackers threaten Christmas",
    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -923,14 +963,6 @@
    "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses."
   },
   {
-   "source": "cryptopotato",
-   "title": "OKX and GCSA Clash Over Exchange Security After 10 More Vulnerabilities Surface",
-   "link": "https://cryptopotato.com/okx-and-gcsa-clash-over-exchange-security-after-10-more-vulnerabilities-surface/",
-   "published_utc": "2026-12-22T22:44:50Z",
-   "published_raw": "Tue, 22 Dec 2026 22:44:50 +0000",
-   "summary": "OKX has disputed most of GCSA's 10 additional vulnerability claims, while maintaining that several findings involved systems and code belonging elsewhere."
-  },
-  {
    "source": "theblock",
    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
@@ -939,44 +971,12 @@
    "summary": "Zcash rallied"
   },
   {
-   "source": "cryptopotato",
-   "title": "South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit",
-   "link": "https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/",
-   "published_utc": "2026-12-22T21:09:05Z",
-   "published_raw": "Tue, 22 Dec 2026 21:09:05 +0000",
-   "summary": "The company will use prevailing BTC/USDT exchange prices rather than setting a fixed Bitcoin sale price before executing the transactions."
-  },
-  {
    "source": "cointelegraph",
    "title": "Gemini expands prediction market business as crypto trading slows",
    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-22T20:29:20Z",
    "published_raw": "Tue, 22 Dec 2026 20:29:20 +0000",
    "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Binance’s €2.8 Billion Profit Revealed in Ireland Filing, But That’s Not the Full Picture",
-   "link": "https://cryptopotato.com/binances-e2-8-billion-profit-revealed-in-ireland-filing-but-thats-not-the-full-picture/",
-   "published_utc": "2026-12-22T19:51:12Z",
-   "published_raw": "Tue, 22 Dec 2026 19:51:12 +0000",
-   "summary": "Binance paid just €3.2 million in Irish tax despite reporting €2.8 billion in profit through its Dublin-based holding company."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-   "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T19:45:13Z",
-   "published_raw": "Tue, 22 Dec 2026 19:45:13 +0000",
-   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-22T19:22:24Z",
-   "published_raw": "Tue, 22 Dec 2026 19:22:24 +0000",
-   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
   },
   {
    "source": "decrypt",
