@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T19:53:53Z",
+ "fetched_at": "2026-12-25T22:12:55Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,38 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+   "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+   "published_utc": "2026-12-25T22:00:12Z",
+   "published_raw": "Fri, 25 Dec 2026 22:00:12 +0000",
+   "summary": "Voting rules put Jan. 1 beyond reach, but a later change could still affect any escrow awaiting completion. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T21:50:46Z",
+   "published_raw": "Fri, 25 Dec 2026 21:50:46 +0000",
+   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
+   "link": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
+   "published_utc": "2026-12-25T21:40:51Z",
+   "published_raw": "Fri, 25 Dec 2026 21:40:51 +0000",
+   "summary": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Finland’s plan to automate crypto taxes has one big problem",
+   "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
+   "published_utc": "2026-12-25T20:30:24Z",
+   "published_raw": "Fri, 25 Dec 2026 20:30:24 +0000",
+   "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on Finnish exchanges, but it's much harder to calculate how much someone made selling Bitcoin when… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptopotato",
    "title": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
@@ -321,22 +353,6 @@
    "published_utc": "2026-12-24T23:07:26Z",
    "published_raw": "Thu, 24 Dec 2026 23:07:26 +0000",
    "summary": "The theft involved multiple wallets and blockchain networks, but investigators managed to recover approximately 96% of the victim's reported losses."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-   "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-   "published_utc": "2026-12-24T22:40:48Z",
-   "published_raw": "Thu, 24 Dec 2026 22:40:48 +0000",
-   "summary": "At December staking levels, CryptoSlate estimates ETHE would need a 5.45% gross yield to match annual supply growth after fees, versus 1.26% for Mini. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-   "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-   "published_utc": "2026-12-24T21:30:14Z",
-   "published_raw": "Thu, 24 Dec 2026 21:30:14 +0000",
-   "summary": "US rules stripped a $284.3 million gain on convertible debt from Bitdeer’s 2025 earnings, while other adjustments softened the impact. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -955,14 +971,6 @@
    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
   },
   {
-   "source": "cryptopotato",
-   "title": "How This DeFi Founder Lost Almost Everything to Leverage and Bad Decisions",
-   "link": "https://cryptopotato.com/how-this-defi-founder-lost-almost-everything-to-leverage-and-bad-decisions/",
-   "published_utc": "2026-12-23T10:20:32Z",
-   "published_raw": "Wed, 23 Dec 2026 10:20:32 +0000",
-   "summary": "Christensen admits that borrowing against SKY holdings without accounting for rising interest rates contributed to his financial downfall."
-  },
-  {
    "source": "cointelegraph",
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1001,14 +1009,6 @@
    "published_utc": "2026-12-23T04:07:23Z",
    "published_raw": "Wed, 23 Dec 2026 04:07:23 +0000",
    "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T00:55:18Z",
-   "published_raw": "Wed, 23 Dec 2026 00:55:18 +0000",
-   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
   },
   {
    "source": "theblock",
