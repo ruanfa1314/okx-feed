@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T01:53:14Z",
+ "fetched_at": "2026-12-25T06:10:45Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,38 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-25T06:00:00Z",
+   "published_raw": "Fri, 25 Dec 2026 06:00:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+   "link": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+   "published_utc": "2026-12-25T05:55:31Z",
+   "published_raw": "Fri, 25 Dec 2026 05:55:31 +0000",
+   "summary": "Bitcoin is trading above $49K, recovering modestly after December’s collapse from $60K to nearly $41K. The rebound is now approaching the $50K resistance zone, where buyers must prove that this is more than a pause within the broader downtrend. Meanwhile, the adjusted SOPR shows that holders have been realizing their heaviest losses of the past […]"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Aave Revenue Hits $20.34 Million, Beating the Previous 3 Months Combined",
+   "link": "https://www.newsbtc.com/news/defi/aave-revenue-record-liquidations/",
+   "published_utc": "2026-12-25T05:54:54Z",
+   "published_raw": "Fri, 25 Dec 2026 05:54:54 +0000",
+   "summary": "Aave earned more in December than in the previous three months combined, even as the value of outstanding loans fell by $1.65 billion."
+  },
+  {
+   "source": "theblock",
+   "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+   "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+   "published_utc": "2026-12-25T02:01:02Z",
+   "published_raw": "Fri, 25 Dec 2026 02:01:02 +0000",
+   "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure."
+  },
   {
    "source": "cointelegraph",
    "title": "6 of the biggest crypto security questions this year",
@@ -315,14 +347,6 @@
    "summary": "XRP has fallen well below its peak, while Ripple scored its biggest year yet. What's going on and is there hope for XRP?"
   },
   {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-24T13:25:01Z",
-   "published_raw": "Thu, 24 Dec 2026 13:25:01 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
    "source": "cryptopotato",
    "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
    "link": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
@@ -409,14 +433,6 @@
    "published_utc": "2026-12-24T08:11:52Z",
    "published_raw": "Thu, 24 Dec 2026 08:11:52 +0000",
    "summary": "Athough Binance's Monitoring Tag isn't necessarily a delisting move, history shows that a removal is what usually follows."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Can Buybacks Lift NEAR Price to $2.50 After Fees Fell 31%?",
-   "link": "https://www.newsbtc.com/altcoin-news/near-price-intents-fees-buybacks/",
-   "published_utc": "2026-12-24T07:55:10Z",
-   "published_raw": "Thu, 24 Dec 2026 07:55:10 +0000",
-   "summary": "The NEAR price needs a 13% gain to reach $2.50 from Wednesday’s close. Weekly swap fees fell 31%, leaving less room for buybacks to help."
   },
   {
    "source": "cryptopotato",
@@ -971,14 +987,6 @@
    "summary": "\"Ethereum needs to hold above $1,450 here, or else things could get ugly,\" X user Ted suggested."
   },
   {
-   "source": "cryptopotato",
-   "title": "Bitcoin Christmas Trading: What 5 Years of Data Tell Investors",
-   "link": "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/",
-   "published_utc": "2026-12-22T17:28:04Z",
-   "published_raw": "Tue, 22 Dec 2026 17:28:04 +0000",
-   "summary": "A quiet deposit count is not automatically good news for bulls. It may only mean that fewer people are around to trade during the holiday."
-  },
-  {
    "source": "decrypt",
    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
@@ -1065,14 +1073,6 @@
    "published_utc": "2026-12-21T21:46:39Z",
    "published_raw": "Mon, 21 Dec 2026 21:46:39 +0000",
    "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans."
-  },
-  {
-   "source": "theblock",
-   "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
-   "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
-   "published_utc": "2026-12-21T20:33:31Z",
-   "published_raw": "Mon, 21 Dec 2026 20:33:31 +0000",
-   "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree."
   },
   {
    "source": "decrypt",
