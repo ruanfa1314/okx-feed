@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T20:29:53Z",
+ "fetched_at": "2026-12-26T21:55:42Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+   "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+   "published_utc": "2026-12-26T21:23:08Z",
+   "published_raw": "Sat, 26 Dec 2026 21:23:08 +0000",
+   "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X."
+  },
   {
    "source": "cryptopotato",
    "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
@@ -1065,14 +1073,6 @@
    "published_utc": "2026-12-22T17:01:03Z",
    "published_raw": "Tue, 22 Dec 2026 17:01:03 +0000",
    "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money."
-  },
-  {
-   "source": "theblock",
-   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-   "published_utc": "2026-12-22T16:23:32Z",
-   "published_raw": "Tue, 22 Dec 2026 16:23:32 +0000",
-   "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis."
   },
   {
    "source": "decrypt",
