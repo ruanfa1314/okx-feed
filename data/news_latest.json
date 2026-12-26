@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T05:59:43Z",
+ "fetched_at": "2026-12-26T09:07:34Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,14 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
+   "link": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
+   "published_utc": "2026-12-26T07:25:08Z",
+   "published_raw": "Sat, 26 Dec 2026 07:25:08 +0000",
+   "summary": "Although expansion plans were laid out, the XRP Ledger wasn't even mentioned as a potential destination yet."
+  },
   {
    "source": "cryptopotato",
    "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
@@ -889,14 +897,6 @@
    "published_utc": "2026-12-23T14:31:38Z",
    "published_raw": "Wed, 23 Dec 2026 14:31:38 +0000",
    "summary": "Former Democratic Senator Tom Harkin oversees the US charitable trust receiving a 49% stake donated by an entity backed by Sheikh Tahnoon."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Crash and Comeback: This Altcoin Goes Wild Following Binance Announcement",
-   "link": "https://cryptopotato.com/crash-and-comeback-this-altcoin-goes-wild-following-binance-announcement/",
-   "published_utc": "2026-12-23T13:22:46Z",
-   "published_raw": "Wed, 23 Dec 2026 13:22:46 +0000",
-   "summary": "The delisting process is scheduled to last around three hours."
   },
   {
    "source": "decrypt",
