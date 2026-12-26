@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T18:11:03Z",
+ "fetched_at": "2026-12-26T20:29:53Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,46 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
+   "link": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
+   "published_utc": "2026-12-26T20:20:12Z",
+   "published_raw": "Sat, 26 Dec 2026 20:20:12 +0000",
+   "summary": "South Korea's largest publicly listed BTC holder just outlined plans to exit the market entirely. Here's its full story."
+  },
+  {
+   "source": "theblock",
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "published_utc": "2026-12-26T19:09:56Z",
+   "published_raw": "Sat, 26 Dec 2026 19:09:56 +0000",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
+   "link": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/",
+   "published_utc": "2026-12-26T18:34:30Z",
+   "published_raw": "Sat, 26 Dec 2026 18:34:30 +0000",
+   "summary": "The reversal started nearly three years ago after the Dencun upgrade made Layer 2 transactions cheaper."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+   "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
+   "published_utc": "2026-12-26T18:30:29Z",
+   "published_raw": "Sat, 26 Dec 2026 18:30:29 +0000",
+   "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+   "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "published_utc": "2026-12-26T18:12:39Z",
+   "published_raw": "Sat, 26 Dec 2026 18:12:39 +0000",
+   "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
+  },
   {
    "source": "cointelegraph",
    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -233,14 +273,6 @@
    "published_utc": "2026-12-25T19:01:02Z",
    "published_raw": "Fri, 25 Dec 2026 19:01:02 +0000",
    "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
-   "link": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
-   "published_utc": "2026-12-25T19:00:16Z",
-   "published_raw": "Fri, 25 Dec 2026 19:00:16 +0000",
-   "summary": "The exchange said customer funds were unaffected and it was working to recover the money. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "decrypt",
@@ -803,28 +835,12 @@
    "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap."
   },
   {
-   "source": "cryptopotato",
-   "title": "US Senate Confirms Four SEC and CFTC Commissioners, Including Peirce’s Successor",
-   "link": "https://cryptopotato.com/us-senate-confirms-four-sec-and-cftc-commissioners-including-peirces-successor/",
-   "published_utc": "2026-12-23T21:08:59Z",
-   "published_raw": "Wed, 23 Dec 2026 21:08:59 +0000",
-   "summary": "Johnson returns to federal markets regulation after leaving the CFTC in September 2025, when she said reforms she had proposed would matter if the agency gained oversight of digital asset markets."
-  },
-  {
    "source": "decrypt",
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
    "published_utc": "2026-12-23T21:01:03Z",
    "published_raw": "Wed, 23 Dec 2026 21:01:03 +0000",
    "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Network Broker Brings Institutional XRP Yield to the Community on XRPL Lending Network",
-   "link": "https://cryptopotato.com/network-broker-brings-institutional-xrp-yield-to-the-community-on-xrpl-lending-network/",
-   "published_utc": "2026-12-23T20:08:58Z",
-   "published_raw": "Wed, 23 Dec 2026 20:08:58 +0000",
-   "summary": "[PRESS RELEASE – Sydney, Australia, December 23rd, 2026] Network Broker has opened its Native XRP Yield vault to the public on XRPL Lending Network. XRP holders can now access institutional lending directly on the XRP Ledger, without bridging their assets to an EVM-compatible network or converting them into stablecoins. The public launch also includes the […]"
   },
   {
    "source": "decrypt",
@@ -1075,14 +1091,6 @@
    "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm."
   },
   {
-   "source": "theblock",
-   "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-   "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-   "published_utc": "2026-12-22T15:07:29Z",
-   "published_raw": "Tue, 22 Dec 2026 15:07:29 +0000",
-   "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round."
-  },
-  {
    "source": "decrypt",
    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
    "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
@@ -1105,14 +1113,6 @@
    "published_utc": "2026-12-22T10:05:07Z",
    "published_raw": "Tue, 22 Dec 2026 10:05:07 +0000",
    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
-  },
-  {
-   "source": "theblock",
-   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-   "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-   "published_utc": "2026-12-22T07:43:19Z",
-   "published_raw": "Tue, 22 Dec 2026 07:43:19 +0000",
-   "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements."
   },
   {
    "source": "decrypt",
