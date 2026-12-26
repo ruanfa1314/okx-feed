@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T15:55:33Z",
+ "fetched_at": "2026-12-26T18:11:03Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,62 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-26T18:00:00Z",
+   "published_raw": "Sat, 26 Dec 2026 18:00:00 +0000",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+  },
+  {
+   "source": "newsbtc",
+   "title": "XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock",
+   "link": "https://www.newsbtc.com/news/ripple/xrp-burn-proposal-january-unlock/",
+   "published_utc": "2026-12-26T17:34:34Z",
+   "published_raw": "Sat, 26 Dec 2026 17:34:34 +0000",
+   "summary": "Ripple can unlock a billion XRP on January 1. The last time it did, 700 million went back into escrow before the day was over."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+   "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+   "published_utc": "2026-12-26T17:30:27Z",
+   "published_raw": "Sat, 26 Dec 2026 17:30:27 +0000",
+   "summary": "XRP/XAH and XRP/EVR led the fee rankings, but a 93.79% drop in EVR against XRP changed what providers could withdraw. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "published_utc": "2026-12-26T17:01:03Z",
+   "published_raw": "Sat, 26 Dec 2026 17:01:03 +0000",
+   "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Price Analysis: Apparent Demand Just Surged – Why Hasn’t BTC Cleared $50K?",
+   "link": "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/",
+   "published_utc": "2026-12-26T16:59:32Z",
+   "published_raw": "Sat, 26 Dec 2026 16:59:32 +0000",
+   "summary": "Bitcoin is trading near $49K after a Christmas Day push above $50K faded. The rebound follows an early December crash driven by quantum-security fears, ETF outflows, and leveraged liquidations. The Fed’s hike to 4%–4.25% added further pressure, though spot ETFs drew $281.7 million on December 24. Meanwhile, Apparent Demand has surged to its highest level […]"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next?",
+   "link": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
+   "published_utc": "2026-12-26T16:45:34Z",
+   "published_raw": "Sat, 26 Dec 2026 16:45:34 +0000",
+   "summary": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped. The move came with a market-wide rally on December 24 and $4.44 million in spot ETF inflows, the first since December 3. However, ETF withdrawals for December still total $31.7 million, and Ripple’s next one-billion-token escrow release […]"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+   "published_utc": "2026-12-26T16:30:55Z",
+   "published_raw": "Sat, 26 Dec 2026 16:30:55 +0000",
+   "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "newsbtc",
    "title": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
@@ -209,22 +265,6 @@
    "published_utc": "2026-12-25T17:56:55Z",
    "published_raw": "Fri, 25 Dec 2026 17:56:55 +0000",
    "summary": "Ethereum has climbed toward $1.61K after breaking above a descending trendline, extending its recovery from the $1.31K area. The move has improved the short-term structure, but buyers face critical resistance at the upper boundary of a rising channel and a major supply zone. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH has […]"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-   "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-   "published_utc": "2026-12-25T17:30:19Z",
-   "published_raw": "Fri, 25 Dec 2026 17:30:19 +0000",
-   "summary": "The same 1,000 BTC cutoff captures just 5% of exposed bitcoin in outputs at least a decade old. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Crypto won the White House but its biggest political battle is moving to Congress",
-   "link": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
-   "published_utc": "2026-12-25T16:30:37Z",
-   "published_raw": "Fri, 25 Dec 2026 16:30:37 +0000",
-   "summary": "One of the strangest things about American politics is that the future of a multitrillion-dollar crypto industry could depend on a committee that, believe it or not, spends a lot of its time discussing soybeans. The Senate Agriculture Committee, which handles everything from crop insurance to school lunches, oversees the federal agency the crypto industry… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -539,14 +579,6 @@
    "summary": "Coinbase faces a contradiction as its CEO promotes financial independence while critics point to the control CEXs exercise over users' funds."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-gate-rally/",
-   "published_utc": "2026-12-24T16:38:28Z",
-   "published_raw": "Thu, 24 Dec 2026 16:38:28 +0000",
-   "summary": "Gate.io added more Bitcoin open interest than Binance, Bybit and OKX combined. Most of the rally came after the rush to open positions."
-  },
-  {
    "source": "cointelegraph",
    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -803,14 +835,6 @@
    "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
   },
   {
-   "source": "cryptopotato",
-   "title": "BNY, Coinbase, and Kraken Join BitMine’s Post-Quantum Push Before ‘Q-Day’ Hits",
-   "link": "https://cryptopotato.com/bny-coinbase-and-kraken-join-bitmines-post-quantum-push-before-q-day-hits/",
-   "published_utc": "2026-12-23T19:59:48Z",
-   "published_raw": "Wed, 23 Dec 2026 19:59:48 +0000",
-   "summary": "Under a draft Ethereum proposal, any validator that has not registered a post-quantum key is exited when the network drops its current signatures."
-  },
-  {
    "source": "theblock",
    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
    "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
@@ -825,14 +849,6 @@
    "published_utc": "2026-12-23T19:00:13Z",
    "published_raw": "Wed, 23 Dec 2026 19:00:13 +0000",
    "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade",
-   "link": "https://cryptopotato.com/bitcoins-biggest-rebounds-may-come-when-market-fear-starts-to-fade/",
-   "published_utc": "2026-12-23T18:55:06Z",
-   "published_raw": "Wed, 23 Dec 2026 18:55:06 +0000",
-   "summary": "Has BTC neared such a moment now?"
   },
   {
    "source": "cointelegraph",
@@ -993,14 +1009,6 @@
    "published_utc": "2026-12-23T09:38:14Z",
    "published_raw": "Wed, 23 Dec 2026 09:38:14 +0000",
    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T09:00:17Z",
-   "published_raw": "Wed, 23 Dec 2026 09:00:17 +0000",
-   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
   },
   {
    "source": "theblock",
@@ -1217,14 +1225,6 @@
    "published_utc": "2026-12-18T17:08:44Z",
    "published_raw": "Fri, 18 Dec 2026 17:08:44 +0000",
    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them."
-  },
-  {
-   "source": "decrypt",
-   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-   "published_utc": "2026-12-18T13:18:36Z",
-   "published_raw": "Fri, 18 Dec 2026 13:18:36 +0000",
-   "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies."
   }
  ]
 }
