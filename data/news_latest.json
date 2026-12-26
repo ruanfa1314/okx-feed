@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T09:07:34Z",
+ "fetched_at": "2026-12-26T13:14:22Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,62 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
+   "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+   "published_utc": "2026-12-26T13:06:15Z",
+   "published_raw": "Sat, 26 Dec 2026 13:06:15 +0000",
+   "summary": "Short-term holders gained $45 million on Christmas Day, offsetting only a fifth of the losses on older coins. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch",
+   "link": "https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/",
+   "published_utc": "2026-12-26T12:45:10Z",
+   "published_raw": "Sat, 26 Dec 2026 12:45:10 +0000",
+   "summary": "The exchange-led part of the migration has begun to slow, and most of the recent drop comes from unlabeled wallets."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+   "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+   "published_utc": "2026-12-26T12:00:31Z",
+   "published_raw": "Sat, 26 Dec 2026 12:00:31 +0000",
+   "summary": "BlackRock and Fidelity took in almost all of Thursday’s inflows as nine other funds reported zero net flows. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-26T12:00:00Z",
+   "published_raw": "Sat, 26 Dec 2026 12:00:00 +0000",
+   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch",
+   "link": "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/",
+   "published_utc": "2026-12-26T11:09:14Z",
+   "published_raw": "Sat, 26 Dec 2026 11:09:14 +0000",
+   "summary": "DOT, ZRO, and MON are among the poorest performers today."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+   "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+   "published_utc": "2026-12-26T10:45:38Z",
+   "published_raw": "Sat, 26 Dec 2026 10:45:38 +0000",
+   "summary": "Although Bitcoin trades 24 hours a day on crypto exchanges, US stock-market funds that hold Bitcoin used to close at the end of the day. Spot Bitcoin exchange-traded funds, or ETFs, hold actual Bitcoin in custody so investors can buy and sell price exposure through ordinary stock accounts. Earlier in December, major US stock exchanges… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
+   "link": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
+   "published_utc": "2026-12-26T09:13:02Z",
+   "published_raw": "Sat, 26 Dec 2026 09:13:02 +0000",
+   "summary": "The new rewards feature will pay eligible Pioneers for inviting friends to use ecosystem applications, with both parties receiving free token."
+  },
   {
    "source": "cryptopotato",
    "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
@@ -235,14 +291,6 @@
    "summary": "XRP broke a run of 507 hourly closes below $0.83. Sellers still led 55% of the day’s spot volume on Binance."
   },
   {
-   "source": "cryptoslate",
-   "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
-   "link": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
-   "published_utc": "2026-12-25T12:30:46Z",
-   "published_raw": "Fri, 25 Dec 2026 12:30:46 +0000",
-   "summary": "The Office of the Comptroller of the Currency (OCC) is reconsidering a rule that could make it considerably more expensive for companies to issue stablecoins on behalf of other businesses. Under regulations scheduled to take effect in January, issuers supervised by the US banking regulator must set aside enough money to cover a year's expenses.… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
    "link": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
@@ -299,14 +347,6 @@
    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
   },
   {
-   "source": "cryptoslate",
-   "title": "The US government is now DeFi’s toughest competitor",
-   "link": "https://cryptoslate.com/defi-us-government-competition/",
-   "published_utc": "2026-12-25T08:30:42Z",
-   "published_raw": "Fri, 25 Dec 2026 08:30:42 +0000",
-   "summary": "For a brief period in the summer of 2020, some of the most lucrative opportunities in finance involved vegetables. People moved tens and hundreds of millions of dollars between experimental DeFi projects named after yams, sushi, and other assorted foodstuffs, buying tokens that had barely existed long enough to get a price and occasionally making… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
    "link": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
@@ -353,14 +393,6 @@
    "published_utc": "2026-12-25T01:49:00Z",
    "published_raw": "Fri, 25 Dec 2026 01:49:00 +0000",
    "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-   "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-   "published_utc": "2026-12-24T23:50:54Z",
-   "published_raw": "Thu, 24 Dec 2026 23:50:54 +0000",
-   "summary": "A six-asset study found the same median rise in 12-hour volatility on Fridays with larger and smaller shares of gamma expiring. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -835,14 +867,6 @@
    "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation."
   },
   {
-   "source": "cryptopotato",
-   "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans",
-   "link": "https://cryptopotato.com/xrps-quantum-security-gets-a-major-boost-as-ripple-accelerates-plans/",
-   "published_utc": "2026-12-23T16:58:01Z",
-   "published_raw": "Wed, 23 Dec 2026 16:58:01 +0000",
-   "summary": "The new update, published earlier today, reveals the new deadline, which is a lot sooner than expected."
-  },
-  {
    "source": "bitcoinmag",
    "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
@@ -857,14 +881,6 @@
    "published_utc": "2026-12-23T16:38:08Z",
    "published_raw": "Wed, 23 Dec 2026 16:38:08 +0000",
    "summary": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and national security. This post House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ripple Price Analysis: XRP Consolidation Drags On as Buyers Fail to Take Control",
-   "link": "https://cryptopotato.com/ripple-price-analysis-xrp-consolidation-drags-on-as-buyers-fail-to-take-control/",
-   "published_utc": "2026-12-23T16:19:40Z",
-   "published_raw": "Wed, 23 Dec 2026 16:19:40 +0000",
-   "summary": "Ripple’s XRP is consolidating near $0.77 after a sharp decline, with buyers defending a major demand zone. The price is now compressing within a four-hour triangle, and its next move could determine whether the recovery extends or the broader downtrend resumes. Ripple Price Analysis: The Daily Chart On the daily chart, XRP remains in a […]"
   },
   {
    "source": "bitcoinmag",
@@ -889,14 +905,6 @@
    "published_utc": "2026-12-23T14:34:13Z",
    "published_raw": "Wed, 23 Dec 2026 14:34:13 +0000",
    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "UAE-Backed Entity Gives Up 49% Stake in Trump’s Crypto Firm, Hands It to Democrat-Led Trust",
-   "link": "https://cryptopotato.com/uae-backed-entity-gives-up-49-stake-in-trumps-crypto-firm-hands-it-to-democrat-led-trust/",
-   "published_utc": "2026-12-23T14:31:38Z",
-   "published_raw": "Wed, 23 Dec 2026 14:31:38 +0000",
-   "summary": "Former Democratic Senator Tom Harkin oversees the US charitable trust receiving a 49% stake donated by an entity backed by Sheikh Tahnoon."
   },
   {
    "source": "decrypt",
@@ -1001,14 +1009,6 @@
    "published_utc": "2026-12-23T06:00:00Z",
    "published_raw": "Wed, 23 Dec 2026 06:00:00 +0000",
    "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Governments take services offline as AI hackers threaten Christmas",
-   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T04:07:23Z",
-   "published_raw": "Wed, 23 Dec 2026 04:07:23 +0000",
-   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
   },
   {
    "source": "theblock",
