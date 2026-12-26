@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T13:14:22Z",
+ "fetched_at": "2026-12-26T15:55:33Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,46 @@
   }
  ],
  "items": [
+  {
+   "source": "newsbtc",
+   "title": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/",
+   "published_utc": "2026-12-26T15:36:52Z",
+   "published_raw": "Sat, 26 Dec 2026 15:36:52 +0000",
+   "summary": "Bitcoin missed a $50,000 close by $93. On Saturday, buyers absorbed a wave of selling on Binance."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+   "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+   "published_utc": "2026-12-26T15:06:44Z",
+   "published_raw": "Sat, 26 Dec 2026 15:06:44 +0000",
+   "summary": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by memecoin launchpad Pump.fun with $296 million, according to Blockworks data covering Jan. 1 through Dec. 21. Together, the two accounted for nearly 79% of the $1.19 billion in… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Every AI Tool You Need in 2027",
+   "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "published_utc": "2026-12-26T15:01:03Z",
+   "published_raw": "Sat, 26 Dec 2026 15:01:03 +0000",
+   "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH",
+   "link": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/",
+   "published_utc": "2026-12-26T14:33:05Z",
+   "published_raw": "Sat, 26 Dec 2026 14:33:05 +0000",
+   "summary": "The so-called \"BTC to ETH Whale\" has become extremely active in recent weeks. Here's how much they swapped and staked."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
+   "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+   "published_utc": "2026-12-26T14:06:51Z",
+   "published_raw": "Sat, 26 Dec 2026 14:06:51 +0000",
+   "summary": "The Dec. 31 cutoff leaves firms on the hook for Thursday’s margin without the collateral they transfer for the weekend. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
@@ -219,14 +259,6 @@
    "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
-   "link": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
-   "published_utc": "2026-12-25T15:00:50Z",
-   "published_raw": "Fri, 25 Dec 2026 15:00:50 +0000",
-   "summary": "Coins that recent buyers moved on Dec. 24 showed a small average gain, even as most of their holdings sat below cost. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
    "link": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
@@ -273,14 +305,6 @@
    "published_utc": "2026-12-25T13:31:41Z",
    "published_raw": "Fri, 25 Dec 2026 13:31:41 +0000",
    "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-   "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-   "published_utc": "2026-12-25T13:30:13Z",
-   "published_raw": "Fri, 25 Dec 2026 13:30:13 +0000",
-   "summary": "At Dec. 24 fee levels, bitcoin would have to rise 98.5% to keep gross dollars per block steady after the next halving if fees stay flat in BTC. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "newsbtc",
@@ -555,14 +579,6 @@
    "summary": "Four days accounted for 85% of December's miner sales, suggesting that a small number of large transactions drove much of the monthly total."
   },
   {
-   "source": "newsbtc",
-   "title": "US Regulator Rethinks $1.3 Billion Stablecoin Buffer Ahead of GENIUS Act",
-   "link": "https://www.newsbtc.com/news/genius-act-stablecoin-buffer-review/",
-   "published_utc": "2026-12-24T15:28:51Z",
-   "published_raw": "Thu, 24 Dec 2026 15:28:51 +0000",
-   "summary": "A stablecoin can be fully backed and still face a freeze on new tokens. US regulators are reviewing the rule that could trigger one."
-  },
-  {
    "source": "decrypt",
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -833,14 +849,6 @@
    "published_utc": "2026-12-23T17:40:18Z",
    "published_raw": "Wed, 23 Dec 2026 17:40:18 +0000",
    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ethereum Price Analysis: Will ETH Crack $1.6K or Flush Toward $1.30K?",
-   "link": "https://cryptopotato.com/ethereum-price-analysis-will-eth-crack-1-6k-or-flush-toward-1-30k/",
-   "published_utc": "2026-12-23T17:34:10Z",
-   "published_raw": "Wed, 23 Dec 2026 17:34:10 +0000",
-   "summary": "Ethereum’s recovery has stalled around $1.52K after briefly pushing above a recent daily swing high. The asset is now testing that structure while a descending trendline caps the four-hour chart. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH has rebounded from the $1.30K–$1.41K demand zone following its sharp decline toward $1.24K. The […]"
   },
   {
    "source": "theblock",
@@ -1217,14 +1225,6 @@
    "published_utc": "2026-12-18T13:18:36Z",
    "published_raw": "Fri, 18 Dec 2026 13:18:36 +0000",
    "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies."
-  },
-  {
-   "source": "decrypt",
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "published_utc": "2026-12-18T13:07:43Z",
-   "published_raw": "Fri, 18 Dec 2026 13:07:43 +0000",
-   "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite."
   }
  ]
 }
