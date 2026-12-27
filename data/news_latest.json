@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T16:16:43Z",
+ "fetched_at": "2026-12-27T19:11:46Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,94 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
+   "link": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
+   "published_utc": "2026-12-27T19:04:49Z",
+   "published_raw": "Sun, 27 Dec 2026 19:04:49 +0000",
+   "summary": "OpenAI flagged creative writing in 19 of 47 long research tasks. One love letter doubled as a check on a calculation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "published_utc": "2026-12-27T18:59:19Z",
+   "published_raw": "Sun, 27 Dec 2026 18:59:19 +0000",
+   "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "A Sudden Death, a Billion-Dollar Fortune, and a Family Feud: The Ondo Story",
+   "link": "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/",
+   "published_utc": "2026-12-27T18:44:56Z",
+   "published_raw": "Sun, 27 Dec 2026 18:44:56 +0000",
+   "summary": "The price drop seen in the project's native token is among the least of the worries."
+  },
+  {
+   "source": "newsbtc",
+   "title": "TRON Has 91 Billion USDT. Why Can’t Traders Touch $2.32 Billion of It?",
+   "link": "https://www.newsbtc.com/altcoin-news/trx-price-tron-usdt-circulating-supply/",
+   "published_utc": "2026-12-27T18:43:56Z",
+   "published_raw": "Sun, 27 Dec 2026 18:43:56 +0000",
+   "summary": "TRON’s contract shows 2.32 billion more USDT than the circulating balance. The gap has a simple explanation."
+  },
+  {
+   "source": "newsbtc",
+   "title": "HYPE Price Gains 4.6% While Hyperliquid Burns 51% Fewer Coins a Day",
+   "link": "https://www.newsbtc.com/altcoin-news/hype-price-hyperliquid-burn-rate/",
+   "published_utc": "2026-12-27T18:26:58Z",
+   "published_raw": "Sun, 27 Dec 2026 18:26:58 +0000",
+   "summary": "The monthly burn total rose. A closer look at the last seven days shows how much buying power a quiet week can cost."
+  },
+  {
+   "source": "decrypt",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "published_utc": "2026-12-27T18:01:03Z",
+   "published_raw": "Sun, 27 Dec 2026 18:01:03 +0000",
+   "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-27T18:00:00Z",
+   "published_raw": "Sun, 27 Dec 2026 18:00:00 +0000",
+   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+   "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
+   "published_utc": "2026-12-27T17:51:14Z",
+   "published_raw": "Sun, 27 Dec 2026 17:51:14 +0000",
+   "summary": "A 5% decline from $49,815 would expose $24.9 million more in leveraged positions than a rally of the same size across five venues. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Bitfinex Has $7.35 Million in LEO Waiting to Burn. What’s Taking So Long?",
+   "link": "https://www.newsbtc.com/altcoin-news/leo-token-burn-queue-bitfinex/",
+   "published_utc": "2026-12-27T17:33:51Z",
+   "published_raw": "Sun, 27 Dec 2026 17:33:51 +0000",
+   "summary": "The daily bars kept moving long after the last confirmed burn. Two numbers on the same dashboard explain what holders should check next."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "How Trump’s Crypto Venture Sent $366 Million to Family-Linked Wallets: Report",
+   "link": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/",
+   "published_utc": "2026-12-27T16:50:29Z",
+   "published_raw": "Sun, 27 Dec 2026 16:50:29 +0000",
+   "summary": "A recent investigation uncovered hundreds of millions of dollars in crypto transfers linked to President Trump and his son."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+   "link": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/",
+   "published_utc": "2026-12-27T16:49:45Z",
+   "published_raw": "Sun, 27 Dec 2026 16:49:45 +0000",
+   "summary": "The share of big accounts betting on a rise slipped. Measuring the size of those bets tells a very different story at $60."
+  },
   {
    "source": "cryptopotato",
    "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
@@ -171,14 +259,6 @@
    "summary": "What happened on X and was this an official lie detector?"
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/",
-   "published_utc": "2026-12-27T05:41:53Z",
-   "published_raw": "Sun, 27 Dec 2026 05:41:53 +0000",
-   "summary": "Bitcoin futures outpaced spot trading by 11 to 1 on Binance. Five days of buying and selling put the rally’s average price just 91 cents from Tuesday’s close."
-  },
-  {
    "source": "cryptopotato",
    "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat",
    "link": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/",
@@ -259,14 +339,6 @@
    "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
   },
   {
-   "source": "newsbtc",
-   "title": "XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock",
-   "link": "https://www.newsbtc.com/news/ripple/xrp-burn-proposal-january-unlock/",
-   "published_utc": "2026-12-26T17:34:34Z",
-   "published_raw": "Sat, 26 Dec 2026 17:34:34 +0000",
-   "summary": "Ripple can unlock a billion XRP on January 1. The last time it did, 700 million went back into escrow before the day was over."
-  },
-  {
    "source": "cryptoslate",
    "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
    "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
@@ -297,30 +369,6 @@
    "published_utc": "2026-12-26T16:45:34Z",
    "published_raw": "Sat, 26 Dec 2026 16:45:34 +0000",
    "summary": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped. The move came with a market-wide rally on December 24 and $4.44 million in spot ETF inflows, the first since December 3. However, ETF withdrawals for December still total $31.7 million, and Ripple’s next one-billion-token escrow release […]"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-   "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-   "published_utc": "2026-12-26T16:30:55Z",
-   "published_raw": "Sat, 26 Dec 2026 16:30:55 +0000",
-   "summary": "SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "newsbtc",
-   "title": "Mid Sized Bitcoin Whales Are Down Just 2%. BTC Misses a $50K Close by $93",
-   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000/",
-   "published_utc": "2026-12-26T15:36:52Z",
-   "published_raw": "Sat, 26 Dec 2026 15:36:52 +0000",
-   "summary": "Bitcoin missed a $50,000 close by $93. On Saturday, buyers absorbed a wave of selling on Binance."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-   "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
-   "published_utc": "2026-12-26T15:06:44Z",
-   "published_raw": "Sat, 26 Dec 2026 15:06:44 +0000",
-   "summary": "Crypto's ten biggest token-buyback programs spent $1.17 billion in 2026, yet six of their tokens declined in value. Hyperliquid led with $643 million in repurchases, followed by memecoin launchpad Pump.fun with $296 million, according to Blockworks data covering Jan. 1 through Dec. 21. Together, the two accounted for nearly 79% of the $1.19 billion in… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "decrypt",
@@ -521,14 +569,6 @@
    "published_utc": "2026-12-25T13:31:41Z",
    "published_raw": "Fri, 25 Dec 2026 13:31:41 +0000",
    "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
-  },
-  {
-   "source": "newsbtc",
-   "title": "XRP Exchange Reserves Fall by 52.8 Million, Buyers Snap 21-Day Streak",
-   "link": "https://www.newsbtc.com/news/ripple/xrp-exchange-reserves-52-million/",
-   "published_utc": "2026-12-25T12:32:37Z",
-   "published_raw": "Fri, 25 Dec 2026 12:32:37 +0000",
-   "summary": "XRP broke a run of 507 hourly closes below $0.83. Sellers still led 55% of the day’s spot volume on Binance."
   },
   {
    "source": "cryptopotato",
@@ -745,22 +785,6 @@
    "published_utc": "2026-12-24T14:01:02Z",
    "published_raw": "Thu, 24 Dec 2026 14:01:02 +0000",
    "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List",
-   "link": "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/",
-   "published_utc": "2026-12-24T13:29:47Z",
-   "published_raw": "Thu, 24 Dec 2026 13:29:47 +0000",
-   "summary": "XRP has fallen well below its peak, while Ripple scored its biggest year yet. What's going on and is there hope for XRP?"
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
-   "link": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
-   "published_utc": "2026-12-24T13:01:07Z",
-   "published_raw": "Thu, 24 Dec 2026 13:01:07 +0000",
-   "summary": "[PRESS RELEASE – Des Moines, Iowa, December 24th, 2026] Nx gives stablecoins safe passage across 30 blockchains, and gives ecosystems a design they can use Brale announced the launch of Nx, a protocol that clears stablecoin transfers in real time using post-quantum signatures. Nx is available to all Brale clients through the Brale API at […]"
   },
   {
    "source": "cointelegraph",
@@ -1027,14 +1051,6 @@
    "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets."
   },
   {
-   "source": "cointelegraph",
-   "title": "How to survive a merry little crypto interrogation this Christmas",
-   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T11:00:00Z",
-   "published_raw": "Wed, 23 Dec 2026 11:00:00 +0000",
-   "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
-  },
-  {
    "source": "decrypt",
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
@@ -1057,14 +1073,6 @@
    "published_utc": "2026-12-23T06:00:00Z",
    "published_raw": "Wed, 23 Dec 2026 06:00:00 +0000",
    "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
-  },
-  {
-   "source": "theblock",
-   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "published_utc": "2026-12-22T21:25:07Z",
-   "published_raw": "Tue, 22 Dec 2026 21:25:07 +0000",
-   "summary": "Zcash rallied"
   },
   {
    "source": "decrypt",
@@ -1217,14 +1225,6 @@
    "published_utc": "2026-12-18T19:36:02Z",
    "published_raw": "Fri, 18 Dec 2026 19:36:02 +0000",
    "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers."
-  },
-  {
-   "source": "decrypt",
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "published_utc": "2026-12-18T17:52:03Z",
-   "published_raw": "Fri, 18 Dec 2026 17:52:03 +0000",
-   "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers."
   }
  ]
 }
