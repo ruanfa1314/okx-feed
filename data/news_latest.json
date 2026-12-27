@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T21:55:42Z",
+ "fetched_at": "2026-12-27T00:07:43Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "American workers are producing more wealth while their pay buys less",
+   "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
+   "published_utc": "2026-12-26T23:00:08Z",
+   "published_raw": "Sat, 26 Dec 2026 23:00:08 +0000",
+   "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and services per hour of work. The latest GDP report put third-quarter economic growth… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
+   "link": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
+   "published_utc": "2026-12-26T22:39:35Z",
+   "published_raw": "Sat, 26 Dec 2026 22:39:35 +0000",
+   "summary": "Five years after Beijing's first sweeping crackdown, the country still hosts an estimated 110 EH/s of Bitcoin hash rate."
+  },
   {
    "source": "theblock",
    "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
@@ -257,14 +273,6 @@
    "published_utc": "2026-12-25T21:40:51Z",
    "published_raw": "Fri, 25 Dec 2026 21:40:51 +0000",
    "summary": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Finland’s plan to automate crypto taxes has one big problem",
-   "link": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
-   "published_utc": "2026-12-25T20:30:24Z",
-   "published_raw": "Fri, 25 Dec 2026 20:30:24 +0000",
-   "summary": "Finland will start including crypto gains and losses in prefilled tax returns in spring 2027, using information that exchanges have been collecting throughout 2026. The new reporting system should make tax season much easier for people who trade only on Finnish exchanges, but it's much harder to calculate how much someone made selling Bitcoin when… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -809,14 +817,6 @@
    "published_utc": "2026-12-23T23:15:20Z",
    "published_raw": "Wed, 23 Dec 2026 23:15:20 +0000",
    "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Uniswap Clocked $690 Billion in Trading Volume in 2026, Outpacing Its DEX Rivals Combined",
-   "link": "https://cryptopotato.com/uniswap-clocked-690-billion-in-trading-volume-in-2026-outpacing-its-dex-rivals-combined/",
-   "published_utc": "2026-12-23T22:36:15Z",
-   "published_raw": "Wed, 23 Dec 2026 22:36:15 +0000",
-   "summary": "Decentralized exchanges gained ground against centralized platforms in 2026, as Uniswap captured 31% of DEX trading volume across major networks."
   },
   {
    "source": "bitcoinmag",
