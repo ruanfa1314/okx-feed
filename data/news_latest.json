@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T01:35:12Z",
+ "fetched_at": "2026-12-27T06:38:10Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "newsbtc",
+   "title": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months",
+   "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/",
+   "published_utc": "2026-12-27T05:41:53Z",
+   "published_raw": "Sun, 27 Dec 2026 05:41:53 +0000",
+   "summary": "Bitcoin futures outpaced spot trading by 11 to 1 on Binance. Five days of buying and selling put the rally’s average price just 91 cents from Tuesday’s close."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat",
+   "link": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/",
+   "published_utc": "2026-12-27T04:40:45Z",
+   "published_raw": "Sun, 27 Dec 2026 04:40:45 +0000",
+   "summary": "He compared the threat to bookstores that ignored the Internet. Meanwhile, BNB Chain said its post-quantum signatures will stay opt-in."
+  },
   {
    "source": "cryptoslate",
    "title": "American workers are producing more wealth while their pay buys less",
@@ -563,14 +579,6 @@
    "summary": "The attacker has submitted an \"everdrain\" governance proposal that could transfer all EVR held in Evernode's hooks into their own account."
   },
   {
-   "source": "newsbtc",
-   "title": "NIGHT Price Soared 27% in 4 Days. It Took Just 3 to Erase Half the Gains",
-   "link": "https://www.newsbtc.com/altcoin-news/midnight-night-price-rally/",
-   "published_utc": "2026-12-24T18:18:06Z",
-   "published_raw": "Thu, 24 Dec 2026 18:18:06 +0000",
-   "summary": "Nearly 130 million NIGHT changed hands on Binance over the weekend. The average price now sits just below four cents, right at the 20-day moving average."
-  },
-  {
    "source": "decrypt",
    "title": "The Best AI Large Language Models of 2026",
    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -761,14 +769,6 @@
    "published_utc": "2026-12-24T07:14:21Z",
    "published_raw": "Thu, 24 Dec 2026 07:14:21 +0000",
    "summary": "Meanwhile, early Solana investor appears to have sold almost $18 million worth of SOL just recently."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
-   "link": "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/",
-   "published_utc": "2026-12-24T06:32:59Z",
-   "published_raw": "Thu, 24 Dec 2026 06:32:59 +0000",
-   "summary": "At Christmas, liquidity is the wild card: with fewer participants around, the same order can move the price further it normally would."
   },
   {
    "source": "cointelegraph",
