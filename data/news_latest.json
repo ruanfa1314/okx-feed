@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T20:47:41Z",
+ "fetched_at": "2026-12-27T23:18:11Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,46 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+   "link": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+   "published_utc": "2026-12-27T23:00:18Z",
+   "published_raw": "Sun, 27 Dec 2026 23:00:18 +0000",
+   "summary": "Coinbase found that each dollar moved more often on average. A single swap shows why the increase is hard to translate into payments. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+   "link": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
+   "published_utc": "2026-12-27T22:41:05Z",
+   "published_raw": "Sun, 27 Dec 2026 22:41:05 +0000",
+   "summary": "None of the six 21Shares funds has ever held more than $10.5 million, the issuer's daily data shows."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+   "link": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+   "published_utc": "2026-12-27T22:00:34Z",
+   "published_raw": "Sun, 27 Dec 2026 22:00:34 +0000",
+   "summary": "Former users who disconnected their wallets from the defunct marketplace may still have active permissions on the blockchain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "published_utc": "2026-12-27T21:20:35Z",
+   "published_raw": "Sun, 27 Dec 2026 21:20:35 +0000",
+   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+   "link": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
+   "published_utc": "2026-12-27T21:00:12Z",
+   "published_raw": "Sun, 27 Dec 2026 21:00:12 +0000",
+   "summary": "A study of 294 US occupations found the gap widened slightly through 2025, but the change was statistically inconclusive. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptopotato",
    "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
@@ -243,14 +283,6 @@
    "summary": "Although the new figure is not as low as the June bottom, it's just inches above it."
   },
   {
-   "source": "cryptoslate",
-   "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-   "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-   "published_utc": "2026-12-27T11:04:18Z",
-   "published_raw": "Sun, 27 Dec 2026 11:04:18 +0000",
-   "summary": "IBIT reported an $18.52 million loss on expense sales through September, yet an investor with a lower cost basis could realize a gain. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "newsbtc",
    "title": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
    "link": "https://www.newsbtc.com/altcoin-news/bnb-price-chain-transactions-spot-volume/",
@@ -281,14 +313,6 @@
    "published_utc": "2026-12-27T04:40:45Z",
    "published_raw": "Sun, 27 Dec 2026 04:40:45 +0000",
    "summary": "He compared the threat to bookstores that ignored the Internet. Meanwhile, BNB Chain said its post-quantum signatures will stay opt-in."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "American workers are producing more wealth while their pay buys less",
-   "link": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
-   "published_utc": "2026-12-26T23:00:08Z",
-   "published_raw": "Sat, 26 Dec 2026 23:00:08 +0000",
-   "summary": "American workers received the smallest share of what US businesses produce since the government began keeping records in 1947. Compensation accounted for 52.7% of nonfarm business output in the third quarter of 2026, even as companies were producing considerably more goods and services per hour of work. The latest GDP report put third-quarter economic growth… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -329,14 +353,6 @@
    "published_utc": "2026-12-26T18:34:30Z",
    "published_raw": "Sat, 26 Dec 2026 18:34:30 +0000",
    "summary": "The reversal started nearly three years ago after the Dencun upgrade made Layer 2 transactions cheaper."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-   "link": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-   "published_utc": "2026-12-26T18:30:29Z",
-   "published_raw": "Sat, 26 Dec 2026 18:30:29 +0000",
-   "summary": "Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec. 25 simulation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "theblock",
@@ -763,14 +779,6 @@
    "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
   },
   {
-   "source": "cryptopotato",
-   "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
-   "link": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
-   "published_utc": "2026-12-24T15:41:45Z",
-   "published_raw": "Thu, 24 Dec 2026 15:41:45 +0000",
-   "summary": "Naturally, most of the wiped-out positions were shorts."
-  },
-  {
    "source": "decrypt",
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -1065,14 +1073,6 @@
    "published_utc": "2026-12-23T07:31:47Z",
    "published_raw": "Wed, 23 Dec 2026 07:31:47 +0000",
    "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development."
-  },
-  {
-   "source": "theblock",
-   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-   "published_utc": "2026-12-23T06:00:00Z",
-   "published_raw": "Wed, 23 Dec 2026 06:00:00 +0000",
-   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
   },
   {
    "source": "decrypt",
