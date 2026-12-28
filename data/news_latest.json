@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-28T20:05:09Z",
+ "fetched_at": "2026-12-28T23:01:08Z",
  "keywords": [],
- "count": 151,
+ "count": 152,
  "sources_ok": [
   "cointelegraph",
   "theblock",
@@ -18,6 +18,102 @@
   }
  ],
  "items": [
+  {
+   "source": "decrypt",
+   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+   "published_utc": "2026-12-28T22:12:01Z",
+   "published_raw": "Mon, 28 Dec 2026 22:12:01 +0000",
+   "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
+   "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+   "published_utc": "2026-12-28T22:00:16Z",
+   "published_raw": "Mon, 28 Dec 2026 22:00:16 +0000",
+   "summary": "Bitwise accounted for 99.1% of the five funds’ Christmas week gain, and existing XRP could have supplied the increase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T21:59:07Z",
+   "published_raw": "Mon, 28 Dec 2026 21:59:07 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "AI Cyberattacks Spread Across Asia as Banks, Payment Firms, and Crypto Platforms Face Security Breaches",
+   "link": "https://cryptopotato.com/ai-cyberattacks-spread-across-asia-as-banks-payment-firms-and-crypto-platforms-face-security-breaches/",
+   "published_utc": "2026-12-28T21:20:19Z",
+   "published_raw": "Mon, 28 Dec 2026 21:20:19 +0000",
+   "summary": "From China to Southeast Asia, cybercriminals are finding new ways to exploit financial systems, as banks and crypto platforms are left scrambling."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T21:14:45Z",
+   "published_raw": "Mon, 28 Dec 2026 21:14:45 +0000",
+   "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Coinbase closes third Solana transfer alert since Christmas Day",
+   "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+   "published_utc": "2026-12-28T21:00:50Z",
+   "published_raw": "Mon, 28 Dec 2026 21:00:50 +0000",
+   "summary": "The latest warning stayed open for 15 hours and 4 minutes. Solana’s status page listed no network incident over the three days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T20:56:12Z",
+   "published_raw": "Mon, 28 Dec 2026 20:56:12 +0000",
+   "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance?",
+   "link": "https://www.newsbtc.com/news/ethereum/ethereum-staking-drop-binance/",
+   "published_utc": "2026-12-28T20:36:09Z",
+   "published_raw": "Mon, 28 Dec 2026 20:36:09 +0000",
+   "summary": "Binance already held 4 million ETH on Christmas Day. Then came the steepest two days of the staking decline, and the exchange ended up with less ether."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "How losses on less than half of Bitcoin can erase gains across the rest",
+   "link": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
+   "published_utc": "2026-12-28T20:30:22Z",
+   "published_raw": "Mon, 28 Dec 2026 20:30:22 +0000",
+   "summary": "Glassnode’s chart showed 53.436% of supply in profit when viewed Monday. The figure leaves out the size of each gain or loss. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "published_utc": "2026-12-28T20:29:52Z",
+   "published_raw": "Mon, 28 Dec 2026 20:29:52 +0000",
+   "summary": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Fake Bitget Wallet Tools Could Steal Your Keys Before You Send a Cent",
+   "link": "https://www.newsbtc.com/crypto-news/bitget-wallet-fake-pypi-packages/",
+   "published_utc": "2026-12-28T20:05:33Z",
+   "published_raw": "Mon, 28 Dec 2026 20:05:33 +0000",
+   "summary": "Four fake tools could copy a wallet key even if a payment failed. The first clue is where the software came from."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
+   "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+   "published_utc": "2026-12-28T20:04:22Z",
+   "published_raw": "Mon, 28 Dec 2026 20:04:22 +0000",
+   "summary": "Strategy ended an eight-week Bitcoin buying streak last week, spending about $243 million to repurchase preferred stock instead. Strategy, the world's largest corporate holder of Bitcoin, reported on Monday that it held 855,000 BTC on Dec. 27, unchanged from a week earlier. Its dollar assets rose to nearly $4.8 billion. The pause followed acquisitions of… Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptopotato",
    "title": "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze",
@@ -291,14 +387,6 @@
    "summary": "Tron Inc. put Bravemorning’s voting power at 59.6% after both rounds of private sales, which would bring no cash into its TRX treasury. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-28T13:30:05Z",
-   "published_raw": "Mon, 28 Dec 2026 13:30:05 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
    "source": "cryptopotato",
    "title": "Strive Keeps Stacking Bitcoin While Strategy Sits on the Sidelines",
    "link": "https://cryptopotato.com/strive-keeps-stacking-bitcoin-while-strategy-sits-on-the-sidelines/",
@@ -313,14 +401,6 @@
    "published_utc": "2026-12-28T13:02:24Z",
    "published_raw": "Mon, 28 Dec 2026 13:02:24 +0000",
    "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto",
-   "link": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
-   "published_utc": "2026-12-28T12:20:02Z",
-   "published_raw": "Mon, 28 Dec 2026 12:20:02 +0000",
-   "summary": "Grogan says the same folder path appeared in each file, leaving the reason for its use unresolved. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -369,14 +449,6 @@
    "published_utc": "2026-12-28T11:39:47Z",
    "published_raw": "Mon, 28 Dec 2026 11:39:47 +0000",
    "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
-   "link": "https://cryptoslate.com/21shares-pulls-the-plug-on-leveraged-dogecoin-sui-and-hyperliquid-etfs/",
-   "published_utc": "2026-12-28T11:00:34Z",
-   "published_raw": "Mon, 28 Dec 2026 11:00:34 +0000",
-   "summary": "The Dogecoin, Sui and Hyperliquid funds entered wind-down Dec. 23, with Nasdaq trading expected to continue through Jan. 4. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -443,14 +515,6 @@
    "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital."
   },
   {
-   "source": "cryptoslate",
-   "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
-   "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
-   "published_utc": "2026-12-28T09:40:44Z",
-   "published_raw": "Mon, 28 Dec 2026 09:40:44 +0000",
-   "summary": "DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Bitcoin Faces One Last Test in 2026: Several Events That Could Move BTC Before the New Year",
    "link": "https://cryptopotato.com/bitcoin-faces-one-last-test-in-2026-several-events-that-could-move-btc-before-the-new-year/",
@@ -465,14 +529,6 @@
    "published_utc": "2026-12-28T08:33:45Z",
    "published_raw": "Mon, 28 Dec 2026 08:33:45 +0000",
    "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Strategy could burn through 94% of its flexible cash in a single debt repayment",
-   "link": "https://cryptoslate.com/strategy-could-burn-through-94-of-its-flexible-cash-in-a-single-debt-repayment/",
-   "published_utc": "2026-12-28T08:20:28Z",
-   "published_raw": "Mon, 28 Dec 2026 08:20:28 +0000",
-   "summary": "Strategy’s 3.8 years of coverage measures interest and dividends. The first repayment option alone could absorb nearly all its flexible cash. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -507,28 +563,12 @@
    "summary": "The two labeled wallets that sent the coins had held almost all of the 34,387.51 BTC Arhman counted earlier in December. The receiving addresses did not keep the funds."
   },
   {
-   "source": "newsbtc",
-   "title": "Uniswap Bulls Pushed UNI to $4.74. By Midnight, Half a Cent Was All They Kept",
-   "link": "https://www.newsbtc.com/altcoin-news/uni-price-uniswap-fees-five-chains/",
-   "published_utc": "2026-12-28T06:40:32Z",
-   "published_raw": "Mon, 28 Dec 2026 06:40:32 +0000",
-   "summary": "UNI reached $4.74 on Sunday and closed just half a cent above Saturday’s finish."
-  },
-  {
    "source": "cryptopotato",
    "title": "XRP ETFs Finally See a Glimmer of Hope, but SOL Funds Keep Bleeding",
    "link": "https://cryptopotato.com/xrp-etfs-finally-see-a-glimmer-of-hope-but-sol-funds-keep-bleeding/",
    "published_utc": "2026-12-28T06:34:41Z",
    "published_raw": "Mon, 28 Dec 2026 06:34:41 +0000",
    "summary": "Will the spot Ripple ETFs turn December into their worst month on record?"
-  },
-  {
-   "source": "newsbtc",
-   "title": "NEAR Did $103 Million More Business and Made $831,000 Less",
-   "link": "https://www.newsbtc.com/altcoin-news/near-price-intents-billion-swaps/",
-   "published_utc": "2026-12-28T06:30:22Z",
-   "published_raw": "Mon, 28 Dec 2026 06:30:22 +0000",
-   "summary": "Another $103 million in swap volume left NEAR Intents with $831,000 less in weekly fees."
   },
   {
    "source": "cointelegraph",
@@ -899,14 +939,6 @@
    "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
   },
   {
-   "source": "cryptopotato",
-   "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
-   "link": "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/",
-   "published_utc": "2026-12-25T17:56:55Z",
-   "published_raw": "Fri, 25 Dec 2026 17:56:55 +0000",
-   "summary": "Ethereum has climbed toward $1.61K after breaking above a descending trendline, extending its recovery from the $1.31K area. The move has improved the short-term structure, but buyers face critical resistance at the upper boundary of a rising channel and a major supply zone. Ethereum Price Analysis: The Daily Chart On the daily timeframe, ETH has […]"
-  },
-  {
    "source": "cointelegraph",
    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -979,14 +1011,6 @@
    "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure."
   },
   {
-   "source": "cointelegraph",
-   "title": "6 of the biggest crypto security questions this year",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-25T01:49:00Z",
-   "published_raw": "Fri, 25 Dec 2026 01:49:00 +0000",
-   "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
-  },
-  {
    "source": "theblock",
    "title": "The year in data: 5 charts that show how crypto changed in 2026",
    "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
@@ -1009,14 +1033,6 @@
    "published_utc": "2026-12-24T18:01:03Z",
    "published_raw": "Thu, 24 Dec 2026 18:01:03 +0000",
    "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-24T18:00:00Z",
-   "published_raw": "Thu, 24 Dec 2026 18:00:00 +0000",
-   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
   },
   {
    "source": "theblock",
@@ -1217,14 +1233,6 @@
    "published_utc": "2026-12-21T13:27:48Z",
    "published_raw": "Mon, 21 Dec 2026 13:27:48 +0000",
    "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
-  },
-  {
-   "source": "decrypt",
-   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-   "published_utc": "2026-12-21T12:48:18Z",
-   "published_raw": "Mon, 21 Dec 2026 12:48:18 +0000",
-   "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators."
   }
  ]
 }
