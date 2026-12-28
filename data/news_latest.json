@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T01:14:20Z",
+ "fetched_at": "2026-12-28T03:22:23Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+   "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+   "published_utc": "2026-12-28T02:09:09Z",
+   "published_raw": "Mon, 28 Dec 2026 02:09:09 +0000",
+   "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T01:41:23Z",
+   "published_raw": "Mon, 28 Dec 2026 01:41:23 +0000",
+   "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+  },
   {
    "source": "cryptoslate",
    "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
@@ -1043,14 +1059,6 @@
    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
   },
   {
-   "source": "cointelegraph",
-   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T11:46:08Z",
-   "published_raw": "Wed, 23 Dec 2026 11:46:08 +0000",
-   "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
-  },
-  {
    "source": "decrypt",
    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
@@ -1065,14 +1073,6 @@
    "published_utc": "2026-12-23T10:43:50Z",
    "published_raw": "Wed, 23 Dec 2026 10:43:50 +0000",
    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
-  },
-  {
-   "source": "theblock",
-   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "published_utc": "2026-12-23T07:31:47Z",
-   "published_raw": "Wed, 23 Dec 2026 07:31:47 +0000",
-   "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development."
   },
   {
    "source": "decrypt",
