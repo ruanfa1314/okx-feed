@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T03:22:23Z",
+ "fetched_at": "2026-12-28T08:18:16Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,94 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "BREAKING: Bitcoin Drops Again as US Launches ‘Precision Strike Against Cuba’",
+   "link": "https://cryptopotato.com/breaking-bitcoin-drops-again-as-us-launches-precision-strike-against-cuba/",
+   "published_utc": "2026-12-28T07:24:14Z",
+   "published_raw": "Mon, 28 Dec 2026 07:24:14 +0000",
+   "summary": "US President Donald Trump announced the strikes minutes ago."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Sui Just Made It Easier to Spend Money Without Buying a Single SUI",
+   "link": "https://www.newsbtc.com/altcoin-news/sui-price-defi-deposits-rally/",
+   "published_utc": "2026-12-28T07:20:31Z",
+   "published_raw": "Mon, 28 Dec 2026 07:20:31 +0000",
+   "summary": "Sui’s apps held $56 million more in five days. Trading on its decentralized exchanges fell 22% over the week."
+  },
+  {
+   "source": "theblock",
+   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+   "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+   "published_utc": "2026-12-28T07:01:42Z",
+   "published_raw": "Mon, 28 Dec 2026 07:01:42 +0000",
+   "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
+   "link": "https://cryptopotato.com/bitcoin-tanks-to-48k-as-mt-gox-moves-btc-again-and-us-cuba-tensions-escalate/",
+   "published_utc": "2026-12-28T06:59:13Z",
+   "published_raw": "Mon, 28 Dec 2026 06:59:13 +0000",
+   "summary": "The two labeled wallets that sent the coins had held almost all of the 34,387.51 BTC Arhman counted earlier in December. The receiving addresses did not keep the funds."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Uniswap Bulls Pushed UNI to $4.74. By Midnight, Half a Cent Was All They Kept",
+   "link": "https://www.newsbtc.com/altcoin-news/uni-price-uniswap-fees-five-chains/",
+   "published_utc": "2026-12-28T06:40:32Z",
+   "published_raw": "Mon, 28 Dec 2026 06:40:32 +0000",
+   "summary": "UNI reached $4.74 on Sunday and closed just half a cent above Saturday’s finish."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "XRP ETFs Finally See a Glimmer of Hope, but SOL Funds Keep Bleeding",
+   "link": "https://cryptopotato.com/xrp-etfs-finally-see-a-glimmer-of-hope-but-sol-funds-keep-bleeding/",
+   "published_utc": "2026-12-28T06:34:41Z",
+   "published_raw": "Mon, 28 Dec 2026 06:34:41 +0000",
+   "summary": "Will the spot Ripple ETFs turn December into their worst month on record?"
+  },
+  {
+   "source": "newsbtc",
+   "title": "NEAR Did $103 Million More Business and Made $831,000 Less",
+   "link": "https://www.newsbtc.com/altcoin-news/near-price-intents-billion-swaps/",
+   "published_utc": "2026-12-28T06:30:22Z",
+   "published_raw": "Mon, 28 Dec 2026 06:30:22 +0000",
+   "summary": "Another $103 million in swap volume left NEAR Intents with $831,000 less in weekly fees."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T06:00:00Z",
+   "published_raw": "Mon, 28 Dec 2026 06:00:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T04:50:19Z",
+   "published_raw": "Mon, 28 Dec 2026 04:50:19 +0000",
+   "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services."
+  },
+  {
+   "source": "newsbtc",
+   "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
+   "link": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/",
+   "published_utc": "2026-12-28T04:34:30Z",
+   "published_raw": "Mon, 28 Dec 2026 04:34:30 +0000",
+   "summary": "Matt Cole hinted at one last Bitcoin buy for 2026. Strive added 40 BTC in its latest reported week, yet each diluted share ended up with 94 fewer sats."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-28T03:28:24Z",
+   "published_raw": "Mon, 28 Dec 2026 03:28:24 +0000",
+   "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+  },
   {
    "source": "theblock",
    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
@@ -219,14 +307,6 @@
    "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
   },
   {
-   "source": "newsbtc",
-   "title": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
-   "link": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/",
-   "published_utc": "2026-12-27T14:57:38Z",
-   "published_raw": "Sun, 27 Dec 2026 14:57:38 +0000",
-   "summary": "Both coins finished the week higher. A buyer who chose ether still has ground to make up, even if ETH returns to its Christmas high."
-  },
-  {
    "source": "cryptoslate",
    "title": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s",
    "link": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
@@ -259,22 +339,6 @@
    "summary": "December 24 was the day that turned the whole week for the financial vehicles."
   },
   {
-   "source": "newsbtc",
-   "title": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
-   "link": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/",
-   "published_utc": "2026-12-27T12:26:06Z",
-   "published_raw": "Sun, 27 Dec 2026 12:26:06 +0000",
-   "summary": "A single million-coin transfer could outweigh half a million small payments combined."
-  },
-  {
-   "source": "newsbtc",
-   "title": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
-   "link": "https://www.newsbtc.com/news/ripple/xrp-price-80-cents-spot-volume/",
-   "published_utc": "2026-12-27T12:09:29Z",
-   "published_raw": "Sun, 27 Dec 2026 12:09:29 +0000",
-   "summary": "Three closes above $0.80 hide a sharp drop in spot trading and heavy losses for bullish bets."
-  },
-  {
    "source": "cryptoslate",
    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
    "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
@@ -297,14 +361,6 @@
    "published_utc": "2026-12-27T11:21:22Z",
    "published_raw": "Sun, 27 Dec 2026 11:21:22 +0000",
    "summary": "Although the new figure is not as low as the June bottom, it's just inches above it."
-  },
-  {
-   "source": "newsbtc",
-   "title": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
-   "link": "https://www.newsbtc.com/altcoin-news/bnb-price-chain-transactions-spot-volume/",
-   "published_utc": "2026-12-27T09:30:13Z",
-   "published_raw": "Sun, 27 Dec 2026 09:30:13 +0000",
-   "summary": "Chain activity climbed while nearly half the Saturday trading volume disappeared from the main spot pair."
   },
   {
    "source": "cryptopotato",
@@ -596,14 +652,6 @@
   },
   {
    "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-25T13:33:38Z",
-   "published_raw": "Fri, 25 Dec 2026 13:33:38 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
-   "source": "cointelegraph",
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
    "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-25T13:31:41Z",
@@ -691,14 +739,6 @@
    "summary": "The theft involved multiple wallets and blockchain networks, but investigators managed to recover approximately 96% of the victim's reported losses."
   },
   {
-   "source": "cryptopotato",
-   "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
-   "link": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
-   "published_utc": "2026-12-24T20:24:48Z",
-   "published_raw": "Thu, 24 Dec 2026 20:24:48 +0000",
-   "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each."
-  },
-  {
    "source": "theblock",
    "title": "The year in data: 5 charts that show how crypto changed in 2026",
    "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
@@ -713,14 +753,6 @@
    "published_utc": "2026-12-24T19:30:24Z",
    "published_raw": "Thu, 24 Dec 2026 19:30:24 +0000",
    "summary": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green ."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Evernode Hack Update: Developers Plan New Network and EVR Token",
-   "link": "https://cryptopotato.com/evernode-hack-update-developers-plan-new-network-and-evr-token/",
-   "published_utc": "2026-12-24T18:46:05Z",
-   "published_raw": "Thu, 24 Dec 2026 18:46:05 +0000",
-   "summary": "The attacker has submitted an \"everdrain\" governance proposal that could transfer all EVR held in Evernode's hooks into their own account."
   },
   {
    "source": "decrypt",
@@ -769,14 +801,6 @@
    "published_utc": "2026-12-24T17:00:00Z",
    "published_raw": "Thu, 24 Dec 2026 17:00:00 +0000",
    "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]"
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears",
-   "link": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/",
-   "published_utc": "2026-12-24T16:58:07Z",
-   "published_raw": "Thu, 24 Dec 2026 16:58:07 +0000",
-   "summary": "Coinbase faces a contradiction as its CEO promotes financial independence while critics point to the control CEXs exercise over users' funds."
   },
   {
    "source": "cointelegraph",
@@ -1011,14 +1035,6 @@
    "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027. This post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-   "source": "theblock",
-   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-   "published_utc": "2026-12-23T14:55:49Z",
-   "published_raw": "Wed, 23 Dec 2026 14:55:49 +0000",
-   "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades."
-  },
-  {
    "source": "decrypt",
    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
    "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -1035,28 +1051,12 @@
    "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly)."
   },
   {
-   "source": "cointelegraph",
-   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T12:54:54Z",
-   "published_raw": "Wed, 23 Dec 2026 12:54:54 +0000",
-   "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
-  },
-  {
    "source": "decrypt",
    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
    "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
    "published_utc": "2026-12-23T12:40:51Z",
    "published_raw": "Wed, 23 Dec 2026 12:40:51 +0000",
    "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-23T12:30:44Z",
-   "published_raw": "Wed, 23 Dec 2026 12:30:44 +0000",
-   "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
   },
   {
    "source": "decrypt",
