@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T23:01:08Z",
+ "fetched_at": "2026-12-29T03:00:11Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
+   "link": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+   "published_utc": "2026-12-29T01:50:01Z",
+   "published_raw": "Tue, 29 Dec 2026 01:50:01 +0000",
+   "summary": "The AI agent alerted someone who could help in all 120 standalone tests, and the gap held when researchers counted reports within 25 minutes. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
+   "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+   "published_utc": "2026-12-29T01:00:01Z",
+   "published_raw": "Tue, 29 Dec 2026 01:00:01 +0000",
+   "summary": "Glassnode traced the Christmas rally to spot and futures buying as active Bitcoin addresses hit their lowest level in a series beginning in 2020. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin holders could pay twice to solve a problem they never face",
+   "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+   "published_utc": "2026-12-29T00:30:31Z",
+   "published_raw": "Tue, 29 Dec 2026 00:30:31 +0000",
+   "summary": "At Blockstream’s Dec. 26 estimate, spending all ten directly would cost about 19 sats less if the fee rate stayed flat. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-29T00:20:45Z",
+   "published_raw": "Tue, 29 Dec 2026 00:20:45 +0000",
+   "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Turbos Finance Calls It Quits: Is Sui’s DeFi Ecosystem Running Out of Steam?",
+   "link": "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/",
+   "published_utc": "2026-12-28T23:00:37Z",
+   "published_raw": "Mon, 28 Dec 2026 23:00:37 +0000",
+   "summary": "DeFi downturn takes another hit as Sui-based Turbos Finance announces closure."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+   "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
+   "published_utc": "2026-12-28T23:00:15Z",
+   "published_raw": "Mon, 28 Dec 2026 23:00:15 +0000",
+   "summary": "Wednesday accounted for all of ZCSH’s net inflows, but a Christmas Eve rebound put the two categories ahead together. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "decrypt",
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -235,14 +283,6 @@
    "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets."
   },
   {
-   "source": "cryptoslate",
-   "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
-   "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
-   "published_utc": "2026-12-28T16:40:32Z",
-   "published_raw": "Mon, 28 Dec 2026 16:40:32 +0000",
-   "summary": "For the week ending Dec. 26, Solana apps recorded 43 cents per dollar of fees, but Ethereum still led by $5.14 million over 30 days. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
    "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
@@ -275,14 +315,6 @@
    "summary": "The projected recovery could stall if Federal Reserve tightening continues or devs fail to agree on how vulnerable BTC should be handled."
   },
   {
-   "source": "cryptoslate",
-   "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
-   "link": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
-   "published_utc": "2026-12-28T15:40:34Z",
-   "published_raw": "Mon, 28 Dec 2026 15:40:34 +0000",
-   "summary": "CryptoSlate’s analysis shows why an approval could survive a key change even if the wallet holds no Dai at the time. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "newsbtc",
    "title": "NIGHT Price Clears a 23 Day Hurdle. Why Is 4 Cents So Hard to Hold?",
    "link": "https://www.newsbtc.com/altcoin-news/night-price-four-cents/",
@@ -313,14 +345,6 @@
    "published_utc": "2026-12-28T14:41:32Z",
    "published_raw": "Mon, 28 Dec 2026 14:41:32 +0000",
    "summary": "Buyers held 80 cents through most of the holiday. The price they paid explains why a return to that level could invite fresh selling."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
-   "link": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
-   "published_utc": "2026-12-28T14:40:10Z",
-   "published_raw": "Mon, 28 Dec 2026 14:40:10 +0000",
-   "summary": "If a broker reinvests BITO’s scheduled Dec. 30 dividend, the wash-sale rule could delay a deduction on the shares replaced. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "bitcoinmag",
@@ -377,14 +401,6 @@
    "published_utc": "2026-12-28T13:48:41Z",
    "published_raw": "Mon, 28 Dec 2026 13:48:41 +0000",
    "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Justin Sun’s father trims Tron Inc. stake by $223 million as rival treasury stocks tumble",
-   "link": "https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble/",
-   "published_utc": "2026-12-28T13:40:27Z",
-   "published_raw": "Mon, 28 Dec 2026 13:40:27 +0000",
-   "summary": "Tron Inc. put Bravemorning’s voting power at 59.6% after both rounds of private sales, which would bring no cash into its TRX treasury. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -907,14 +923,6 @@
    "summary": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised."
   },
   {
-   "source": "cryptopotato",
-   "title": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
-   "link": "https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/",
-   "published_utc": "2026-12-25T19:44:43Z",
-   "published_raw": "Fri, 25 Dec 2026 19:44:43 +0000",
-   "summary": "After a massive surge, popular analyst Ali Martinez warned of a potential breakdown."
-  },
-  {
    "source": "theblock",
    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
@@ -993,14 +1001,6 @@
    "published_utc": "2026-12-25T09:42:25Z",
    "published_raw": "Fri, 25 Dec 2026 09:42:25 +0000",
    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-25T08:44:07Z",
-   "published_raw": "Fri, 25 Dec 2026 08:44:07 +0000",
-   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
   },
   {
    "source": "theblock",
