@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T03:00:11Z",
+ "fetched_at": "2026-12-29T04:58:51Z",
  "keywords": [],
  "count": 152,
  "sources_ok": [
@@ -18,6 +18,30 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+   "link": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
+   "published_utc": "2026-12-29T04:40:54Z",
+   "published_raw": "Tue, 29 Dec 2026 04:40:54 +0000",
+   "summary": "Cheaper models and staffing changes helped push down the dollar value of researchers’ daily use, OpenAI says. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "published_utc": "2026-12-29T04:36:52Z",
+   "published_raw": "Tue, 29 Dec 2026 04:36:52 +0000",
+   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+   "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+   "published_utc": "2026-12-29T03:10:43Z",
+   "published_raw": "Tue, 29 Dec 2026 03:10:43 +0000",
+   "summary": "Ireland’s rules show how one withdrawal can raise two annual totals while the exchange keeps the wallet address on file. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
@@ -187,14 +211,6 @@
    "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
-   "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
-   "published_utc": "2026-12-28T19:00:49Z",
-   "published_raw": "Mon, 28 Dec 2026 19:00:49 +0000",
-   "summary": "Two December cuts lowered the subsidy-only electricity threshold by about $7,400 for a standard Antminer S21 paying six cents per kilowatt-hour. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
    "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
@@ -233,14 +249,6 @@
    "published_utc": "2026-12-28T17:50:47Z",
    "published_raw": "Mon, 28 Dec 2026 17:50:47 +0000",
    "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
-   "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
-   "published_utc": "2026-12-28T17:40:36Z",
-   "published_raw": "Mon, 28 Dec 2026 17:40:36 +0000",
-   "summary": "A $1,000 move per bitcoin can mean a $5,000 gain or loss on one qualifying CME contract held into January. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "bitcoinmag",
@@ -1073,14 +1081,6 @@
    "published_utc": "2026-12-24T14:01:02Z",
    "published_raw": "Thu, 24 Dec 2026 14:01:02 +0000",
    "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
-  },
-  {
-   "source": "theblock",
-   "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-   "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-   "published_utc": "2026-12-24T08:25:11Z",
-   "published_raw": "Thu, 24 Dec 2026 08:25:11 +0000",
-   "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets"
   },
   {
    "source": "decrypt",
