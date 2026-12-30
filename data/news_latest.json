@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T16:12:30Z",
+ "fetched_at": "2026-12-30T18:05:45Z",
  "keywords": [],
  "count": 151,
  "sources_ok": [
@@ -18,6 +18,94 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "How an AI assistant can give you the right hotel dates and still miss the cancellation deadline",
+   "link": "https://cryptoslate.com/how-an-ai-assistant-can-give-you-the-right-hotel-dates-and-still-miss-the-cancellation-deadline/",
+   "published_utc": "2026-12-30T18:00:06Z",
+   "published_raw": "Wed, 30 Dec 2026 18:00:06 +0000",
+   "summary": "When the assistant skipped a closer look at personal files, answer accuracy fell 18.2 percentage points in a controlled test. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "published_utc": "2026-12-30T17:46:32Z",
+   "published_raw": "Wed, 30 Dec 2026 17:46:32 +0000",
+   "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+  },
+  {
+   "source": "theblock",
+   "title": "The Trillion-Dollar Haircut",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "published_utc": "2026-12-30T17:35:00Z",
+   "published_raw": "Wed, 30 Dec 2026 17:35:00 +0000",
+   "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centralized exchange (CEX) activity also declined alongside price, with […]"
+  },
+  {
+   "source": "newsbtc",
+   "title": "Sui’s Best Shot at a 2027 Comeback Starts With $1 Billion in Monthly Trading",
+   "link": "https://www.newsbtc.com/altcoin-news/sui-price-prediction-2027-token-supply/",
+   "published_utc": "2026-12-30T17:22:52Z",
+   "published_raw": "Wed, 30 Dec 2026 17:22:52 +0000",
+   "summary": "Sui could add 213 million coins to circulation in 2027. A move to $0.78 would require a market value of $3.41 billion at the projected supply."
+  },
+  {
+   "source": "theblock",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "published_utc": "2026-12-30T17:22:18Z",
+   "published_raw": "Wed, 30 Dec 2026 17:22:18 +0000",
+   "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year."
+  },
+  {
+   "source": "decrypt",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "published_utc": "2026-12-30T17:01:02Z",
+   "published_raw": "Wed, 30 Dec 2026 17:01:02 +0000",
+   "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
+   "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
+   "published_utc": "2026-12-30T17:00:50Z",
+   "published_raw": "Wed, 30 Dec 2026 17:00:50 +0000",
+   "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "published_utc": "2026-12-30T16:36:58Z",
+   "published_raw": "Wed, 30 Dec 2026 16:36:58 +0000",
+   "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "230,000 TAO Stolen, 91,000 Recovered: Bittensor Co-Founder Pledges to Make Victims Whole",
+   "link": "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/",
+   "published_utc": "2026-12-30T16:33:58Z",
+   "published_raw": "Wed, 30 Dec 2026 16:33:58 +0000",
+   "summary": "Bittensor (TAO) co-founder Jacob Steeves pledged on Wednesday to repay all users hit by an exploit that moved about 230,000 TAO."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-30T16:21:32Z",
+   "published_raw": "Wed, 30 Dec 2026 16:21:32 +0000",
+   "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+   "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+   "published_utc": "2026-12-30T16:16:26Z",
+   "published_raw": "Wed, 30 Dec 2026 16:16:26 +0000",
+   "summary": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025. This post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
   {
    "source": "newsbtc",
    "title": "Zcash Bounced 47% in a Week. A Climb to $1,150 in 2027 Needs More Buyers",
@@ -363,28 +451,12 @@
    "summary": "A 500 won reward could cover the fee on a 1 million won Bitcoin trade. South Korea’s regulator saw a risk in linking Upbit to 28 million Naver Pay point holders."
   },
   {
-   "source": "cryptoslate",
-   "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
-   "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
-   "published_utc": "2026-12-30T03:10:35Z",
-   "published_raw": "Wed, 30 Dec 2026 03:10:35 +0000",
-   "summary": "Aave Tracker showed the Ethereum Core market could take about 60,000 more LINK, shared by new depositors and existing borrowers. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
    "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-30T01:54:18Z",
    "published_raw": "Wed, 30 Dec 2026 01:54:18 +0000",
    "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Claude collected hardware serial numbers and VPN information in fraud detection tests",
-   "link": "https://cryptoslate.com/claude-collected-hardware-serial-numbers-and-vpn-information-in-fraud-detection-tests/",
-   "published_utc": "2026-12-30T01:40:17Z",
-   "published_raw": "Wed, 30 Dec 2026 01:40:17 +0000",
-   "summary": "The company says it is deleting device data separately and will keep information where required by law. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "theblock",
@@ -529,14 +601,6 @@
    "published_utc": "2026-12-29T19:16:03Z",
    "published_raw": "Tue, 29 Dec 2026 19:16:03 +0000",
    "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve."
-  },
-  {
-   "source": "newsbtc",
-   "title": "Binance Hits 340 Million Users. Is That 43% of All Crypto Holders?",
-   "link": "https://www.newsbtc.com/news/binance-340-million-users/",
-   "published_utc": "2026-12-29T19:11:39Z",
-   "published_raw": "Tue, 29 Dec 2026 19:11:39 +0000",
-   "summary": "Binance has nearly doubled its user count in three years. Its lead over Coinbase in Bitcoin trading narrowed in November, while customers kept coming back to pay merchants."
   },
   {
    "source": "cointelegraph",
@@ -699,14 +763,6 @@
    "summary": "Bitcoin may be preparing for a turnaround, but losing the $40,000 support zone could seriously challenge hopes of an early recovery."
   },
   {
-   "source": "bitcoinmag",
-   "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-   "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-   "published_utc": "2026-12-29T13:00:54Z",
-   "published_raw": "Tue, 29 Dec 2026 13:00:54 +0000",
-   "summary": "Bitcoin Magazine North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns South Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions. This post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
    "source": "cryptopotato",
    "title": "Minotaurus Outlines MTAUR Tokenomics and Supply Distribution",
    "link": "https://cryptopotato.com/minotaurus-outlines-mtaur-tokenomics-and-supply-distribution/",
@@ -777,14 +833,6 @@
    "published_utc": "2026-12-29T10:35:56Z",
    "published_raw": "Tue, 29 Dec 2026 10:35:56 +0000",
    "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Lido plans January governance vote for post-quantum staking transition",
-   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T09:42:18Z",
-   "published_raw": "Tue, 29 Dec 2026 09:42:18 +0000",
-   "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards."
   },
   {
    "source": "theblock",
@@ -1027,14 +1075,6 @@
    "summary": "BTC has already pulled back from the weekend top, as there's a wild card lurking in the macro shadows."
   },
   {
-   "source": "cryptopotato",
-   "title": "BREAKING: Bitcoin Drops Again as US Launches ‘Precision Strike Against Cuba’",
-   "link": "https://cryptopotato.com/breaking-bitcoin-drops-again-as-us-launches-precision-strike-against-cuba/",
-   "published_utc": "2026-12-28T07:24:14Z",
-   "published_raw": "Mon, 28 Dec 2026 07:24:14 +0000",
-   "summary": "US President Donald Trump announced the strikes minutes ago."
-  },
-  {
    "source": "theblock",
    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
    "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
@@ -1089,22 +1129,6 @@
    "published_utc": "2026-12-26T21:23:08Z",
    "published_raw": "Sat, 26 Dec 2026 21:23:08 +0000",
    "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X."
-  },
-  {
-   "source": "theblock",
-   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-   "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-   "published_utc": "2026-12-26T19:09:56Z",
-   "published_raw": "Sat, 26 Dec 2026 19:09:56 +0000",
-   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
-  },
-  {
-   "source": "theblock",
-   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-   "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-   "published_utc": "2026-12-26T18:12:39Z",
-   "published_raw": "Sat, 26 Dec 2026 18:12:39 +0000",
-   "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
   },
   {
    "source": "decrypt",
@@ -1201,30 +1225,6 @@
    "published_utc": "2026-12-23T13:16:26Z",
    "published_raw": "Wed, 23 Dec 2026 13:16:26 +0000",
    "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly)."
-  },
-  {
-   "source": "decrypt",
-   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-   "published_utc": "2026-12-23T12:40:51Z",
-   "published_raw": "Wed, 23 Dec 2026 12:40:51 +0000",
-   "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom."
-  },
-  {
-   "source": "decrypt",
-   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-   "published_utc": "2026-12-23T11:38:12Z",
-   "published_raw": "Wed, 23 Dec 2026 11:38:12 +0000",
-   "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets."
-  },
-  {
-   "source": "decrypt",
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "published_utc": "2026-12-23T10:43:50Z",
-   "published_raw": "Wed, 23 Dec 2026 10:43:50 +0000",
-   "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
   }
  ]
 }
