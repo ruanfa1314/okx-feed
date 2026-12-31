@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T02:47:49Z",
+ "fetched_at": "2026-12-31T07:26:19Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,62 @@
   }
  ],
  "items": [
+  {
+   "source": "newsbtc",
+   "title": "Starknet Price Jumps 31%, Zcash Reclaims $1,000 After Seven Weeks",
+   "link": "https://www.newsbtc.com/altcoin-news/starknet-price-rally-zcash-1000/",
+   "published_utc": "2026-12-31T07:20:24Z",
+   "published_raw": "Thu, 31 Dec 2026 07:20:24 +0000",
+   "summary": "Zcash cleared $1,000 first. Starknet held 8 cents longer. Buyers who waited for those two prices saw almost the same return by 07:00 UTC."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
+   "link": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt/",
+   "published_utc": "2026-12-31T07:10:27Z",
+   "published_raw": "Thu, 31 Dec 2026 07:10:27 +0000",
+   "summary": "LlamaRisk found all 20 largest suppliers carried debt, with a median health factor equivalent to $102 in adjusted collateral per $100 owed. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+   "link": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
+   "published_utc": "2026-12-31T07:02:05Z",
+   "published_raw": "Thu, 31 Dec 2026 07:02:05 +0000",
+   "summary": "The three BIPs are unmerged drafts with no deployment parameters, and the authors still recommend against relying on standalone secp256k1."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-31T06:00:00Z",
+   "published_raw": "Thu, 31 Dec 2026 06:00:00 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-31T05:09:07Z",
+   "published_raw": "Thu, 31 Dec 2026 05:09:07 +0000",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
+   "link": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
+   "published_utc": "2026-12-31T04:56:21Z",
+   "published_raw": "Thu, 31 Dec 2026 04:56:21 +0000",
+   "summary": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+   "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+   "published_utc": "2026-12-31T04:50:47Z",
+   "published_raw": "Thu, 31 Dec 2026 04:50:47 +0000",
+   "summary": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
@@ -52,7 +108,7 @@
   },
   {
    "source": "cointelegraph",
-   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-30T23:26:58Z",
    "published_raw": "Wed, 30 Dec 2026 23:26:58 +0000",
@@ -105,14 +161,6 @@
    "published_utc": "2026-12-30T22:25:52Z",
    "published_raw": "Wed, 30 Dec 2026 22:25:52 +0000",
    "summary": "The parties involved expressed disappointment and said the decision could weaken their abilitity to compete with international digital finance companies."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-30T22:19:54Z",
-   "published_raw": "Wed, 30 Dec 2026 22:19:54 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
   },
   {
    "source": "cointelegraph",
@@ -299,14 +347,6 @@
    "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
   },
   {
-   "source": "cryptoslate",
-   "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-   "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-   "published_utc": "2026-12-30T17:00:50Z",
-   "published_raw": "Wed, 30 Dec 2026 17:00:50 +0000",
-   "summary": "Mempool.space data shows nine transactions alone used about 68% of the later block’s capacity, a clue for senders weighing fees. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "decrypt",
    "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
@@ -345,14 +385,6 @@
    "published_utc": "2026-12-30T16:08:03Z",
    "published_raw": "Wed, 30 Dec 2026 16:08:03 +0000",
    "summary": "Zcash jumped 47% from its December 22 low in a week. Spot volume, network fees and short liquidations help test a $1,150 forecast for 2027."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
-   "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-   "published_utc": "2026-12-30T16:00:51Z",
-   "published_raw": "Wed, 30 Dec 2026 16:00:51 +0000",
-   "summary": "On six of seven release days, Bitcoin traded in a wider range in the two hours before publication than in the two hours afterward. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cointelegraph",
@@ -611,14 +643,6 @@
    "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing."
   },
   {
-   "source": "newsbtc",
-   "title": "Why South Korea Blocked Naver’s $11 Billion Upbit Deal",
-   "link": "https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/",
-   "published_utc": "2026-12-30T03:44:29Z",
-   "published_raw": "Wed, 30 Dec 2026 03:44:29 +0000",
-   "summary": "A 500 won reward could cover the fee on a 1 million won Bitcoin trade. South Korea’s regulator saw a risk in linking Upbit to 28 million Naver Pay point holders."
-  },
-  {
    "source": "cointelegraph",
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
    "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -785,14 +809,6 @@
    "published_utc": "2026-12-29T18:18:33Z",
    "published_raw": "Tue, 29 Dec 2026 18:18:33 +0000",
    "summary": "Hinoki swaps out the proofs, but Zakura's own technical page says the notes inside Ironwood would keep elliptic curve key agreement for now."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T17:41:49Z",
-   "published_raw": "Tue, 29 Dec 2026 17:41:49 +0000",
-   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order."
   },
   {
    "source": "decrypt",
@@ -1073,22 +1089,6 @@
    "published_utc": "2026-12-28T15:01:03Z",
    "published_raw": "Mon, 28 Dec 2026 15:01:03 +0000",
    "summary": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First",
-   "link": "https://cryptopotato.com/bitcoin-eyes-a-20-rally-but-bulls-must-break-this-level-first/",
-   "published_utc": "2026-12-28T14:24:22Z",
-   "published_raw": "Mon, 28 Dec 2026 14:24:22 +0000",
-   "summary": "Bulls are eyeing $60,500, but Bitcoin must first overcome stubborn resistance at $50,600."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Strive Keeps Stacking Bitcoin While Strategy Sits on the Sidelines",
-   "link": "https://cryptopotato.com/strive-keeps-stacking-bitcoin-while-strategy-sits-on-the-sidelines/",
-   "published_utc": "2026-12-28T13:12:34Z",
-   "published_raw": "Mon, 28 Dec 2026 13:12:34 +0000",
-   "summary": "Saylor's company continues to repurchase its own Stretch (STRC) stock."
   },
   {
    "source": "decrypt",
