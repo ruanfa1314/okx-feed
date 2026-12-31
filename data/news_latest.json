@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T07:26:19Z",
+ "fetched_at": "2026-12-31T11:05:15Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-31T10:25:50Z",
+   "published_raw": "Thu, 31 Dec 2026 10:25:50 +0000",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "BTC Hits 4-Week High as Quantum FUD Fades, ZEC Explodes Past $1K: Market Watch",
+   "link": "https://cryptopotato.com/btc-hits-4-week-high-as-quantum-fud-fades-zec-explodes-past-1k-market-watch/",
+   "published_utc": "2026-12-31T09:30:31Z",
+   "published_raw": "Thu, 31 Dec 2026 09:30:31 +0000",
+   "summary": "The last Market Watch of the year appears a lot more positive than many of the previous ones in December."
+  },
+  {
+   "source": "theblock",
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "published_utc": "2026-12-31T09:13:35Z",
+   "published_raw": "Thu, 31 Dec 2026 09:13:35 +0000",
+   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Pi Network Reveals Its Biggest 2026 Milestones: What’s Next for Pioneers in 2027?",
+   "link": "https://cryptopotato.com/pi-network-reveals-its-biggest-2026-milestones-whats-next-for-pioneers-in-2027/",
+   "published_utc": "2026-12-31T08:45:24Z",
+   "published_raw": "Thu, 31 Dec 2026 08:45:24 +0000",
+   "summary": "Despite the numerous announcements, many of the highly anticipated features are still awaiting their Mainnet debut."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-31T08:38:29Z",
+   "published_raw": "Thu, 31 Dec 2026 08:38:29 +0000",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
+  },
+  {
+   "source": "theblock",
+   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+   "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+   "published_utc": "2026-12-31T07:42:59Z",
+   "published_raw": "Thu, 31 Dec 2026 07:42:59 +0000",
+   "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\""
+  },
   {
    "source": "newsbtc",
    "title": "Starknet Price Jumps 31%, Zcash Reclaims $1,000 After Seven Weeks",
@@ -516,7 +564,7 @@
   },
   {
    "source": "cointelegraph",
-   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
    "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-30T10:25:56Z",
    "published_raw": "Wed, 30 Dec 2026 10:25:56 +0000",
@@ -723,14 +771,6 @@
    "summary": "Referral links reportedly send visitors to crypto exchanges, crypto cards, and trading bots, while other posts push casino sign-ups directly."
   },
   {
-   "source": "cointelegraph",
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T20:35:54Z",
-   "published_raw": "Tue, 29 Dec 2026 20:35:54 +0000",
-   "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures."
-  },
-  {
    "source": "decrypt",
    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
@@ -777,14 +817,6 @@
    "published_utc": "2026-12-29T19:16:03Z",
    "published_raw": "Tue, 29 Dec 2026 19:16:03 +0000",
    "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T19:07:10Z",
-   "published_raw": "Tue, 29 Dec 2026 19:07:10 +0000",
-   "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations."
   },
   {
    "source": "theblock",
@@ -1035,14 +1067,6 @@
    "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday."
   },
   {
-   "source": "cryptopotato",
-   "title": "BTC Price Analysis: These Are the Levels to Watch If the Sell-Off Deepens",
-   "link": "https://cryptopotato.com/btc-price-analysis-these-are-the-levels-to-watch-if-the-sell-off-deepens/",
-   "published_utc": "2026-12-28T18:29:00Z",
-   "published_raw": "Mon, 28 Dec 2026 18:29:00 +0000",
-   "summary": "Bitcoin has pulled back to approximately $48,500 after failing to sustain a move above the $50,000 area. The decline comes amid fresh geopolitical uncertainty after President Donald Trump said the United States had struck military targets in Cuba. The escalation could contribute to volatility across risk assets, including Bitcoin. However, the charts do not establish […]"
-  },
-  {
    "source": "decrypt",
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
@@ -1075,14 +1099,6 @@
    "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock."
   },
   {
-   "source": "cryptopotato",
-   "title": "Bitcoin 2027 Outlook: BTC Could Hit $80K, but There’s a Major Catch",
-   "link": "https://cryptopotato.com/bitcoin-2027-outlook-btc-could-hit-80k-but-theres-a-major-catch/",
-   "published_utc": "2026-12-28T15:54:35Z",
-   "published_raw": "Mon, 28 Dec 2026 15:54:35 +0000",
-   "summary": "The projected recovery could stall if Federal Reserve tightening continues or devs fail to agree on how vulnerable BTC should be handled."
-  },
-  {
    "source": "decrypt",
    "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
@@ -1113,22 +1129,6 @@
    "published_utc": "2026-12-28T09:45:58Z",
    "published_raw": "Mon, 28 Dec 2026 09:45:58 +0000",
    "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital."
-  },
-  {
-   "source": "theblock",
-   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-   "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-   "published_utc": "2026-12-28T07:01:42Z",
-   "published_raw": "Mon, 28 Dec 2026 07:01:42 +0000",
-   "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history."
-  },
-  {
-   "source": "theblock",
-   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-   "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-   "published_utc": "2026-12-28T02:09:09Z",
-   "published_raw": "Mon, 28 Dec 2026 02:09:09 +0000",
-   "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
   },
   {
    "source": "decrypt",
