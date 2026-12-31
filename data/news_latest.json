@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T00:05:59Z",
+ "fetched_at": "2026-12-31T02:47:49Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -19,12 +19,44 @@
  ],
  "items": [
   {
+   "source": "cryptoslate",
+   "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+   "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+   "published_utc": "2026-12-31T02:40:28Z",
+   "published_raw": "Thu, 31 Dec 2026 02:40:28 +0000",
+   "summary": "Offsetting positions across contract months accounted for 63% of the increase ahead of Christmas expiry. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-31T02:14:05Z",
+   "published_raw": "Thu, 31 Dec 2026 02:14:05 +0000",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Zcash and NEAR captured 97% of December trading among 11 new US altcoin ETFs",
+   "link": "https://cryptoslate.com/zcash-and-near-captured-97-of-december-trading-among-11-new-us-altcoin-etfs/",
+   "published_utc": "2026-12-31T01:30:31Z",
+   "published_raw": "Thu, 31 Dec 2026 01:30:31 +0000",
+   "summary": "Six funds averaged less than $100,000 a day in estimated turnover across the 20 sessions CryptoSlate examined from Dec. 1 through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+   "link": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+   "published_utc": "2026-12-31T00:30:58Z",
+   "published_raw": "Thu, 31 Dec 2026 00:30:58 +0000",
+   "summary": "Anyone can run a follower aggregator, but issuing certificates depends on how much signing stake connects to Mithril’s message network. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
    "source": "cointelegraph",
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-30T23:26:58Z",
    "published_raw": "Wed, 30 Dec 2026 23:26:58 +0000",
-   "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs."
+   "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures."
   },
   {
    "source": "cryptoslate",
@@ -347,14 +379,6 @@
    "summary": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield’s decision to suspend contract approvals covering a market with daily volume above $1 billion. This post CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
-   "source": "cryptoslate",
-   "title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
-   "link": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
-   "published_utc": "2026-12-30T15:00:00Z",
-   "published_raw": "Wed, 30 Dec 2026 15:00:00 +0000",
-   "summary": "Kraken’s Dec. 29 update left restoration unconfirmed, and the exchange says accounts supporting Argentine pesos have no backup funding method. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "theblock",
    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
@@ -395,14 +419,6 @@
    "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives."
   },
   {
-   "source": "cryptoslate",
-   "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
-   "link": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
-   "published_utc": "2026-12-30T13:40:58Z",
-   "published_raw": "Wed, 30 Dec 2026 13:40:58 +0000",
-   "summary": "Farside’s figures show how heavily Solana ETF inflows favored BSOL, while TSOL holders face a week between trading and valuation. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -433,14 +449,6 @@
    "published_utc": "2026-12-30T12:33:42Z",
    "published_raw": "Wed, 30 Dec 2026 12:33:42 +0000",
    "summary": "Bitcoin lost 45% through December 29. A recovery to $64,000 in 2027 would still leave a 27% loss for buyers at the end of 2025."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
-   "link": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
-   "published_utc": "2026-12-30T12:31:34Z",
-   "published_raw": "Wed, 30 Dec 2026 12:31:34 +0000",
-   "summary": "Etherscan shows two nearly identical transfers less than 13 minutes apart, leaving the source of the ether unclear. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -809,14 +817,6 @@
    "published_utc": "2026-12-29T16:57:46Z",
    "published_raw": "Tue, 29 Dec 2026 16:57:46 +0000",
    "summary": "XRP is back under pressure after its latest rebound stalled near $0.83, with the price now trading around $0.76. The token is closing in on the lower edge of its December consolidation, and the reaction there could decide whether buyers extend the base-building attempt or sellers force a retest of the monthly lows. Ripple Price […]"
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T16:52:31Z",
-   "published_raw": "Tue, 29 Dec 2026 16:52:31 +0000",
-   "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher."
   },
   {
    "source": "decrypt",
