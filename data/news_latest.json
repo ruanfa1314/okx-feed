@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T18:50:41Z",
+ "fetched_at": "2026-12-31T21:35:42Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,54 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptopotato",
+   "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
+   "link": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
+   "published_utc": "2026-12-31T21:05:57Z",
+   "published_raw": "Thu, 31 Dec 2026 21:05:57 +0000",
+   "summary": "The switch turns off a wallet's old key for good, but on one chain only. EIP-8141's current text says that key still controls the same address on other chains."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+   "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+   "published_utc": "2026-12-31T20:50:03Z",
+   "published_raw": "Thu, 31 Dec 2026 20:50:03 +0000",
+   "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+   "link": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+   "published_utc": "2026-12-31T19:45:52Z",
+   "published_raw": "Thu, 31 Dec 2026 19:45:52 +0000",
+   "summary": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "ZEC Trader Loses Millions as Zcash Price Crosses $1,000: Further Pump Incoming?",
+   "link": "https://cryptopotato.com/zec-trader-loses-millions-as-zcash-price-crosses-1000-further-pump-incoming/",
+   "published_utc": "2026-12-31T19:37:09Z",
+   "published_raw": "Thu, 31 Dec 2026 19:37:09 +0000",
+   "summary": "Despite the rally, one analyst believes ZEC could eventually crash to as low as $200."
+  },
+  {
+   "source": "theblock",
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "published_utc": "2026-12-31T19:31:02Z",
+   "published_raw": "Thu, 31 Dec 2026 19:31:02 +0000",
+   "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%."
+  },
+  {
+   "source": "theblock",
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "published_utc": "2026-12-31T19:01:38Z",
+   "published_raw": "Thu, 31 Dec 2026 19:01:38 +0000",
+   "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000."
+  },
   {
    "source": "cryptoslate",
    "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
@@ -203,14 +251,6 @@
    "summary": "Lawmakers believe the median federal funds rate should be at 4.6% at the end of 2027, as Polymarket traders bet on two hikes next year."
   },
   {
-   "source": "cryptoslate",
-   "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
-   "link": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
-   "published_utc": "2026-12-31T12:45:19Z",
-   "published_raw": "Thu, 31 Dec 2026 12:45:19 +0000",
-   "summary": "Two hypothetical investors finish with one Bitcoin each, but the order of their trades changes the cost used to calculate their gains. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cointelegraph",
    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
    "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -225,14 +265,6 @@
    "published_utc": "2026-12-31T12:30:00Z",
    "published_raw": "Thu, 31 Dec 2026 12:30:00 +0000",
    "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
-   "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
-   "published_utc": "2026-12-31T12:00:46Z",
-   "published_raw": "Thu, 31 Dec 2026 12:00:46 +0000",
-   "summary": "A quick January buyback can undo the benefit of moving Bitcoin proceeds into bank savings for the Dutch valuation date. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -1057,38 +1089,6 @@
    "published_utc": "2026-12-29T09:09:26Z",
    "published_raw": "Tue, 29 Dec 2026 09:09:26 +0000",
    "summary": "VVV, in fact, saw a new all-time high today."
-  },
-  {
-   "source": "theblock",
-   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-   "published_utc": "2026-12-29T08:12:31Z",
-   "published_raw": "Tue, 29 Dec 2026 08:12:31 +0000",
-   "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "What Sell Signal? VVV Defies Bearish Warning With New All-Time High",
-   "link": "https://cryptopotato.com/what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high/",
-   "published_utc": "2026-12-29T07:58:52Z",
-   "published_raw": "Tue, 29 Dec 2026 07:58:52 +0000",
-   "summary": "There was a daily sell signal flagged a few days ago, but it didn't really materialize."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Bitcoin Gained 6%, but These Warning Signs Suggest a Bull Trap",
-   "link": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
-   "published_utc": "2026-12-29T06:59:18Z",
-   "published_raw": "Tue, 29 Dec 2026 06:59:18 +0000",
-   "summary": "There's also a wild card lurking that could spell trouble for all financial markets."
-  },
-  {
-   "source": "theblock",
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-   "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-   "published_utc": "2026-12-29T04:36:52Z",
-   "published_raw": "Tue, 29 Dec 2026 04:36:52 +0000",
-   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses."
   },
   {
    "source": "decrypt",
