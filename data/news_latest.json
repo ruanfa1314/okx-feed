@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T22:10:49Z",
+ "fetched_at": "2026-12-31T00:05:59Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,78 @@
   }
  ],
  "items": [
+  {
+   "source": "cointelegraph",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-30T23:26:58Z",
+   "published_raw": "Wed, 30 Dec 2026 23:26:58 +0000",
+   "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
+   "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
+   "published_utc": "2026-12-30T22:50:11Z",
+   "published_raw": "Wed, 30 Dec 2026 22:50:11 +0000",
+   "summary": "Farside data show heavier withdrawals at Fidelity, though funds outside ETHA took in money overall in the ten sessions through Dec. 29. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "published_utc": "2026-12-30T22:36:25Z",
+   "published_raw": "Wed, 30 Dec 2026 22:36:25 +0000",
+   "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "published_utc": "2026-12-30T22:34:33Z",
+   "published_raw": "Wed, 30 Dec 2026 22:34:33 +0000",
+   "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details. This post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "bitcoinmag",
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "published_utc": "2026-12-30T22:32:39Z",
+   "published_raw": "Wed, 30 Dec 2026 22:32:39 +0000",
+   "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+  },
+  {
+   "source": "theblock",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "published_utc": "2026-12-30T22:31:02Z",
+   "published_raw": "Wed, 30 Dec 2026 22:31:02 +0000",
+   "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
+   "link": "https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/",
+   "published_utc": "2026-12-30T22:25:52Z",
+   "published_raw": "Wed, 30 Dec 2026 22:25:52 +0000",
+   "summary": "The parties involved expressed disappointment and said the decision could weaken their abilitity to compete with international digital finance companies."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-30T22:19:54Z",
+   "published_raw": "Wed, 30 Dec 2026 22:19:54 +0000",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+  },
+  {
+   "source": "cointelegraph",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published_utc": "2026-12-30T22:11:27Z",
+   "published_raw": "Wed, 30 Dec 2026 22:11:27 +0000",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach."
+  },
   {
    "source": "theblock",
    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
@@ -332,14 +404,6 @@
   },
   {
    "source": "cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-30T13:20:30Z",
-   "published_raw": "Wed, 30 Dec 2026 13:20:30 +0000",
-   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-  },
-  {
-   "source": "cointelegraph",
    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published_utc": "2026-12-30T13:07:52Z",
@@ -393,14 +457,6 @@
    "published_utc": "2026-12-30T11:44:23Z",
    "published_raw": "Wed, 30 Dec 2026 11:44:23 +0000",
    "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
-   "link": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
-   "published_utc": "2026-12-30T11:31:03Z",
-   "published_raw": "Wed, 30 Dec 2026 11:31:03 +0000",
-   "summary": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "decrypt",
@@ -787,14 +843,6 @@
    "summary": "Bitcoin could face its biggest internal conflict in years, while Zcash and Parallel emerge as potential outperformers against BTC."
   },
   {
-   "source": "cointelegraph",
-   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T15:00:00Z",
-   "published_raw": "Tue, 29 Dec 2026 15:00:00 +0000",
-   "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features."
-  },
-  {
    "source": "bitcoinmag",
    "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
    "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
@@ -809,38 +857,6 @@
    "published_utc": "2026-12-29T14:25:46Z",
    "published_raw": "Tue, 29 Dec 2026 14:25:46 +0000",
    "summary": "Bitcoin is about to log two losing years in a row for the first time, and Schiff now expects the unwelcome run to grow to three years."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-   "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-   "published_utc": "2026-12-29T14:15:00Z",
-   "published_raw": "Tue, 29 Dec 2026 14:15:00 +0000",
-   "summary": "Bitcoin Magazine Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline Vietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors. This post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "cointelegraph",
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published_utc": "2026-12-29T13:46:45Z",
-   "published_raw": "Tue, 29 Dec 2026 13:46:45 +0000",
-   "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-   "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-   "published_utc": "2026-12-29T13:45:00Z",
-   "published_raw": "Tue, 29 Dec 2026 13:45:00 +0000",
-   "summary": "Bitcoin Magazine Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years Putin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027. This post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-  },
-  {
-   "source": "bitcoinmag",
-   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-   "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-   "published_utc": "2026-12-29T13:15:00Z",
-   "published_raw": "Tue, 29 Dec 2026 13:15:00 +0000",
-   "summary": "Bitcoin Magazine Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve Kazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity prices for mined coins. This post Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
   },
   {
    "source": "cryptopotato",
@@ -1083,14 +1099,6 @@
    "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year."
   },
   {
-   "source": "cryptopotato",
-   "title": "BTC Shows Resilience Despite US Strikes on Cuba, XRP Loses Important Support: Market Watch",
-   "link": "https://cryptopotato.com/btc-shows-resilience-despite-us-strikes-on-cuba-xrp-loses-important-support-market-watch/",
-   "published_utc": "2026-12-28T11:47:47Z",
-   "published_raw": "Mon, 28 Dec 2026 11:47:47 +0000",
-   "summary": "XRP is actually among the poorest performers today."
-  },
-  {
    "source": "theblock",
    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
    "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
@@ -1121,14 +1129,6 @@
    "published_utc": "2026-12-28T02:09:09Z",
    "published_raw": "Mon, 28 Dec 2026 02:09:09 +0000",
    "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
-  },
-  {
-   "source": "theblock",
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "published_utc": "2026-12-27T21:20:35Z",
-   "published_raw": "Sun, 27 Dec 2026 21:20:35 +0000",
-   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI."
   },
   {
    "source": "decrypt",
