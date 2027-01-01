@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T21:35:42Z",
+ "fetched_at": "2027-01-01T00:44:34Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,38 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+   "published_utc": "2026-12-31T23:30:02Z",
+   "published_raw": "Thu, 31 Dec 2026 23:30:02 +0000",
+   "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
+   "link": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/",
+   "published_utc": "2026-12-31T22:42:28Z",
+   "published_raw": "Thu, 31 Dec 2026 22:42:28 +0000",
+   "summary": "Following months of regulatory interventions, Iran is moving ahead with mandatory licensing for crypto exchanges operating within its borders."
+  },
+  {
+   "source": "theblock",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "published_utc": "2026-12-31T22:32:13Z",
+   "published_raw": "Thu, 31 Dec 2026 22:32:13 +0000",
+   "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+   "published_utc": "2026-12-31T22:10:55Z",
+   "published_raw": "Thu, 31 Dec 2026 22:10:55 +0000",
+   "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptopotato",
    "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
@@ -203,14 +235,6 @@
    "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys."
   },
   {
-   "source": "cryptoslate",
-   "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
-   "link": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
-   "published_utc": "2026-12-31T14:45:42Z",
-   "published_raw": "Thu, 31 Dec 2026 14:45:42 +0000",
-   "summary": "Csaba Kiraly reported the biggest drop at 25 Mbps down and 10 Mbps up, with less consistent savings on faster links. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "theblock",
    "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
@@ -233,14 +257,6 @@
    "published_utc": "2026-12-31T14:01:02Z",
    "published_raw": "Thu, 31 Dec 2026 14:01:02 +0000",
    "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "All 200 AI respondents said they left during Hurricane Irma. Among humans, 63% did",
-   "link": "https://cryptoslate.com/all-200-ai-respondents-said-they-left-during-hurricane-irma-among-humans-63-did/",
-   "published_utc": "2026-12-31T13:45:31Z",
-   "published_raw": "Thu, 31 Dec 2026 13:45:31 +0000",
-   "summary": "Astra’s simulated answers obscured a gap in reported evacuation rates that ranged from 26% to 88% by perceived flood risk. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -1073,22 +1089,6 @@
    "published_utc": "2026-12-29T10:49:20Z",
    "published_raw": "Tue, 29 Dec 2026 10:49:20 +0000",
    "summary": "An OCC listing confirms Ripple's national trust bank is active, but direct access to Federal Reserve payment services remains unconfirmed."
-  },
-  {
-   "source": "theblock",
-   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-   "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-   "published_utc": "2026-12-29T09:17:57Z",
-   "published_raw": "Tue, 29 Dec 2026 09:17:57 +0000",
-   "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
-   "link": "https://cryptopotato.com/vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch/",
-   "published_utc": "2026-12-29T09:09:26Z",
-   "published_raw": "Tue, 29 Dec 2026 09:09:26 +0000",
-   "summary": "VVV, in fact, saw a new all-time high today."
   },
   {
    "source": "decrypt",
