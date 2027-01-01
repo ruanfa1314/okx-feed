@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T00:44:34Z",
+ "fetched_at": "2027-01-01T02:11:33Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,22 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
+   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
+   "published_utc": "2027-01-01T02:10:39Z",
+   "published_raw": "Fri, 01 Jan 2027 02:10:39 +0000",
+   "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+   "published_utc": "2027-01-01T00:50:20Z",
+   "published_raw": "Fri, 01 Jan 2027 00:50:20 +0000",
+   "summary": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cryptoslate",
    "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
@@ -187,14 +203,6 @@
    "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
   },
   {
-   "source": "cryptoslate",
-   "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-   "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-   "published_utc": "2026-12-31T16:45:02Z",
-   "published_raw": "Thu, 31 Dec 2026 16:45:02 +0000",
-   "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "$68,600, $93,000, $100K: The Bitcoin Price Levels Bulls Need to Watch",
    "link": "https://cryptopotato.com/68600-93000-100k-the-bitcoin-price-levels-bulls-need-to-watch/",
@@ -209,14 +217,6 @@
    "published_utc": "2026-12-31T16:01:03Z",
    "published_raw": "Thu, 31 Dec 2026 16:01:03 +0000",
    "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-   "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-   "published_utc": "2026-12-31T15:45:23Z",
-   "published_raw": "Thu, 31 Dec 2026 15:45:23 +0000",
-   "summary": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
