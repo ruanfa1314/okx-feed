@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T17:30:20Z",
+ "fetched_at": "2027-01-01T18:34:29Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,46 @@
   }
  ],
  "items": [
+  {
+   "source": "cryptoslate",
+   "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
+   "link": "https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/",
+   "published_utc": "2027-01-01T18:30:09Z",
+   "published_raw": "Fri, 01 Jan 2027 18:30:09 +0000",
+   "summary": "An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "decrypt",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "published_utc": "2027-01-01T18:01:03Z",
+   "published_raw": "Fri, 01 Jan 2027 18:01:03 +0000",
+   "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now."
+  },
+  {
+   "source": "theblock",
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "published_utc": "2027-01-01T18:01:02Z",
+   "published_raw": "Fri, 01 Jan 2027 18:01:02 +0000",
+   "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure",
+   "link": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/",
+   "published_utc": "2027-01-01T17:33:46Z",
+   "published_raw": "Fri, 01 Jan 2027 17:33:46 +0000",
+   "summary": "A 43% annual decline, record losses, and weak institutional demand made 2026 painful for Bitcoin, but the network kept advancing."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+   "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
+   "published_utc": "2027-01-01T17:30:03Z",
+   "published_raw": "Fri, 01 Jan 2027 17:30:03 +0000",
+   "summary": "CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
   {
    "source": "cointelegraph",
    "title": "Where crypto’s biggest predictions went wrong in 2026",
@@ -227,14 +267,6 @@
    "summary": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
-   "source": "cryptoslate",
-   "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
-   "link": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
-   "published_utc": "2026-12-31T23:30:02Z",
-   "published_raw": "Thu, 31 Dec 2026 23:30:02 +0000",
-   "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
    "source": "cryptopotato",
    "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
    "link": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/",
@@ -249,14 +281,6 @@
    "published_utc": "2026-12-31T22:32:13Z",
    "published_raw": "Thu, 31 Dec 2026 22:32:13 +0000",
    "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
-   "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
-   "published_utc": "2026-12-31T22:10:55Z",
-   "published_raw": "Thu, 31 Dec 2026 22:10:55 +0000",
-   "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -1003,14 +1027,6 @@
    "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost."
   },
   {
-   "source": "cryptopotato",
-   "title": "Free ChatGPT on X? Read This Before You Click Unlock",
-   "link": "https://cryptopotato.com/free-chatgpt-on-x-read-this-before-you-click-unlock/",
-   "published_utc": "2026-12-29T21:01:15Z",
-   "published_raw": "Tue, 29 Dec 2026 21:01:15 +0000",
-   "summary": "Referral links reportedly send visitors to crypto exchanges, crypto cards, and trading bots, while other posts push casino sign-ups directly."
-  },
-  {
    "source": "decrypt",
    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
@@ -1049,14 +1065,6 @@
    "published_utc": "2026-12-29T19:16:03Z",
    "published_raw": "Tue, 29 Dec 2026 19:16:03 +0000",
    "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve."
-  },
-  {
-   "source": "theblock",
-   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-   "published_utc": "2026-12-29T18:54:26Z",
-   "published_raw": "Tue, 29 Dec 2026 18:54:26 +0000",
-   "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency."
   },
   {
    "source": "decrypt",
@@ -1201,14 +1209,6 @@
    "published_utc": "2026-12-26T15:01:03Z",
    "published_raw": "Sat, 26 Dec 2026 15:01:03 +0000",
    "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
-  },
-  {
-   "source": "decrypt",
-   "title": "The 10 Most-Hyped Crypto Projects of 2026",
-   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-   "published_utc": "2026-12-25T18:01:02Z",
-   "published_raw": "Fri, 25 Dec 2026 18:01:02 +0000",
-   "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
   }
  ]
 }
