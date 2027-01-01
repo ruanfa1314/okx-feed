@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T18:34:29Z",
+ "fetched_at": "2027-01-01T23:45:07Z",
  "keywords": [],
  "count": 149,
  "sources_ok": [
@@ -18,6 +18,70 @@
   }
  ],
  "items": [
+  {
+   "source": "theblock",
+   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+   "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "published_utc": "2027-01-01T23:01:02Z",
+   "published_raw": "Fri, 01 Jan 2027 23:01:02 +0000",
+   "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+   "link": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+   "published_utc": "2027-01-01T22:23:11Z",
+   "published_raw": "Fri, 01 Jan 2027 22:23:11 +0000",
+   "summary": "From Resolv and Drift to Ledger and Coldcard, 2026 delivered a harsh reminder that crypto security failures come in many forms."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
+   "link": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
+   "published_utc": "2027-01-01T21:52:52Z",
+   "published_raw": "Fri, 01 Jan 2027 21:52:52 +0000",
+   "summary": "The New Year is not off to a good start."
+  },
+  {
+   "source": "cryptopotato",
+   "title": "XRP Ledger Gets Busier, But the Market Is Not Showing the Same Enthusiasm",
+   "link": "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/",
+   "published_utc": "2027-01-01T20:48:11Z",
+   "published_raw": "Fri, 01 Jan 2027 20:48:11 +0000",
+   "summary": "XRP transactions jumped over 6% in late December, yet spot volume barely moved."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Why an old Ethereum deposit file could cost a new validator its entire stake",
+   "link": "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+   "published_utc": "2027-01-01T20:30:32Z",
+   "published_raw": "Fri, 01 Jan 2027 20:30:32 +0000",
+   "summary": "The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "theblock",
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "published_utc": "2027-01-01T20:04:02Z",
+   "published_raw": "Fri, 01 Jan 2027 20:04:02 +0000",
+   "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter."
+  },
+  {
+   "source": "cryptoslate",
+   "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+   "link": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+   "published_utc": "2027-01-01T19:30:09Z",
+   "published_raw": "Fri, 01 Jan 2027 19:30:09 +0000",
+   "summary": "Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+  },
+  {
+   "source": "cryptopotato",
+   "title": "Ethereum (ETH) to $900 or $18,000? Analysts Share Wildly Different 2027 ETH Targets",
+   "link": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/",
+   "published_utc": "2027-01-01T19:02:01Z",
+   "published_raw": "Fri, 01 Jan 2027 19:02:01 +0000",
+   "summary": "Can ETH finally change its trend, or is $900 in its 2027 future?"
+  },
   {
    "source": "cryptoslate",
    "title": "Colorado gives teens a say in what AI chatbots remember and learn from them",
@@ -249,22 +313,6 @@
    "published_utc": "2027-01-01T04:55:30Z",
    "published_raw": "Fri, 01 Jan 2027 04:55:30 +0000",
    "summary": "While Worldcoin's rally lacked network support, Binance Life's mentions exploded, and Arbitrum's dormant supply moved as Zcash continued climbing."
-  },
-  {
-   "source": "cryptoslate",
-   "title": "New York eases stablecoin listing restrictions that have been in place since 2023",
-   "link": "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/",
-   "published_utc": "2027-01-01T02:10:39Z",
-   "published_raw": "Fri, 01 Jan 2027 02:10:39 +0000",
-   "summary": "Exchanges with approved policies must review each qualifying coin and give regulators at least 10 business days’ written notice before listing it. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-  },
-  {
-   "source": "cryptoslate",
-   "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-   "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
-   "published_utc": "2027-01-01T00:50:20Z",
-   "published_raw": "Fri, 01 Jan 2027 00:50:20 +0000",
-   "summary": "My weekly chart hit −0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
   },
   {
    "source": "cryptopotato",
@@ -931,14 +979,6 @@
    "summary": "Ethereum added a million coins while ETH fell 48%. Compare the fee burn, supply growth and the two price levels behind a $2,050 forecast for 2027."
   },
   {
-   "source": "theblock",
-   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-   "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-   "published_utc": "2026-12-30T09:01:02Z",
-   "published_raw": "Wed, 30 Dec 2026 09:01:02 +0000",
-   "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
-  },
-  {
    "source": "cryptopotato",
    "title": "Anthropic Stock Rally Meets a Wave of Lock-Up Expirations, Analyst Warns",
    "link": "https://cryptopotato.com/anthropic-stock-rally-meets-a-wave-of-lock-up-expirations-analyst-warns/",
@@ -971,52 +1011,12 @@
    "summary": "Coinbase says it lost $87.5 million of its own money on Christmas Day. That’s about 1% of its September cash balance and 142% of its third-quarter operating profit."
   },
   {
-   "source": "cryptopotato",
-   "title": "Google’s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
-   "link": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/",
-   "published_utc": "2026-12-30T06:51:58Z",
-   "published_raw": "Wed, 30 Dec 2026 06:51:58 +0000",
-   "summary": "Bad actors exploited an employee credential vulnerability to obtain code from two of Google's newest AI models."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
-   "link": "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
-   "published_utc": "2026-12-30T06:39:14Z",
-   "published_raw": "Wed, 30 Dec 2026 06:39:14 +0000",
-   "summary": "[PRESS RELEASE – Singapore, Singapore, December 30th, 2026] The self-custodial wallet surpassed 1.5 million global installations within 90 days and is introducing more features and benefits for everyday use. Changer+, a self-custodial stablecoin wallet built for everyday use, has surpassed 1.5 million global app installations within 90 days of launch. To mark the milestone, it […]"
-  },
-  {
-   "source": "cryptopotato",
-   "title": "Russia Turns Up the Heat on Crypto Miners With New Criminal Penalties",
-   "link": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/",
-   "published_utc": "2026-12-30T05:12:37Z",
-   "published_raw": "Wed, 30 Dec 2026 05:12:37 +0000",
-   "summary": "Illegal crypto miners in Russia could soon pay millions in fines or face prison as Putin introduces tougher industry regulations."
-  },
-  {
    "source": "newsbtc",
    "title": "Aave Froze Two Tokens. $477 Million in Loans Stayed Open",
    "link": "https://www.newsbtc.com/news/aave-loans-ethereum-staking-freeze/",
    "published_utc": "2026-12-30T04:29:52Z",
    "published_raw": "Wed, 30 Dec 2026 04:29:52 +0000",
    "summary": "An Ethereum staking strategy can turn a profit and still face liquidation. A proposed change at Aave could give liquidators a head start on borrowers."
-  },
-  {
-   "source": "theblock",
-   "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
-   "link": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-   "published_utc": "2026-12-30T01:07:39Z",
-   "published_raw": "Wed, 30 Dec 2026 01:07:39 +0000",
-   "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting."
-  },
-  {
-   "source": "cryptopotato",
-   "title": "From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment",
-   "link": "https://cryptopotato.com/from-catfi-to-kimchi-crypto-influencer-etherfather-faces-another-fraud-indictment/",
-   "published_utc": "2026-12-29T22:50:57Z",
-   "published_raw": "Tue, 29 Dec 2026 22:50:57 +0000",
-   "summary": "\"Etherfather\" is facing another courtroom battle, this time over KIMCHI coin, following his four-year prison sentence in the CATFI case."
   },
   {
    "source": "decrypt",
